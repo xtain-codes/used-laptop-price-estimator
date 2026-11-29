@@ -91,3 +91,19 @@ laptop-price-estimator/
 ## Tech stack
 
 Python, pandas, NumPy, scikit-learn, matplotlib, Streamlit.
+
+
+## Group Members
+
+| S/N | Full Name | Matric Number |
+|:---:|---|:---:|
+| 1 | Ibiam Brian | 24/1352 |
+| 2 | Chinecheta Prosper | 24/0200 |
+| 3 | DANIELS OPEMIPO FAHD | 24/2739 |
+| 4 | Moshood Jamiah | 24/0356 |
+| 5 | Edema-sillo Eyimofe Derick | 24/1260 |
+| 6 | Chinedu Chikwado Michael | 24/1341 |
+| 7 | Disu Eniibukunoluwanimi | 24/0870 |
+| 8 | Ifeagwazi Christian Chinonso | 24/0010 |
+| 9 | Jolayemi Olanrewaju David | 24/1183 |
+| 10 | Kalu-Nsi Goodluck Nnanna | 24/1160 |

@@ -1,0 +1,37 @@
+{
+  "best_model": "Gradient Boosting",
+  "n_rows": 3000,
+  "test_size": 600,
+  "results": {
+    "Linear Regression": {
+      "mae_ngn": 17646.0,
+      "r2": 0.9594,
+      "mape_pct": 8.65
+    },
+    "Random Forest": {
+      "mae_ngn": 24627.0,
+      "r2": 0.9216,
+      "mape_pct": 11.67
+    },
+    "Gradient Boosting": {
+      "mae_ngn": 17552.0,
+      "r2": 0.9585,
+      "mape_pct": 8.08
+    }
+  },
+  "range_ratio_q10": 0.884,
+  "range_ratio_q90": 1.143,
+  "feature_importance": {
+    "cpu_gen": 0.0382,
+    "ram_gb": 0.0991,
+    "storage_gb": 0.0472,
+    "screen_size": -0.0002,
+    "age_years": 0.9721,
+    "battery_health": 0.0103,
+    "brand": 0.307,
+    "cpu": 0.276,
+    "storage_type": 0.0218,
+    "gpu": 0.1295,
+    "condition": 0.0653
+  }
+}

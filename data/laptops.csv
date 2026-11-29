@@ -1,0 +1,3001 @@
+brand,cpu,cpu_gen,ram_gb,storage_gb,storage_type,gpu,screen_size,age_years,condition,battery_health,price_ngn
+Asus,Intel Core i5,9,16,128,HDD,Integrated,15.6,4,Fair,91,168000
+Acer,Intel Core i7,8,8,256,SSD,Dedicated,15.6,4,Good,90,289000
+Dell,AMD Ryzen 7,6,16,256,SSD,Dedicated,14.0,4,Good,96,354000
+Dell,Intel Core i5,5,4,128,SSD,Integrated,15.6,6,Good,68,96000
+Asus,AMD Ryzen 5,3,8,512,SSD,Dedicated,13.3,7,Excellent,87,163000
+Asus,Intel Core i5,6,4,128,SSD,Integrated,15.6,6,Excellent,74,101000
+Lenovo,Intel Core i5,4,4,256,SSD,Integrated,15.6,7,Fair,90,77000
+Dell,Intel Core i7,10,16,512,SSD,Integrated,14.0,1,Fair,73,405000
+Apple,Intel Core i7,5,8,256,SSD,Integrated,14.0,6,Good,81,209000
+HP,Intel Core i3,6,16,512,SSD,Integrated,15.6,6,Good,98,119000
+Dell,Intel Core i3,9,8,256,SSD,Integrated,14.0,4,Excellent,41,129000
+Dell,Intel Core i7,4,8,128,SSD,Dedicated,15.6,7,Good,75,183000
+HP,Intel Core i7,4,16,512,SSD,Integrated,13.3,7,Excellent,65,176000
+HP,Intel Core i5,9,32,512,SSD,Integrated,14.0,4,Good,69,261000
+HP,AMD Ryzen 5,7,4,512,SSD,Integrated,14.0,1,Good,84,292000
+HP,AMD Ryzen 5,4,4,512,SSD,Integrated,15.6,6,Good,54,123000
+Dell,Intel Core i5,4,32,256,SSD,Integrated,17.3,8,Excellent,45,138000
+Acer,Intel Core i5,6,16,512,SSD,Dedicated,15.6,6,Good,59,173000
+Dell,Intel Core i3,12,4,256,SSD,Integrated,14.0,1,Good,100,192000
+Lenovo,Intel Core i3,6,8,128,SSD,Dedicated,15.6,7,Good,40,101000
+HP,AMD Ryzen 5,7,16,128,SSD,Integrated,14.0,1,Good,48,304000
+Acer,Intel Core i5,9,4,512,SSD,Dedicated,13.3,4,Good,96,299000
+Lenovo,AMD Ryzen 7,4,8,512,SSD,Dedicated,15.6,6,Excellent,68,253000
+Lenovo,AMD Ryzen 5,7,8,256,SSD,Integrated,15.6,2,Good,76,292000
+HP,Intel Core i7,6,4,128,SSD,Dedicated,15.6,7,Good,96,182000
+HP,Intel Core i5,10,4,128,SSD,Dedicated,13.3,2,Good,49,317000
+Dell,Intel Core i5,4,16,1024,SSD,Dedicated,14.0,8,Fair,79,158000
+HP,Intel Core i5,8,4,512,SSD,Integrated,13.3,5,Excellent,71,163000
+Toshiba,AMD Ryzen 5,5,8,512,SSD,Integrated,15.6,5,Excellent,90,151000
+Lenovo,Intel Core i5,7,8,256,SSD,Integrated,14.0,4,Good,48,158000
+Apple,Intel Core i5,6,16,256,SSD,Integrated,15.6,7,Good,52,169000
+Lenovo,Intel Core i5,4,8,512,HDD,Dedicated,15.6,7,Fair,84,143000
+HP,AMD Ryzen 7,2,32,512,SSD,Integrated,15.6,6,Excellent,45,210000
+HP,Intel Core i7,8,8,512,SSD,Integrated,15.6,3,Excellent,50,349000
+Lenovo,AMD Ryzen 7,2,4,128,SSD,Integrated,15.6,7,Good,84,109000
+Asus,Intel Core i5,10,8,256,SSD,Integrated,14.0,3,Good,62,223000
+Lenovo,AMD Ryzen 7,6,8,256,HDD,Integrated,17.3,3,Fair,56,199000
+HP,Intel Core i7,4,4,256,HDD,Integrated,15.6,7,Good,81,109000
+Acer,Intel Core i7,6,32,1024,SSD,Integrated,13.3,5,Excellent,41,294000
+HP,AMD Ryzen 5,4,8,128,SSD,Dedicated,17.3,6,Good,41,153000
+HP,Intel Celeron,5,16,256,HDD,Integrated,13.3,7,Excellent,99,74000
+Apple,Apple M1,1,8,128,SSD,Integrated,15.6,3,Good,42,509000
+Asus,Intel Core i3,6,4,256,SSD,Integrated,15.6,7,Fair,44,50000
+Acer,Intel Core i7,7,4,256,HDD,Integrated,15.6,5,Good,50,142000
+HP,AMD Ryzen 7,3,8,512,SSD,Integrated,13.3,5,Good,82,229000
+HP,Intel Core i3,9,8,256,SSD,Integrated,14.0,4,Good,56,105000
+Lenovo,Intel Core i5,4,8,256,SSD,Integrated,15.6,8,Good,73,83000
+Dell,Intel Core i7,6,8,512,SSD,Integrated,15.6,6,Excellent,73,208000
+Lenovo,Intel Core i5,10,8,512,SSD,Dedicated,13.3,3,Excellent,90,372000
+Dell,Intel Core i3,12,16,128,HDD,Integrated,14.0,1,Fair,59,185000
+HP,Intel Core i5,8,32,512,SSD,Integrated,15.6,5,Good,96,241000
+HP,Intel Core i5,6,4,512,HDD,Integrated,15.6,6,Excellent,49,96000
+Dell,Intel Core i5,8,16,256,SSD,Dedicated,14.0,3,Excellent,97,348000
+Dell,Intel Core i5,12,8,128,SSD,Integrated,15.6,1,Good,75,277000
+Asus,Intel Celeron,6,8,256,HDD,Integrated,15.6,6,Excellent,82,59000
+Acer,Intel Core i7,4,8,256,SSD,Dedicated,14.0,7,Excellent,91,187000
+HP,Intel Core i5,8,4,1024,SSD,Integrated,15.6,3,Fair,65,187000
+Lenovo,AMD Ryzen 7,6,8,512,HDD,Integrated,17.3,3,Excellent,77,258000
+HP,Intel Core i7,5,8,512,HDD,Integrated,14.0,7,Good,99,125000
+HP,Intel Celeron,6,8,1024,SSD,Integrated,17.3,6,Good,87,106000
+HP,Intel Core i5,8,16,512,SSD,Integrated,13.3,5,Fair,96,147000
+Asus,AMD Ryzen 5,4,16,128,SSD,Integrated,15.6,6,Fair,85,114000
+Lenovo,Intel Celeron,5,16,512,SSD,Integrated,15.6,7,Good,87,90000
+Lenovo,Intel Core i5,4,16,256,SSD,Integrated,15.6,7,Excellent,56,145000
+Dell,Intel Core i5,6,8,1024,SSD,Integrated,14.0,5,Excellent,53,202000
+Dell,Intel Celeron,8,4,256,SSD,Integrated,14.0,4,Good,52,66000
+Apple,Intel Core i7,4,16,256,SSD,Integrated,15.6,8,Good,53,188000
+Dell,Intel Core i3,6,4,1024,SSD,Integrated,15.6,5,Excellent,59,159000
+Lenovo,AMD Ryzen 7,5,16,1024,SSD,Dedicated,15.6,5,Fair,66,274000
+Lenovo,Intel Core i5,5,32,128,SSD,Integrated,13.3,6,Good,42,157000
+Dell,Intel Celeron,4,8,128,SSD,Integrated,14.0,7,Good,69,50000
+HP,Intel Core i3,8,4,256,SSD,Integrated,14.0,4,Excellent,92,107000
+Dell,Intel Core i5,6,8,512,SSD,Integrated,17.3,5,Fair,70,141000
+HP,Intel Celeron,7,16,128,SSD,Integrated,13.3,4,Fair,48,74000
+Dell,Intel Core i5,10,16,128,HDD,Integrated,14.0,2,Excellent,100,304000
+Acer,Intel Core i5,6,32,256,HDD,Integrated,15.6,7,Good,76,143000
+Dell,Intel Core i5,4,4,256,SSD,Dedicated,15.6,7,Good,58,151000
+Acer,Intel Core i7,5,4,512,SSD,Integrated,17.3,6,Fair,47,114000
+Toshiba,Intel Core i7,7,16,1024,SSD,Integrated,14.0,4,Fair,67,230000
+Lenovo,AMD Ryzen 5,3,8,256,HDD,Integrated,15.6,5,Good,41,118000
+Lenovo,Intel Core i7,5,16,1024,SSD,Integrated,13.3,7,Excellent,61,196000
+HP,AMD Ryzen 5,4,16,128,HDD,Dedicated,14.0,5,Excellent,64,238000
+HP,Intel Core i5,5,16,256,SSD,Integrated,15.6,8,Excellent,97,102000
+Acer,AMD Ryzen 5,5,4,256,SSD,Dedicated,17.3,5,Good,88,212000
+Acer,Intel Core i5,5,8,512,SSD,Integrated,17.3,6,Good,44,112000
+Dell,Intel Core i3,9,16,256,HDD,Integrated,13.3,2,Excellent,49,209000
+Dell,Intel Core i3,4,8,256,SSD,Dedicated,15.6,8,Excellent,54,98000
+HP,Intel Core i5,5,16,1024,HDD,Integrated,17.3,6,Excellent,57,131000
+HP,Intel Core i5,10,4,512,SSD,Integrated,14.0,2,Good,67,260000
+Lenovo,Intel Core i7,11,8,256,SSD,Integrated,14.0,2,Excellent,58,433000
+Acer,Intel Core i3,7,16,256,SSD,Integrated,14.0,4,Good,48,147000
+Lenovo,Intel Core i3,4,4,1024,HDD,Integrated,15.6,7,Good,54,56000
+Lenovo,Intel Core i5,8,4,1024,SSD,Integrated,14.0,3,Good,98,257000
+HP,Intel Core i3,9,8,512,SSD,Integrated,15.6,2,Fair,95,141000
+Asus,Intel Core i7,9,4,1024,SSD,Dedicated,14.0,3,Excellent,80,462000
+Asus,Intel Core i3,6,8,512,SSD,Integrated,14.0,5,Fair,96,113000
+HP,Intel Core i3,5,8,1024,SSD,Integrated,15.6,7,Good,80,112000
+Acer,Intel Core i5,7,16,512,SSD,Integrated,15.6,5,Good,50,169000
+Lenovo,Intel Core i7,9,32,256,SSD,Integrated,15.6,2,Good,75,456000
+Dell,Intel Core i7,7,8,256,SSD,Dedicated,15.6,5,Good,60,281000
+HP,Intel Core i5,4,16,1024,SSD,Integrated,13.3,7,Good,86,159000
+Lenovo,AMD Ryzen 5,7,8,512,HDD,Integrated,14.0,2,Good,52,239000
+Toshiba,Intel Core i5,9,4,256,HDD,Integrated,14.0,4,Excellent,91,119000
+Lenovo,Intel Core i5,5,8,256,HDD,Integrated,15.6,7,Excellent,78,88000
+Asus,Intel Core i7,11,8,256,SSD,Integrated,14.0,1,Good,62,431000
+Asus,AMD Ryzen 5,5,4,256,SSD,Integrated,13.3,4,Excellent,50,140000
+Dell,AMD Ryzen 7,4,4,256,SSD,Integrated,17.3,3,Fair,97,215000
+Dell,AMD Ryzen 5,5,4,512,SSD,Integrated,15.6,2,Good,80,261000
+Lenovo,AMD Ryzen 7,7,8,128,SSD,Integrated,14.0,1,Good,50,354000
+Lenovo,Intel Core i5,7,16,512,SSD,Integrated,15.6,4,Excellent,88,228000
+Acer,Intel Core i3,8,4,256,SSD,Dedicated,13.3,5,Fair,45,114000
+HP,Intel Core i7,9,4,128,HDD,Integrated,15.6,4,Excellent,90,242000
+Dell,Intel Core i7,6,16,256,SSD,Integrated,14.0,5,Fair,78,189000
+HP,Intel Core i3,10,4,512,SSD,Integrated,13.3,2,Good,50,179000
+Dell,AMD Ryzen 5,3,16,256,SSD,Integrated,14.0,8,Good,40,91000
+Asus,Intel Core i7,7,4,512,SSD,Integrated,14.0,5,Excellent,41,173000
+Lenovo,Intel Core i5,4,8,256,SSD,Integrated,13.3,7,Fair,40,75000
+Lenovo,Intel Core i3,11,8,256,HDD,Dedicated,14.0,2,Good,94,259000
+Lenovo,Intel Core i3,4,8,256,SSD,Dedicated,15.6,8,Good,60,96000
+Dell,Intel Core i5,10,8,1024,HDD,Dedicated,13.3,3,Fair,77,225000
+HP,AMD Ryzen 5,3,16,256,HDD,Dedicated,14.0,8,Good,68,138000
+Asus,Intel Core i3,5,8,256,HDD,Integrated,14.0,8,Good,99,54000
+Dell,Intel Core i3,4,16,512,SSD,Integrated,14.0,8,Good,63,77000
+Dell,Intel Core i5,4,8,256,SSD,Integrated,14.0,8,Good,67,82000
+HP,Intel Core i3,8,8,256,SSD,Integrated,14.0,5,Excellent,99,126000
+Lenovo,Intel Celeron,4,8,1024,SSD,Integrated,13.3,8,Fair,97,80000
+Lenovo,Intel Celeron,10,16,256,SSD,Integrated,13.3,3,Excellent,97,176000
+Dell,Intel Core i5,8,4,512,SSD,Integrated,17.3,3,Excellent,56,209000
+HP,Intel Core i7,5,8,128,HDD,Integrated,15.6,8,Excellent,84,123000
+Dell,Intel Core i5,6,16,512,SSD,Integrated,15.6,5,Fair,47,157000
+Lenovo,Intel Core i7,6,16,256,SSD,Dedicated,15.6,5,Good,96,298000
+HP,Intel Core i5,9,32,256,HDD,Integrated,13.3,2,Good,45,384000
+Lenovo,Intel Core i5,10,4,512,HDD,Integrated,13.3,2,Good,73,201000
+HP,AMD Ryzen 7,6,4,128,HDD,Dedicated,15.6,3,Excellent,91,339000
+Dell,Intel Core i5,4,32,256,SSD,Integrated,17.3,8,Fair,81,122000
+Asus,AMD Ryzen 7,3,32,128,SSD,Integrated,15.6,7,Excellent,91,218000
+Apple,Intel Core i7,8,8,256,SSD,Dedicated,13.3,4,Excellent,84,510000
+Lenovo,Intel Celeron,7,8,1024,SSD,Integrated,15.6,4,Excellent,49,145000
+HP,Intel Celeron,8,4,256,SSD,Integrated,17.3,3,Good,80,92000
+Asus,Intel Core i7,6,32,256,SSD,Integrated,14.0,6,Excellent,92,249000
+Asus,Intel Core i5,7,8,512,SSD,Integrated,14.0,4,Good,95,188000
+HP,Intel Core i3,10,8,256,SSD,Integrated,15.6,2,Good,70,164000
+HP,Intel Core i7,9,8,128,HDD,Integrated,15.6,2,Good,83,307000
+Lenovo,Intel Core i7,12,8,1024,SSD,Integrated,15.6,1,Good,66,474000
+Dell,Intel Core i5,7,8,512,SSD,Integrated,15.6,6,Fair,63,117000
+Apple,Apple M1,1,4,1024,SSD,Integrated,14.0,4,Fair,56,459000
+Lenovo,AMD Ryzen 5,4,16,256,SSD,Integrated,13.3,6,Good,55,138000
+Lenovo,Intel Core i7,8,8,512,SSD,Integrated,14.0,3,Excellent,44,297000
+Dell,Intel Core i3,10,8,256,SSD,Integrated,14.0,2,Fair,40,156000
+Dell,Intel Core i3,8,32,256,SSD,Integrated,17.3,4,Good,86,218000
+Acer,Intel Core i7,9,4,128,SSD,Integrated,14.0,3,Good,86,200000
+HP,Intel Core i3,6,16,1024,HDD,Integrated,14.0,5,Good,88,128000
+Lenovo,AMD Ryzen 7,5,8,256,SSD,Dedicated,13.3,4,Excellent,86,309000
+Apple,Intel Core i5,9,16,256,HDD,Dedicated,15.6,4,Excellent,50,400000
+Dell,AMD Ryzen 7,3,8,256,SSD,Integrated,15.6,5,Good,85,168000
+HP,Intel Core i7,5,4,256,SSD,Integrated,13.3,7,Good,100,109000
+Dell,Intel Core i3,9,8,256,HDD,Integrated,15.6,2,Excellent,50,166000
+Acer,Intel Core i3,9,16,128,SSD,Integrated,14.0,4,Good,84,137000
+Asus,AMD Ryzen 5,5,8,256,SSD,Dedicated,17.3,5,Good,96,191000
+Dell,Intel Celeron,9,8,512,SSD,Integrated,17.3,2,Excellent,49,148000
+HP,Intel Celeron,6,8,512,SSD,Integrated,13.3,7,Excellent,49,64000
+Dell,AMD Ryzen 5,2,16,512,SSD,Integrated,13.3,8,Fair,72,97000
+Lenovo,Intel Core i7,5,16,1024,SSD,Integrated,15.6,7,Good,88,202000
+Toshiba,Intel Core i7,11,32,256,SSD,Integrated,17.3,2,Fair,95,346000
+Acer,Intel Core i5,8,8,1024,HDD,Integrated,15.6,5,Good,54,129000
+Asus,Intel Celeron,7,16,512,SSD,Integrated,13.3,5,Good,53,114000
+HP,Intel Core i5,9,4,512,SSD,Integrated,15.6,4,Excellent,58,190000
+Asus,Intel Core i3,11,4,1024,SSD,Integrated,15.6,2,Good,54,258000
+Dell,Intel Core i7,8,16,512,SSD,Integrated,13.3,3,Excellent,50,344000
+Dell,Intel Core i3,4,4,128,SSD,Integrated,13.3,8,Fair,52,40000
+Lenovo,Intel Core i7,11,16,512,SSD,Integrated,14.0,1,Good,50,462000
+Asus,Intel Core i5,8,8,512,SSD,Integrated,15.6,4,Fair,49,156000
+Dell,Intel Core i3,9,16,256,SSD,Integrated,15.6,4,Good,67,147000
+HP,Intel Core i7,7,16,128,SSD,Integrated,13.3,5,Fair,81,162000
+Apple,Intel Core i5,6,8,512,SSD,Integrated,15.6,7,Excellent,96,202000
+Lenovo,Intel Core i7,7,8,256,HDD,Integrated,15.6,4,Excellent,44,192000
+HP,Intel Core i3,9,4,256,SSD,Integrated,13.3,2,Good,99,144000
+HP,Intel Core i7,9,8,256,SSD,Integrated,17.3,2,Good,59,311000
+Asus,AMD Ryzen 7,2,8,256,SSD,Integrated,17.3,7,Excellent,46,125000
+Asus,AMD Ryzen 7,3,8,512,SSD,Integrated,17.3,5,Excellent,52,199000
+Asus,Intel Core i5,10,8,512,SSD,Integrated,14.0,1,Good,89,310000
+HP,Intel Core i3,9,8,256,SSD,Integrated,13.3,3,Good,91,143000
+Lenovo,Intel Core i5,5,4,512,SSD,Integrated,14.0,6,Good,53,104000
+HP,AMD Ryzen 5,5,4,256,HDD,Integrated,14.0,4,Fair,94,108000
+Apple,Intel Core i7,5,8,256,SSD,Integrated,14.0,8,Fair,46,133000
+HP,Intel Core i5,9,8,512,HDD,Integrated,13.3,3,Good,79,172000
+Dell,Intel Celeron,4,8,256,SSD,Integrated,15.6,7,Excellent,66,65000
+HP,AMD Ryzen 7,6,4,512,HDD,Integrated,17.3,2,Good,98,287000
+Asus,Intel Core i7,4,8,512,SSD,Integrated,13.3,8,Good,51,125000
+Lenovo,Intel Core i5,6,16,256,SSD,Integrated,15.6,7,Excellent,99,154000
+HP,AMD Ryzen 5,3,16,256,SSD,Integrated,14.0,6,Good,79,133000
+HP,Intel Core i7,5,4,256,SSD,Integrated,14.0,8,Excellent,60,110000
+Asus,Intel Core i5,6,16,128,HDD,Integrated,13.3,7,Fair,51,87000
+Dell,Intel Core i3,5,8,256,SSD,Dedicated,15.6,6,Good,66,158000
+HP,Intel Celeron,7,8,256,HDD,Integrated,14.0,4,Good,52,70000
+Lenovo,Intel Core i5,8,4,512,HDD,Dedicated,15.6,5,Excellent,65,214000
+Asus,Intel Core i7,10,32,128,SSD,Integrated,13.3,3,Good,45,340000
+Dell,AMD Ryzen 5,2,8,1024,SSD,Dedicated,13.3,8,Excellent,59,176000
+Lenovo,Intel Core i3,7,32,256,HDD,Integrated,15.6,5,Excellent,49,180000
+Asus,Intel Core i5,7,32,256,SSD,Dedicated,14.0,4,Fair,72,270000
+HP,Intel Core i7,8,8,256,SSD,Integrated,14.0,3,Excellent,43,286000
+Acer,Intel Core i5,8,8,128,SSD,Integrated,13.3,5,Excellent,42,118000
+Lenovo,Intel Core i7,9,32,256,SSD,Integrated,15.6,4,Fair,67,274000
+Acer,Intel Core i5,6,4,256,SSD,Dedicated,14.0,5,Fair,42,139000
+Dell,Intel Core i5,8,4,128,SSD,Integrated,17.3,3,Excellent,42,163000
+Dell,Intel Core i7,6,16,1024,SSD,Integrated,15.6,5,Good,86,261000
+HP,AMD Ryzen 7,6,4,512,SSD,Integrated,15.6,4,Good,71,209000
+Dell,Intel Core i5,6,8,256,SSD,Integrated,15.6,7,Good,42,98000
+Dell,Intel Core i5,6,8,256,SSD,Dedicated,14.0,6,Good,73,200000
+Dell,AMD Ryzen 7,4,32,512,SSD,Integrated,14.0,4,Excellent,87,415000
+Dell,AMD Ryzen 7,2,8,512,SSD,Integrated,15.6,8,Fair,71,103000
+Lenovo,Intel Core i3,7,16,256,SSD,Integrated,15.6,5,Good,97,132000
+HP,AMD Ryzen 7,3,16,256,HDD,Dedicated,13.3,7,Excellent,79,196000
+Dell,Intel Core i5,5,4,1024,SSD,Integrated,13.3,8,Fair,65,87000
+Dell,Intel Core i7,7,32,512,HDD,Dedicated,14.0,4,Good,93,437000
+HP,Intel Core i5,7,8,256,SSD,Integrated,14.0,5,Good,55,128000
+Asus,Intel Core i5,9,32,256,HDD,Integrated,13.3,3,Good,100,317000
+Dell,Intel Core i3,6,4,512,SSD,Integrated,15.6,6,Good,74,86000
+Apple,Apple M1,1,4,512,SSD,Integrated,14.0,5,Excellent,85,481000
+HP,Intel Core i5,7,8,128,HDD,Integrated,14.0,6,Good,82,114000
+Apple,Apple M1,1,8,128,SSD,Integrated,15.6,2,Fair,94,611000
+Acer,Intel Core i7,10,8,256,SSD,Integrated,14.0,1,Good,68,365000
+Toshiba,Intel Celeron,8,4,256,SSD,Integrated,14.0,4,Excellent,90,69000
+HP,Intel Celeron,7,4,256,HDD,Integrated,14.0,4,Fair,64,44000
+Lenovo,Intel Core i7,10,16,128,SSD,Integrated,15.6,2,Good,73,317000
+HP,Intel Celeron,7,8,512,SSD,Integrated,15.6,5,Excellent,84,105000
+HP,Intel Celeron,8,8,512,SSD,Integrated,15.6,5,Good,41,103000
+HP,AMD Ryzen 5,5,8,1024,SSD,Integrated,14.0,5,Good,43,214000
+Lenovo,Intel Core i5,7,8,256,SSD,Dedicated,15.6,4,Good,75,274000
+Asus,Intel Core i3,10,4,128,SSD,Integrated,13.3,2,Good,49,131000
+Lenovo,Intel Core i7,5,4,512,HDD,Integrated,14.0,7,Fair,63,101000
+Asus,Intel Core i7,7,16,256,SSD,Integrated,14.0,5,Excellent,94,277000
+Toshiba,Intel Core i5,10,8,128,SSD,Integrated,13.3,2,Excellent,86,206000
+Asus,Intel Core i3,10,16,128,SSD,Integrated,15.6,1,Excellent,94,281000
+Lenovo,Intel Core i5,5,32,512,SSD,Integrated,15.6,8,Excellent,70,136000
+Lenovo,Intel Core i5,11,4,256,SSD,Integrated,15.6,2,Good,74,228000
+Asus,Intel Core i7,4,8,128,SSD,Integrated,15.6,8,Good,60,111000
+HP,Intel Core i7,12,8,512,SSD,Integrated,15.6,1,Good,90,441000
+Dell,Intel Celeron,4,4,256,HDD,Integrated,15.6,7,Fair,97,40000
+Asus,Intel Core i5,12,16,128,SSD,Integrated,14.0,1,Fair,87,274000
+Acer,Intel Core i5,4,8,512,SSD,Dedicated,15.6,8,Excellent,70,130000
+HP,AMD Ryzen 7,3,8,512,SSD,Integrated,13.3,7,Fair,97,112000
+Asus,Intel Core i3,10,8,256,SSD,Integrated,14.0,1,Good,57,191000
+Acer,AMD Ryzen 5,3,8,512,SSD,Integrated,13.3,8,Excellent,90,92000
+Asus,Intel Core i5,8,8,256,SSD,Integrated,14.0,3,Good,94,216000
+HP,Intel Core i5,9,8,256,SSD,Integrated,14.0,4,Good,57,171000
+Dell,Intel Core i5,4,8,512,SSD,Integrated,15.6,7,Good,69,128000
+Lenovo,AMD Ryzen 7,6,8,512,HDD,Integrated,15.6,1,Good,40,377000
+HP,AMD Ryzen 7,4,16,128,SSD,Dedicated,14.0,4,Good,52,325000
+Dell,Intel Core i7,10,16,128,SSD,Integrated,13.3,2,Good,94,401000
+Acer,Intel Core i5,6,8,512,SSD,Dedicated,15.6,7,Fair,87,114000
+Acer,AMD Ryzen 5,3,16,256,SSD,Dedicated,15.6,6,Excellent,70,203000
+Acer,AMD Ryzen 7,4,32,512,SSD,Integrated,14.0,3,Good,80,365000
+Lenovo,AMD Ryzen 5,6,8,256,SSD,Integrated,15.6,2,Fair,78,222000
+Apple,Intel Core i7,10,8,1024,SSD,Integrated,15.6,3,Excellent,44,579000
+Asus,Intel Core i7,4,16,256,SSD,Dedicated,14.0,8,Excellent,67,181000
+Dell,Intel Core i3,10,16,1024,SSD,Integrated,15.6,2,Good,74,301000
+Lenovo,Intel Core i7,7,8,512,SSD,Integrated,15.6,4,Excellent,70,278000
+Lenovo,Intel Core i5,6,8,512,SSD,Integrated,17.3,7,Good,43,119000
+Acer,Intel Core i3,5,4,256,HDD,Integrated,15.6,8,Good,89,40000
+Apple,Intel Core i7,8,8,256,SSD,Integrated,14.0,5,Fair,90,291000
+HP,Intel Core i5,10,4,512,SSD,Integrated,14.0,2,Good,100,247000
+Apple,Apple M1,1,8,1024,SSD,Integrated,13.3,1,Good,52,989000
+Dell,Intel Core i5,8,8,512,SSD,Dedicated,15.6,5,Fair,51,193000
+Dell,Intel Core i7,9,4,256,SSD,Integrated,15.6,2,Excellent,46,319000
+Asus,AMD Ryzen 5,6,16,256,SSD,Integrated,13.3,1,Good,82,350000
+Acer,Intel Core i5,12,16,1024,SSD,Integrated,15.6,1,Fair,53,298000
+Lenovo,Intel Core i5,4,4,128,SSD,Integrated,14.0,7,Fair,55,63000
+Apple,Intel Core i7,8,8,512,SSD,Integrated,17.3,5,Excellent,44,340000
+Dell,Intel Core i7,8,32,256,SSD,Integrated,13.3,5,Fair,86,264000
+Apple,Intel Core i5,4,4,1024,SSD,Dedicated,13.3,8,Good,71,242000
+Dell,AMD Ryzen 7,6,16,128,HDD,Integrated,15.6,3,Good,57,262000
+Asus,Intel Core i7,9,8,256,HDD,Integrated,15.6,2,Good,70,362000
+HP,Intel Core i7,9,8,256,SSD,Integrated,14.0,3,Fair,66,230000
+Dell,Intel Core i5,9,16,256,SSD,Integrated,15.6,3,Good,52,225000
+Dell,Intel Core i5,5,4,256,SSD,Integrated,15.6,6,Excellent,59,111000
+Lenovo,Intel Core i5,10,8,128,SSD,Integrated,14.0,1,Good,72,253000
+HP,Intel Core i5,10,8,256,SSD,Integrated,13.3,1,Fair,60,229000
+Toshiba,Intel Core i7,6,32,128,HDD,Integrated,15.6,6,Good,47,171000
+HP,AMD Ryzen 7,5,8,1024,SSD,Integrated,15.6,4,Good,63,256000
+Lenovo,Intel Core i7,11,4,256,HDD,Dedicated,15.6,1,Excellent,73,534000
+Lenovo,Intel Celeron,10,16,512,SSD,Integrated,15.6,1,Good,75,260000
+Lenovo,AMD Ryzen 5,3,8,256,SSD,Integrated,13.3,8,Excellent,90,93000
+HP,Intel Core i5,11,8,512,HDD,Integrated,14.0,2,Excellent,65,250000
+Acer,Intel Core i5,10,4,128,SSD,Integrated,15.6,2,Excellent,95,219000
+Dell,Intel Core i5,11,8,512,SSD,Integrated,15.6,1,Fair,59,305000
+Lenovo,AMD Ryzen 5,6,16,512,HDD,Integrated,14.0,2,Fair,83,268000
+Dell,Intel Celeron,8,4,512,SSD,Integrated,15.6,5,Good,73,92000
+Lenovo,Intel Core i5,5,8,1024,SSD,Integrated,15.6,7,Fair,57,125000
+Asus,Intel Core i7,6,4,512,SSD,Integrated,15.6,6,Good,46,155000
+Apple,Apple M1,1,8,256,SSD,Integrated,14.0,1,Good,76,717000
+Dell,Intel Core i3,8,16,512,SSD,Integrated,13.3,4,Good,56,155000
+Toshiba,Intel Core i7,6,4,256,SSD,Integrated,17.3,6,Excellent,67,123000
+Lenovo,AMD Ryzen 5,6,16,128,SSD,Integrated,15.6,4,Good,55,206000
+HP,Intel Core i3,6,8,256,SSD,Integrated,14.0,5,Good,95,94000
+Apple,Intel Core i7,7,32,512,SSD,Integrated,17.3,4,Good,40,407000
+Lenovo,Intel Core i5,9,4,512,SSD,Integrated,14.0,2,Fair,68,223000
+Acer,AMD Ryzen 5,4,16,1024,SSD,Dedicated,13.3,4,Good,95,318000
+Acer,Intel Core i3,12,16,512,SSD,Integrated,15.6,1,Fair,41,220000
+Dell,Intel Core i7,4,8,512,SSD,Integrated,14.0,8,Good,80,132000
+Dell,Intel Core i5,5,4,256,SSD,Dedicated,15.6,7,Excellent,47,143000
+HP,Intel Celeron,7,16,512,SSD,Integrated,15.6,4,Good,84,151000
+HP,AMD Ryzen 7,5,16,512,SSD,Integrated,15.6,1,Fair,60,312000
+Dell,Intel Core i3,11,8,128,SSD,Integrated,14.0,1,Excellent,51,190000
+HP,Intel Core i7,11,16,128,SSD,Dedicated,15.6,1,Excellent,80,723000
+Toshiba,Intel Core i7,6,16,256,SSD,Integrated,17.3,6,Good,42,129000
+HP,Intel Celeron,4,16,1024,SSD,Integrated,14.0,8,Fair,77,74000
+Apple,Apple M1,1,8,128,SSD,Integrated,14.0,4,Excellent,63,492000
+Acer,AMD Ryzen 5,3,16,256,SSD,Dedicated,13.3,6,Fair,78,168000
+Asus,Intel Core i7,10,16,256,SSD,Integrated,14.0,3,Good,48,319000
+Apple,Apple M1,1,16,512,SSD,Integrated,14.0,1,Good,61,831000
+HP,Intel Core i5,8,4,128,HDD,Integrated,14.0,4,Good,46,121000
+Lenovo,AMD Ryzen 5,2,4,512,SSD,Integrated,15.6,7,Good,47,101000
+Dell,Intel Core i5,5,16,128,SSD,Integrated,13.3,8,Fair,42,70000
+HP,Intel Core i5,5,8,256,SSD,Integrated,13.3,7,Excellent,59,101000
+Apple,Apple M1,1,8,512,SSD,Integrated,14.0,3,Fair,90,514000
+HP,Intel Core i5,10,4,512,SSD,Integrated,13.3,1,Good,68,253000
+Lenovo,Intel Core i5,8,32,512,SSD,Integrated,13.3,3,Excellent,69,335000
+Dell,AMD Ryzen 7,7,4,128,SSD,Integrated,13.3,1,Excellent,89,388000
+Lenovo,Intel Core i5,4,16,128,SSD,Integrated,13.3,8,Good,43,88000
+Asus,Intel Core i7,11,8,512,SSD,Integrated,17.3,2,Good,82,352000
+Dell,Intel Core i5,11,16,256,SSD,Integrated,15.6,1,Fair,72,239000
+Lenovo,Intel Core i7,6,8,512,SSD,Dedicated,13.3,7,Fair,41,137000
+Dell,Intel Core i5,10,16,512,SSD,Integrated,15.6,3,Good,69,300000
+Dell,Intel Core i7,9,4,256,HDD,Dedicated,15.6,3,Fair,62,275000
+HP,AMD Ryzen 5,4,32,256,HDD,Integrated,15.6,5,Fair,67,151000
+Lenovo,AMD Ryzen 7,4,8,128,SSD,Integrated,13.3,5,Good,92,189000
+HP,Intel Core i7,4,4,512,SSD,Integrated,15.6,8,Excellent,79,119000
+Dell,Intel Core i5,5,16,128,SSD,Dedicated,14.0,6,Fair,66,158000
+HP,AMD Ryzen 5,3,8,512,SSD,Dedicated,15.6,5,Fair,92,197000
+Acer,AMD Ryzen 5,3,8,1024,SSD,Dedicated,15.6,6,Good,67,195000
+Lenovo,Intel Core i5,10,4,256,HDD,Integrated,15.6,3,Excellent,51,170000
+Asus,Intel Core i7,5,4,128,HDD,Integrated,17.3,7,Excellent,41,111000
+Dell,Intel Core i7,11,8,512,SSD,Integrated,14.0,1,Good,40,366000
+Dell,Intel Core i5,5,8,512,SSD,Integrated,17.3,7,Excellent,57,116000
+Apple,Apple M1,1,16,512,SSD,Integrated,15.6,5,Good,74,497000
+Lenovo,Intel Core i7,4,16,512,SSD,Integrated,15.6,8,Excellent,60,161000
+Dell,Intel Core i7,8,8,512,SSD,Integrated,15.6,4,Good,40,255000
+Acer,Intel Core i7,12,32,1024,SSD,Integrated,14.0,1,Good,89,586000
+Acer,Intel Core i3,5,8,256,SSD,Dedicated,15.6,7,Good,63,105000
+HP,Intel Core i5,10,16,512,SSD,Integrated,14.0,1,Good,60,377000
+Acer,Intel Core i3,4,8,256,HDD,Dedicated,15.6,8,Excellent,60,100000
+Dell,Intel Core i5,8,16,256,HDD,Integrated,15.6,3,Good,76,212000
+HP,AMD Ryzen 7,3,16,256,HDD,Integrated,15.6,5,Fair,89,147000
+Dell,Intel Core i5,7,16,256,SSD,Dedicated,15.6,5,Excellent,78,304000
+Acer,AMD Ryzen 5,6,8,512,SSD,Integrated,14.0,4,Excellent,63,169000
+HP,AMD Ryzen 7,5,16,1024,SSD,Integrated,13.3,5,Good,100,256000
+HP,Intel Core i3,9,4,256,SSD,Integrated,15.6,2,Excellent,55,173000
+Apple,Intel Core i7,8,8,1024,SSD,Integrated,15.6,3,Excellent,64,575000
+Acer,Intel Core i7,7,4,128,HDD,Integrated,14.0,6,Good,79,111000
+Asus,Intel Core i3,10,8,256,SSD,Integrated,14.0,3,Fair,80,115000
+Dell,Intel Core i3,5,8,256,SSD,Integrated,14.0,7,Fair,92,67000
+Dell,AMD Ryzen 5,3,8,1024,HDD,Integrated,14.0,5,Good,60,138000
+Dell,Intel Core i7,11,8,256,SSD,Integrated,15.6,2,Good,61,396000
+Dell,Intel Celeron,12,4,256,SSD,Integrated,14.0,1,Fair,76,104000
+Lenovo,Intel Core i5,10,8,128,SSD,Integrated,14.0,3,Good,42,173000
+HP,Intel Core i5,7,8,512,SSD,Dedicated,14.0,6,Good,54,177000
+Apple,Apple M1,1,32,512,SSD,Integrated,15.6,1,Excellent,86,1237000
+Asus,AMD Ryzen 7,4,8,256,HDD,Integrated,15.6,5,Excellent,92,164000
+Apple,Apple M1,1,16,512,SSD,Integrated,15.6,3,Fair,97,652000
+Dell,Intel Core i7,5,8,256,SSD,Integrated,15.6,8,Fair,46,94000
+Acer,Intel Core i5,6,4,256,SSD,Integrated,15.6,6,Good,52,90000
+Dell,AMD Ryzen 7,5,32,256,SSD,Integrated,13.3,2,Excellent,90,469000
+Lenovo,Intel Core i7,7,32,512,HDD,Integrated,15.6,5,Good,97,287000
+Apple,Apple M1,1,16,1024,SSD,Integrated,14.0,1,Good,81,916000
+HP,Intel Core i5,4,8,256,SSD,Dedicated,15.6,8,Good,82,123000
+Asus,Intel Core i5,10,4,256,SSD,Dedicated,13.3,1,Fair,67,322000
+Acer,Intel Core i7,7,4,512,SSD,Integrated,14.0,6,Good,74,141000
+Apple,Apple M1,1,8,512,SSD,Integrated,13.3,4,Good,62,483000
+Dell,AMD Ryzen 7,4,8,512,SSD,Integrated,14.0,5,Good,78,232000
+HP,Intel Core i7,7,16,512,SSD,Integrated,17.3,4,Good,62,276000
+HP,Intel Core i5,6,8,256,SSD,Integrated,14.0,6,Excellent,65,134000
+Apple,Intel Core i5,11,4,512,SSD,Integrated,14.0,1,Good,40,362000
+Lenovo,Intel Core i5,10,4,128,HDD,Integrated,13.3,3,Excellent,52,162000
+Dell,Intel Core i7,8,16,256,HDD,Dedicated,17.3,5,Excellent,90,326000
+HP,Intel Core i7,4,8,1024,SSD,Integrated,14.0,8,Fair,71,121000
+HP,AMD Ryzen 5,4,8,256,SSD,Integrated,15.6,7,Good,82,99000
+Lenovo,AMD Ryzen 5,2,8,256,SSD,Integrated,15.6,7,Good,63,87000
+Acer,Intel Core i5,10,8,512,SSD,Integrated,13.3,3,Excellent,79,210000
+Lenovo,Intel Celeron,7,8,256,SSD,Integrated,15.6,5,Fair,70,64000
+HP,Intel Core i3,9,4,1024,SSD,Dedicated,15.6,3,Good,46,247000
+Acer,Intel Core i7,7,8,1024,HDD,Dedicated,14.0,4,Good,44,264000
+Apple,Intel Core i5,4,4,256,SSD,Integrated,13.3,8,Excellent,74,114000
+HP,Intel Celeron,10,4,128,SSD,Integrated,15.6,2,Fair,52,67000
+Lenovo,Intel Core i3,11,4,256,SSD,Integrated,17.3,1,Excellent,73,210000
+Dell,Intel Core i3,7,4,256,SSD,Dedicated,15.6,4,Good,40,200000
+Dell,Intel Core i5,6,8,256,SSD,Integrated,14.0,5,Fair,51,112000
+Lenovo,Intel Core i5,4,8,128,SSD,Integrated,14.0,8,Good,55,76000
+Asus,AMD Ryzen 7,5,16,256,HDD,Integrated,14.0,4,Good,52,204000
+Dell,AMD Ryzen 5,4,16,256,SSD,Dedicated,17.3,5,Good,63,239000
+Dell,Intel Core i5,9,16,1024,SSD,Integrated,14.0,3,Excellent,59,354000
+Acer,Intel Core i5,5,32,512,SSD,Integrated,13.3,7,Excellent,88,172000
+Apple,Apple M1,1,8,512,SSD,Integrated,14.0,1,Fair,45,653000
+Lenovo,Intel Core i7,10,8,256,SSD,Integrated,14.0,1,Good,49,347000
+Lenovo,Intel Core i7,9,4,128,SSD,Integrated,14.0,2,Fair,52,235000
+Lenovo,Intel Core i7,9,8,512,SSD,Integrated,17.3,3,Fair,95,287000
+Apple,Apple M1,1,8,512,SSD,Integrated,15.6,3,Good,60,604000
+Lenovo,AMD Ryzen 5,4,8,1024,SSD,Integrated,14.0,7,Excellent,59,144000
+Lenovo,Intel Core i5,8,16,512,SSD,Integrated,15.6,5,Good,60,186000
+Asus,Intel Core i7,10,8,256,SSD,Integrated,15.6,1,Good,88,407000
+Apple,Intel Core i7,11,8,512,SSD,Integrated,15.6,1,Fair,65,604000
+Dell,Intel Core i3,4,8,1024,SSD,Integrated,14.0,8,Fair,71,79000
+Lenovo,Intel Core i5,5,16,1024,SSD,Integrated,15.6,8,Good,73,133000
+Acer,Intel Core i7,5,16,256,HDD,Integrated,13.3,8,Fair,47,82000
+Lenovo,Intel Core i3,9,8,512,SSD,Integrated,13.3,4,Excellent,81,194000
+HP,AMD Ryzen 5,7,8,512,SSD,Dedicated,13.3,2,Good,46,378000
+Apple,Intel Core i7,11,4,512,SSD,Integrated,13.3,1,Excellent,55,693000
+HP,Intel Core i5,6,8,1024,SSD,Dedicated,15.6,6,Good,49,190000
+HP,Intel Core i7,9,4,256,SSD,Integrated,15.6,4,Good,78,240000
+Lenovo,Intel Core i5,5,8,1024,SSD,Dedicated,15.6,7,Good,83,182000
+HP,Intel Core i5,12,4,128,SSD,Integrated,14.0,1,Excellent,84,273000
+Asus,Intel Core i7,5,8,512,SSD,Integrated,17.3,8,Good,71,115000
+Acer,Intel Core i3,4,8,1024,SSD,Integrated,13.3,8,Good,47,78000
+Acer,Intel Core i3,8,8,1024,SSD,Dedicated,13.3,5,Fair,95,202000
+Asus,Intel Core i5,10,8,512,SSD,Integrated,15.6,2,Excellent,59,281000
+HP,Intel Core i5,8,32,512,SSD,Integrated,14.0,3,Excellent,60,345000
+Lenovo,AMD Ryzen 7,4,16,256,HDD,Integrated,15.6,7,Fair,89,128000
+HP,Intel Core i7,10,16,128,HDD,Dedicated,15.6,2,Excellent,91,540000
+HP,Intel Celeron,5,16,128,SSD,Integrated,15.6,7,Fair,72,52000
+Asus,AMD Ryzen 5,4,16,256,SSD,Integrated,13.3,6,Excellent,71,131000
+Acer,Intel Core i5,6,16,256,SSD,Integrated,17.3,6,Good,76,136000
+Lenovo,Intel Core i3,12,8,128,SSD,Dedicated,15.6,1,Fair,66,323000
+HP,AMD Ryzen 5,5,8,256,SSD,Integrated,15.6,2,Excellent,70,240000
+Apple,Intel Core i7,9,16,256,SSD,Integrated,14.0,3,Fair,52,391000
+HP,Intel Core i7,7,16,128,SSD,Integrated,15.6,6,Excellent,68,188000
+HP,Intel Core i5,8,16,256,SSD,Integrated,15.6,4,Fair,43,157000
+Lenovo,Intel Core i5,5,8,256,SSD,Integrated,14.0,6,Fair,48,90000
+Dell,AMD Ryzen 5,7,8,512,SSD,Integrated,14.0,2,Good,90,271000
+HP,Intel Core i5,11,16,128,SSD,Integrated,15.6,2,Good,84,253000
+Toshiba,Intel Core i7,12,8,256,SSD,Integrated,13.3,1,Excellent,80,406000
+Dell,Intel Core i5,11,4,256,SSD,Integrated,17.3,2,Fair,45,180000
+Lenovo,Intel Celeron,5,16,512,SSD,Integrated,15.6,8,Excellent,70,75000
+Lenovo,Intel Core i7,5,16,256,SSD,Dedicated,14.0,6,Good,100,267000
+Toshiba,Intel Core i3,6,8,256,SSD,Integrated,15.6,5,Fair,56,67000
+Lenovo,Intel Core i5,10,8,256,SSD,Integrated,14.0,1,Good,87,294000
+HP,Intel Core i3,6,8,256,SSD,Integrated,13.3,5,Good,58,99000
+Asus,Intel Core i7,11,16,512,SSD,Integrated,15.6,1,Good,77,426000
+Lenovo,Intel Core i3,5,16,128,SSD,Dedicated,13.3,6,Excellent,80,159000
+Dell,Intel Core i5,7,8,512,SSD,Dedicated,15.6,6,Fair,68,171000
+Apple,Apple M1,1,4,512,SSD,Integrated,17.3,3,Fair,84,482000
+Asus,Intel Core i3,7,16,128,SSD,Integrated,14.0,5,Excellent,90,159000
+Asus,Intel Core i3,9,4,256,SSD,Integrated,15.6,2,Excellent,90,173000
+Lenovo,Intel Core i7,11,16,512,HDD,Integrated,15.6,1,Good,42,400000
+Toshiba,Intel Core i5,9,8,256,SSD,Integrated,17.3,2,Good,51,182000
+Dell,AMD Ryzen 5,2,4,1024,HDD,Integrated,15.6,8,Good,89,75000
+HP,Intel Core i5,9,8,256,HDD,Integrated,15.6,3,Fair,67,137000
+HP,Intel Core i5,8,8,256,SSD,Integrated,13.3,3,Good,44,188000
+HP,Intel Core i3,5,8,128,SSD,Integrated,17.3,6,Fair,40,59000
+Lenovo,AMD Ryzen 5,5,4,128,SSD,Integrated,15.6,5,Fair,100,98000
+Apple,Apple M1,1,4,512,SSD,Integrated,14.0,3,Excellent,67,557000
+Acer,Intel Core i5,5,8,128,SSD,Integrated,13.3,6,Fair,64,83000
+Acer,AMD Ryzen 7,7,16,512,HDD,Integrated,14.0,2,Good,42,318000
+Apple,Intel Core i7,5,16,1024,SSD,Integrated,14.0,6,Good,54,336000
+Toshiba,Intel Core i5,8,8,128,SSD,Dedicated,14.0,5,Fair,60,150000
+Lenovo,AMD Ryzen 5,5,4,256,SSD,Integrated,13.3,4,Good,51,146000
+Lenovo,Intel Celeron,8,16,256,SSD,Integrated,14.0,5,Good,60,102000
+Dell,Intel Core i3,5,16,512,SSD,Dedicated,15.6,8,Fair,41,114000
+Dell,Intel Celeron,9,8,512,HDD,Integrated,13.3,2,Fair,42,100000
+Dell,Intel Core i5,6,8,256,HDD,Dedicated,17.3,7,Good,92,141000
+Lenovo,Intel Core i5,8,16,512,SSD,Integrated,15.6,5,Good,56,184000
+Dell,Intel Celeron,4,8,128,SSD,Integrated,15.6,7,Good,79,52000
+Lenovo,AMD Ryzen 7,3,8,512,SSD,Integrated,15.6,8,Fair,92,110000
+Acer,Intel Core i5,9,4,256,HDD,Integrated,14.0,2,Fair,66,133000
+Asus,Intel Core i7,10,8,256,SSD,Integrated,15.6,1,Good,64,388000
+Dell,Intel Celeron,9,8,512,SSD,Integrated,15.6,2,Good,68,176000
+Dell,Intel Core i5,7,8,512,HDD,Integrated,14.0,6,Good,50,126000
+Dell,AMD Ryzen 5,2,4,128,SSD,Integrated,14.0,8,Good,82,66000
+Dell,Intel Core i3,7,4,512,SSD,Integrated,15.6,4,Fair,80,103000
+Acer,Intel Core i5,6,4,256,SSD,Integrated,14.0,6,Excellent,92,96000
+Dell,Intel Core i3,5,8,256,SSD,Integrated,15.6,6,Good,66,92000
+HP,Intel Core i7,9,8,128,SSD,Integrated,14.0,3,Excellent,47,237000
+Apple,Intel Core i7,5,8,256,SSD,Integrated,15.6,7,Good,100,191000
+Lenovo,AMD Ryzen 5,4,8,256,SSD,Integrated,15.6,6,Good,60,137000
+Apple,Intel Core i5,5,8,256,HDD,Integrated,15.6,8,Good,47,110000
+Acer,Intel Core i5,4,4,256,HDD,Integrated,14.0,8,Fair,80,45000
+Dell,Intel Core i7,9,16,256,SSD,Dedicated,14.0,4,Good,78,361000
+HP,AMD Ryzen 5,4,8,1024,SSD,Integrated,15.6,4,Excellent,88,274000
+HP,Intel Core i7,6,32,256,SSD,Integrated,14.0,6,Good,54,232000
+HP,Intel Core i3,11,8,256,SSD,Integrated,14.0,1,Fair,77,178000
+HP,Intel Core i5,8,8,256,SSD,Integrated,15.6,5,Excellent,93,158000
+HP,Intel Core i5,4,8,256,SSD,Dedicated,17.3,7,Fair,67,110000
+Apple,Intel Core i7,11,8,256,SSD,Integrated,15.6,1,Fair,76,497000
+Asus,Intel Core i3,4,8,512,SSD,Integrated,14.0,8,Fair,77,54000
+Apple,Intel Core i5,6,8,256,SSD,Integrated,17.3,5,Excellent,57,224000
+Lenovo,Intel Core i7,9,8,256,SSD,Dedicated,13.3,3,Excellent,44,406000
+Lenovo,Intel Core i3,11,4,1024,SSD,Integrated,14.0,1,Good,94,293000
+Dell,AMD Ryzen 7,3,16,256,HDD,Integrated,14.0,5,Good,87,208000
+Dell,Intel Core i5,12,8,128,SSD,Dedicated,14.0,1,Fair,73,338000
+Lenovo,Intel Core i7,11,8,256,SSD,Integrated,15.6,1,Good,76,444000
+Lenovo,Intel Core i3,4,16,256,SSD,Integrated,13.3,8,Excellent,61,79000
+Asus,Intel Core i5,7,8,256,SSD,Integrated,14.0,6,Excellent,41,115000
+Lenovo,AMD Ryzen 5,5,8,256,SSD,Integrated,15.6,5,Good,92,155000
+Dell,Intel Core i5,7,4,512,SSD,Integrated,13.3,6,Excellent,50,128000
+HP,Intel Core i5,8,8,256,SSD,Integrated,13.3,5,Good,77,124000
+Acer,AMD Ryzen 7,5,4,256,SSD,Integrated,15.6,2,Fair,54,188000
+Asus,Intel Core i7,10,8,1024,SSD,Integrated,15.6,1,Good,74,473000
+Dell,Intel Core i7,9,8,256,SSD,Dedicated,14.0,2,Good,58,415000
+Toshiba,AMD Ryzen 7,5,8,512,SSD,Integrated,15.6,4,Fair,47,150000
+Apple,Apple M1,1,4,256,SSD,Integrated,13.3,5,Fair,76,326000
+Lenovo,Intel Core i7,11,4,512,SSD,Integrated,13.3,1,Good,63,412000
+Lenovo,Intel Core i7,11,4,512,HDD,Integrated,14.0,2,Good,85,319000
+Dell,Intel Core i3,6,8,256,SSD,Dedicated,17.3,7,Fair,50,97000
+Dell,Intel Core i3,11,16,256,SSD,Integrated,13.3,2,Good,44,261000
+Lenovo,Intel Core i3,11,8,256,SSD,Dedicated,14.0,1,Fair,46,275000
+Acer,Intel Core i5,9,16,512,SSD,Dedicated,14.0,3,Good,56,300000
+Dell,Intel Core i5,11,16,256,SSD,Dedicated,15.6,2,Good,68,423000
+Dell,AMD Ryzen 5,6,16,512,SSD,Integrated,14.0,4,Good,60,235000
+Acer,Intel Core i5,6,8,1024,HDD,Integrated,17.3,5,Excellent,43,116000
+Asus,Intel Core i5,5,8,512,SSD,Integrated,17.3,8,Good,99,97000
+HP,Intel Core i3,4,8,256,SSD,Integrated,14.0,8,Excellent,87,71000
+Asus,Intel Core i7,10,8,256,SSD,Integrated,15.6,3,Good,72,276000
+Lenovo,AMD Ryzen 7,5,4,256,SSD,Integrated,14.0,3,Good,57,211000
+Dell,Intel Celeron,12,8,256,SSD,Integrated,15.6,1,Excellent,61,179000
+HP,Intel Core i7,10,8,256,SSD,Integrated,14.0,1,Fair,96,305000
+Asus,Intel Core i7,6,16,256,SSD,Dedicated,15.6,6,Good,91,266000
+Apple,Apple M1,1,8,1024,SSD,Integrated,15.6,1,Good,80,959000
+Acer,AMD Ryzen 7,3,8,256,HDD,Integrated,13.3,6,Fair,88,107000
+Acer,Intel Core i5,4,16,256,SSD,Integrated,13.3,8,Good,87,93000
+Apple,Intel Core i5,7,8,512,SSD,Integrated,15.6,6,Fair,56,173000
+HP,Intel Core i3,10,32,512,SSD,Integrated,15.6,2,Good,67,299000
+Dell,Intel Core i5,10,4,512,SSD,Integrated,13.3,3,Good,63,188000
+HP,Intel Core i3,6,8,512,SSD,Dedicated,15.6,6,Good,89,172000
+Acer,Intel Core i3,11,8,256,SSD,Dedicated,17.3,1,Good,96,307000
+Acer,Intel Core i7,4,8,512,SSD,Integrated,13.3,8,Excellent,61,109000
+Acer,Intel Core i3,10,16,512,SSD,Integrated,14.0,1,Excellent,64,272000
+Dell,Intel Celeron,8,16,256,HDD,Integrated,15.6,3,Fair,75,116000
+HP,Intel Celeron,7,4,128,SSD,Integrated,13.3,6,Excellent,48,46000
+Lenovo,Intel Core i3,5,4,1024,SSD,Integrated,13.3,7,Fair,78,86000
+Lenovo,AMD Ryzen 7,2,4,256,SSD,Integrated,17.3,7,Excellent,90,131000
+Apple,Intel Core i5,11,8,256,HDD,Integrated,17.3,2,Good,80,353000
+Dell,Intel Core i3,6,4,512,HDD,Integrated,14.0,6,Good,93,76000
+HP,Intel Core i5,4,8,128,HDD,Dedicated,14.0,7,Fair,68,126000
+Dell,Intel Core i3,10,16,256,HDD,Integrated,14.0,2,Excellent,93,199000
+Asus,Intel Core i5,6,16,512,SSD,Integrated,14.0,7,Fair,61,99000
+Lenovo,Intel Core i7,8,8,256,HDD,Integrated,15.6,4,Good,94,203000
+Dell,Intel Core i3,8,16,256,SSD,Integrated,13.3,3,Excellent,80,250000
+HP,Intel Core i3,5,8,512,SSD,Dedicated,15.6,8,Fair,89,101000
+Acer,Intel Core i5,10,32,512,HDD,Integrated,15.6,1,Good,47,344000
+Apple,Apple M1,1,8,256,SSD,Integrated,15.6,5,Good,65,432000
+Lenovo,Intel Celeron,9,8,1024,SSD,Integrated,15.6,4,Good,74,163000
+HP,AMD Ryzen 5,6,8,512,SSD,Integrated,14.0,4,Good,76,177000
+Dell,Intel Core i7,11,8,256,HDD,Integrated,13.3,1,Good,78,364000
+Lenovo,Intel Core i7,4,8,512,SSD,Dedicated,14.0,8,Good,84,165000
+HP,Intel Core i3,10,8,512,SSD,Integrated,14.0,2,Excellent,80,235000
+Dell,Intel Core i7,4,8,128,SSD,Dedicated,15.6,7,Good,84,167000
+Dell,Intel Core i3,8,16,128,SSD,Integrated,13.3,5,Good,95,128000
+HP,Intel Core i7,4,16,512,HDD,Integrated,15.6,8,Good,78,120000
+Acer,Intel Core i3,8,16,256,HDD,Integrated,14.0,5,Good,75,112000
+HP,Intel Celeron,5,16,1024,SSD,Integrated,13.3,6,Good,73,147000
+HP,AMD Ryzen 5,4,4,512,SSD,Dedicated,15.6,7,Good,92,169000
+Acer,AMD Ryzen 5,2,8,512,SSD,Integrated,15.6,7,Fair,64,86000
+Toshiba,Intel Core i3,11,16,128,SSD,Integrated,15.6,2,Excellent,46,179000
+Dell,AMD Ryzen 5,4,8,1024,SSD,Integrated,14.0,3,Excellent,95,325000
+Acer,Intel Core i5,6,8,512,HDD,Integrated,13.3,5,Fair,83,95000
+Toshiba,AMD Ryzen 7,5,8,512,SSD,Dedicated,15.6,2,Fair,85,284000
+HP,Intel Core i3,7,16,1024,SSD,Integrated,14.0,4,Good,95,244000
+Apple,Apple M1,1,8,256,SSD,Integrated,14.0,5,Fair,82,341000
+Apple,Intel Core i5,6,32,256,HDD,Integrated,15.6,6,Excellent,100,304000
+Asus,Intel Core i5,6,16,128,SSD,Integrated,15.6,7,Good,76,111000
+Dell,Intel Core i5,5,16,512,SSD,Integrated,15.6,8,Excellent,76,131000
+Apple,Intel Core i7,4,16,512,SSD,Integrated,14.0,7,Fair,60,198000
+Apple,Apple M1,1,4,256,SSD,Integrated,14.0,3,Good,83,620000
+Lenovo,Intel Core i7,9,8,256,SSD,Integrated,13.3,4,Excellent,94,299000
+HP,Intel Core i5,8,8,512,SSD,Integrated,17.3,5,Fair,60,103000
+Asus,AMD Ryzen 7,4,4,256,SSD,Integrated,15.6,7,Good,67,116000
+Lenovo,Intel Celeron,6,16,512,SSD,Integrated,15.6,5,Good,79,127000
+HP,Intel Core i7,6,4,256,SSD,Integrated,15.6,5,Fair,41,140000
+Dell,Intel Core i3,6,32,256,SSD,Integrated,14.0,6,Excellent,87,190000
+Toshiba,Intel Core i7,9,16,128,SSD,Dedicated,15.6,3,Good,98,403000
+HP,Intel Core i3,12,8,1024,SSD,Integrated,14.0,1,Fair,88,291000
+HP,Intel Core i5,6,8,512,SSD,Integrated,15.6,5,Good,72,153000
+Apple,Intel Core i5,7,4,512,HDD,Integrated,13.3,4,Excellent,74,208000
+Dell,Intel Core i3,10,8,256,SSD,Integrated,15.6,1,Good,78,211000
+Asus,Intel Celeron,7,4,512,SSD,Integrated,15.6,5,Good,56,84000
+Dell,Intel Celeron,7,8,512,SSD,Integrated,15.6,5,Good,92,104000
+Lenovo,Intel Core i5,12,8,512,SSD,Integrated,15.6,1,Good,82,321000
+Lenovo,AMD Ryzen 7,7,8,512,SSD,Dedicated,15.6,2,Good,48,501000
+Dell,Intel Core i7,8,4,256,HDD,Integrated,13.3,5,Good,62,155000
+Acer,Intel Core i7,11,8,512,HDD,Integrated,15.6,1,Fair,76,306000
+HP,Intel Core i5,7,16,512,HDD,Integrated,15.6,5,Fair,79,133000
+HP,Intel Celeron,4,16,512,HDD,Integrated,17.3,8,Excellent,84,63000
+Asus,AMD Ryzen 5,7,4,1024,SSD,Integrated,15.6,2,Fair,49,231000
+Toshiba,AMD Ryzen 5,6,8,256,SSD,Integrated,13.3,4,Excellent,90,156000
+Dell,Intel Core i5,4,8,256,SSD,Integrated,15.6,8,Fair,45,68000
+HP,Intel Core i3,6,16,1024,SSD,Integrated,14.0,6,Good,90,191000
+Lenovo,Intel Core i3,8,4,1024,SSD,Dedicated,14.0,3,Excellent,57,307000
+Lenovo,Intel Core i5,4,16,256,SSD,Integrated,13.3,8,Fair,81,68000
+Dell,Intel Core i5,4,4,128,SSD,Integrated,17.3,7,Good,84,74000
+Lenovo,Intel Core i7,7,8,256,HDD,Integrated,14.0,4,Excellent,54,221000
+Dell,Intel Core i7,4,8,256,HDD,Integrated,15.6,8,Good,45,98000
+Acer,Intel Celeron,9,8,512,SSD,Integrated,13.3,2,Good,71,147000
+Lenovo,Intel Core i3,9,8,512,SSD,Integrated,14.0,2,Excellent,57,225000
+HP,Intel Core i5,5,4,128,SSD,Integrated,15.6,6,Excellent,84,104000
+Apple,Apple M1,1,8,256,SSD,Integrated,14.0,2,Fair,83,604000
+HP,Intel Celeron,10,16,512,SSD,Integrated,15.6,3,Excellent,91,174000
+Lenovo,Intel Core i5,5,32,256,SSD,Integrated,14.0,6,Excellent,82,207000
+Dell,Intel Core i5,4,4,256,HDD,Integrated,14.0,8,Good,41,59000
+Lenovo,Intel Core i7,5,4,256,SSD,Dedicated,14.0,6,Excellent,91,225000
+Dell,AMD Ryzen 7,6,8,512,SSD,Dedicated,15.6,1,Good,44,500000
+Asus,Intel Celeron,9,8,512,SSD,Integrated,14.0,3,Good,85,149000
+HP,Intel Core i5,8,8,512,SSD,Integrated,13.3,4,Good,49,211000
+Dell,AMD Ryzen 5,6,16,256,SSD,Dedicated,14.0,3,Good,69,398000
+Lenovo,Intel Core i7,10,4,512,SSD,Dedicated,17.3,1,Excellent,61,575000
+Asus,Intel Core i3,7,8,1024,HDD,Integrated,13.3,5,Good,66,94000
+Acer,Intel Core i3,5,16,256,HDD,Dedicated,15.6,6,Fair,50,134000
+HP,Intel Core i7,12,4,512,SSD,Integrated,15.6,1,Fair,41,318000
+Dell,Intel Core i5,7,16,512,SSD,Integrated,14.0,4,Excellent,70,281000
+Acer,AMD Ryzen 7,3,16,512,SSD,Integrated,17.3,6,Fair,48,131000
+Apple,Intel Core i5,12,16,256,SSD,Dedicated,15.6,1,Excellent,94,798000
+Lenovo,Intel Core i5,10,8,512,SSD,Integrated,15.6,2,Fair,83,206000
+HP,AMD Ryzen 5,3,8,256,SSD,Integrated,15.6,6,Good,91,118000
+Dell,Intel Core i5,6,16,1024,HDD,Integrated,15.6,6,Good,49,135000
+Acer,Intel Core i7,7,16,512,HDD,Integrated,14.0,5,Good,93,181000
+Acer,Intel Core i5,9,8,512,SSD,Dedicated,15.6,4,Good,68,235000
+HP,Intel Core i5,12,16,128,HDD,Integrated,14.0,1,Fair,62,254000
+Dell,Intel Core i5,9,16,512,SSD,Dedicated,15.6,3,Good,83,381000
+Toshiba,Intel Core i3,7,8,256,SSD,Integrated,15.6,4,Excellent,68,99000
+Asus,Intel Core i3,9,4,256,SSD,Integrated,17.3,2,Fair,52,113000
+HP,Intel Celeron,9,8,1024,SSD,Integrated,14.0,4,Good,59,149000
+Apple,Intel Core i5,10,16,512,SSD,Dedicated,13.3,2,Good,72,718000
+HP,Intel Core i5,7,4,1024,SSD,Integrated,15.6,5,Good,93,192000
+Lenovo,AMD Ryzen 5,3,16,256,SSD,Integrated,15.6,7,Good,91,124000
+Dell,Intel Core i5,4,8,512,SSD,Integrated,15.6,8,Good,45,87000
+Apple,Apple M1,1,8,1024,SSD,Integrated,14.0,4,Good,56,651000
+Acer,Intel Core i5,11,32,512,SSD,Dedicated,15.6,1,Good,69,632000
+Apple,Intel Core i7,11,16,1024,HDD,Integrated,15.6,2,Fair,92,630000
+Dell,Intel Core i7,10,4,512,SSD,Integrated,15.6,3,Good,54,294000
+Dell,Intel Core i7,7,16,128,HDD,Dedicated,15.6,5,Good,93,298000
+HP,Intel Core i3,11,4,256,SSD,Integrated,14.0,2,Good,43,150000
+HP,Intel Core i3,4,32,256,SSD,Integrated,13.3,8,Good,60,116000
+Apple,Intel Core i5,7,4,128,SSD,Integrated,15.6,5,Excellent,51,189000
+Lenovo,Intel Core i5,9,4,512,SSD,Integrated,15.6,2,Fair,91,190000
+HP,Intel Core i3,10,16,128,HDD,Integrated,15.6,2,Good,46,162000
+Dell,Intel Core i7,12,8,512,HDD,Integrated,15.6,1,Good,75,369000
+Dell,Intel Core i7,10,16,1024,HDD,Integrated,15.6,2,Good,54,433000
+Dell,Intel Celeron,9,16,256,SSD,Integrated,15.6,2,Good,98,174000
+Toshiba,Intel Core i5,4,8,128,SSD,Dedicated,13.3,7,Good,63,122000
+HP,AMD Ryzen 5,5,4,128,SSD,Integrated,15.6,2,Fair,53,169000
+HP,Intel Core i5,11,8,256,HDD,Integrated,13.3,2,Good,77,225000
+Lenovo,Intel Core i7,11,16,512,SSD,Integrated,15.6,1,Excellent,52,524000
+HP,Intel Core i7,10,8,128,HDD,Integrated,14.0,3,Good,45,229000
+HP,AMD Ryzen 5,5,16,1024,SSD,Integrated,15.6,1,Good,58,373000
+Acer,Intel Core i7,9,8,1024,SSD,Integrated,14.0,3,Good,88,384000
+HP,AMD Ryzen 5,2,8,256,SSD,Integrated,13.3,7,Good,62,95000
+HP,Intel Core i5,7,16,512,HDD,Integrated,14.0,5,Excellent,88,190000
+Lenovo,Intel Core i5,5,16,512,SSD,Integrated,14.0,8,Fair,43,88000
+Lenovo,Intel Core i3,9,32,128,SSD,Integrated,14.0,3,Good,75,250000
+HP,AMD Ryzen 5,5,8,512,HDD,Integrated,15.6,5,Good,58,117000
+Dell,Intel Core i5,8,4,256,SSD,Dedicated,14.0,4,Excellent,44,259000
+Lenovo,AMD Ryzen 5,3,4,1024,SSD,Integrated,15.6,5,Good,88,199000
+Dell,Intel Celeron,4,4,128,SSD,Integrated,15.6,7,Good,46,40000
+Dell,Intel Core i7,6,8,128,SSD,Integrated,14.0,6,Fair,95,145000
+Lenovo,AMD Ryzen 5,3,8,512,HDD,Integrated,15.6,8,Good,42,76000
+Lenovo,AMD Ryzen 7,4,8,256,SSD,Integrated,15.6,3,Good,71,253000
+Lenovo,Intel Celeron,7,8,256,SSD,Integrated,15.6,5,Excellent,61,106000
+Apple,Intel Core i7,8,8,512,SSD,Integrated,14.0,3,Good,78,440000
+Lenovo,Intel Core i5,12,16,256,HDD,Integrated,15.6,1,Fair,78,254000
+HP,Intel Core i5,9,8,256,SSD,Integrated,15.6,3,Excellent,51,192000
+HP,Intel Core i7,9,4,1024,SSD,Integrated,15.6,3,Good,47,284000
+Dell,Intel Core i3,8,8,1024,HDD,Integrated,17.3,3,Good,43,165000
+Lenovo,Intel Celeron,6,8,256,HDD,Integrated,17.3,5,Good,75,63000
+HP,Intel Core i5,7,8,256,SSD,Integrated,17.3,6,Fair,54,101000
+Lenovo,Intel Core i5,9,4,512,SSD,Integrated,15.6,3,Good,47,182000
+Lenovo,Intel Celeron,10,16,128,SSD,Integrated,15.6,3,Good,60,125000
+Acer,AMD Ryzen 7,2,8,512,SSD,Integrated,14.0,8,Fair,86,96000
+HP,AMD Ryzen 7,6,8,1024,SSD,Integrated,15.6,2,Good,40,377000
+Asus,Intel Core i7,6,32,256,SSD,Integrated,15.6,7,Good,44,174000
+Dell,Intel Core i7,5,8,512,SSD,Integrated,15.6,6,Good,57,180000
+Dell,AMD Ryzen 5,5,32,256,SSD,Integrated,15.6,1,Good,42,388000
+Lenovo,Intel Celeron,7,16,256,SSD,Integrated,15.6,6,Good,56,87000
+Apple,Apple M1,1,16,512,SSD,Integrated,17.3,4,Fair,93,451000
+Lenovo,Intel Core i5,7,8,1024,SSD,Dedicated,15.6,6,Good,73,233000
+Lenovo,Intel Core i5,4,8,512,SSD,Integrated,14.0,7,Excellent,57,116000
+Asus,Intel Core i3,8,16,1024,HDD,Integrated,15.6,5,Good,87,133000
+Lenovo,Intel Celeron,10,4,128,SSD,Integrated,17.3,1,Good,87,131000
+Apple,Intel Core i7,6,16,512,HDD,Integrated,15.6,7,Excellent,92,276000
+Asus,Intel Celeron,8,8,128,HDD,Integrated,13.3,3,Good,85,92000
+Dell,Intel Celeron,10,8,1024,HDD,Integrated,14.0,2,Good,41,153000
+Dell,Intel Core i7,5,4,256,SSD,Dedicated,14.0,8,Good,50,164000
+Acer,AMD Ryzen 7,5,4,128,SSD,Integrated,17.3,1,Good,80,300000
+Lenovo,Intel Core i5,5,8,256,SSD,Dedicated,14.0,8,Excellent,94,157000
+Dell,Intel Core i3,11,8,128,SSD,Integrated,15.6,2,Excellent,40,153000
+Apple,Apple M1,1,8,256,SSD,Integrated,15.6,2,Good,89,624000
+HP,AMD Ryzen 7,7,16,512,SSD,Integrated,15.6,2,Good,89,416000
+HP,Intel Core i5,8,8,512,SSD,Integrated,14.0,4,Good,57,162000
+HP,Intel Core i5,10,8,128,SSD,Dedicated,15.6,3,Good,55,292000
+HP,AMD Ryzen 7,4,16,512,HDD,Integrated,14.0,5,Good,94,194000
+Dell,Intel Celeron,9,16,256,HDD,Integrated,14.0,2,Good,98,190000
+Dell,Intel Core i5,8,4,256,SSD,Integrated,13.3,4,Fair,56,124000
+Dell,Intel Core i7,5,4,1024,SSD,Integrated,15.6,6,Good,86,177000
+Lenovo,Intel Core i7,12,8,512,SSD,Integrated,17.3,1,Fair,47,329000
+Dell,Intel Core i7,10,32,256,SSD,Dedicated,15.6,2,Fair,88,514000
+Lenovo,Intel Core i7,10,8,128,SSD,Integrated,17.3,2,Good,67,295000
+Apple,Intel Core i7,8,8,256,SSD,Dedicated,15.6,3,Good,44,537000
+Lenovo,Intel Core i5,9,32,128,HDD,Integrated,15.6,4,Good,61,235000
+Toshiba,Intel Core i7,10,8,128,SSD,Integrated,15.6,3,Excellent,64,232000
+Lenovo,AMD Ryzen 5,2,16,512,SSD,Dedicated,14.0,7,Fair,49,150000
+Lenovo,Intel Core i3,8,8,256,HDD,Integrated,14.0,5,Fair,41,63000
+Lenovo,Intel Core i7,4,8,256,HDD,Integrated,14.0,8,Good,80,111000
+Toshiba,AMD Ryzen 5,2,16,512,SSD,Integrated,15.6,7,Good,52,109000
+HP,Intel Core i5,9,16,128,HDD,Integrated,15.6,4,Fair,86,147000
+Dell,Intel Core i7,7,8,1024,HDD,Dedicated,14.0,5,Good,95,282000
+Dell,Intel Core i7,7,16,512,SSD,Dedicated,13.3,5,Excellent,50,351000
+HP,Intel Core i7,5,8,256,HDD,Dedicated,15.6,8,Excellent,51,149000
+HP,AMD Ryzen 5,5,8,512,HDD,Integrated,15.6,4,Good,41,138000
+HP,Intel Core i5,10,8,256,SSD,Integrated,14.0,1,Excellent,63,312000
+Dell,Intel Core i5,9,4,256,HDD,Integrated,14.0,2,Excellent,63,199000
+Dell,Intel Core i3,7,8,512,SSD,Integrated,15.6,4,Good,94,153000
+Acer,Intel Core i5,7,16,128,SSD,Integrated,14.0,4,Good,74,163000
+HP,Intel Core i3,9,8,256,SSD,Integrated,13.3,3,Good,98,156000
+Lenovo,Intel Core i7,7,16,256,SSD,Dedicated,15.6,6,Excellent,95,310000
+Asus,Intel Core i5,4,8,128,SSD,Integrated,14.0,8,Good,90,78000
+Dell,AMD Ryzen 7,5,4,512,SSD,Dedicated,13.3,2,Fair,95,372000
+HP,Intel Core i7,10,16,256,SSD,Integrated,15.6,3,Good,92,323000
+Dell,Intel Core i5,10,4,1024,SSD,Integrated,14.0,2,Excellent,58,298000
+Lenovo,Intel Core i7,6,8,1024,SSD,Dedicated,13.3,6,Fair,90,242000
+Lenovo,Intel Core i7,7,32,256,SSD,Integrated,15.6,4,Good,84,319000
+HP,Intel Core i5,7,8,256,HDD,Integrated,15.6,6,Good,45,96000
+HP,Intel Core i7,5,8,256,SSD,Integrated,14.0,7,Good,46,110000
+Lenovo,Intel Core i7,7,4,512,SSD,Integrated,13.3,5,Excellent,89,246000
+HP,Intel Core i3,10,16,512,SSD,Integrated,14.0,1,Good,62,291000
+Lenovo,Intel Core i5,8,16,256,HDD,Integrated,15.6,4,Good,65,173000
+Dell,Intel Celeron,7,4,1024,HDD,Integrated,15.6,4,Fair,41,57000
+Dell,Intel Core i5,4,4,256,SSD,Dedicated,14.0,8,Good,80,98000
+Toshiba,AMD Ryzen 5,3,8,512,SSD,Dedicated,15.6,6,Good,87,202000
+Lenovo,Intel Core i5,7,4,256,SSD,Dedicated,14.0,5,Fair,41,166000
+Asus,Intel Core i5,4,4,128,SSD,Dedicated,14.0,8,Excellent,77,99000
+HP,Intel Core i5,7,8,512,HDD,Integrated,14.0,5,Good,97,130000
+HP,Intel Celeron,10,16,256,SSD,Integrated,15.6,3,Excellent,41,138000
+Asus,AMD Ryzen 5,6,8,128,SSD,Integrated,15.6,3,Fair,95,162000
+Acer,AMD Ryzen 7,6,32,128,SSD,Dedicated,17.3,1,Excellent,79,639000
+Dell,Intel Core i5,12,4,512,SSD,Integrated,13.3,1,Excellent,91,313000
+Dell,Intel Core i5,8,16,512,SSD,Integrated,14.0,5,Good,71,209000
+Toshiba,AMD Ryzen 7,4,8,1024,HDD,Integrated,13.3,4,Good,71,180000
+Asus,Intel Core i7,12,8,256,HDD,Integrated,15.6,1,Good,97,360000
+Apple,Intel Core i5,6,8,128,HDD,Integrated,13.3,7,Excellent,48,136000
+Apple,Apple M1,1,4,128,SSD,Integrated,15.6,3,Excellent,73,487000
+HP,AMD Ryzen 5,3,16,512,SSD,Dedicated,14.0,5,Good,59,227000
+Asus,Intel Core i3,8,4,256,SSD,Integrated,15.6,4,Fair,66,81000
+Toshiba,Intel Core i7,8,4,256,SSD,Integrated,15.6,5,Good,97,123000
+HP,AMD Ryzen 7,4,8,256,SSD,Integrated,17.3,5,Excellent,63,176000
+Dell,AMD Ryzen 5,3,16,256,SSD,Integrated,14.0,8,Fair,41,79000
+Dell,Intel Core i3,7,8,256,HDD,Dedicated,15.6,4,Fair,42,167000
+Lenovo,Intel Core i5,8,4,256,SSD,Integrated,14.0,5,Excellent,71,135000
+HP,Intel Core i5,4,8,512,SSD,Integrated,14.0,7,Excellent,55,118000
+Asus,Intel Core i5,12,8,512,SSD,Integrated,14.0,1,Good,47,353000
+Asus,Intel Core i5,8,8,128,SSD,Integrated,15.6,5,Excellent,80,142000
+Lenovo,Intel Core i5,5,8,512,HDD,Integrated,17.3,8,Excellent,79,82000
+Acer,Intel Core i3,6,8,512,SSD,Integrated,14.0,5,Good,69,108000
+Apple,Intel Core i7,5,16,128,SSD,Dedicated,17.3,6,Good,99,338000
+HP,AMD Ryzen 5,2,16,512,SSD,Integrated,14.0,6,Good,92,150000
+Asus,Intel Core i5,5,16,256,SSD,Integrated,15.6,8,Good,54,109000
+Acer,Intel Core i5,10,4,512,SSD,Integrated,14.0,1,Good,71,290000
+Acer,Intel Celeron,6,8,512,SSD,Integrated,15.6,7,Good,48,60000
+Lenovo,AMD Ryzen 7,3,8,512,SSD,Integrated,17.3,6,Fair,96,153000
+Asus,Intel Core i3,4,16,128,SSD,Integrated,14.0,7,Good,98,72000
+Apple,Intel Core i5,5,8,128,SSD,Dedicated,14.0,8,Good,96,179000
+Apple,Intel Core i7,10,8,256,SSD,Integrated,14.0,3,Fair,91,386000
+Apple,Apple M1,1,4,256,SSD,Integrated,15.6,1,Good,58,670000
+Lenovo,Intel Core i7,12,4,256,SSD,Integrated,13.3,1,Good,42,373000
+Toshiba,AMD Ryzen 7,5,4,256,SSD,Dedicated,14.0,2,Good,62,306000
+Lenovo,Intel Core i5,10,4,128,SSD,Integrated,15.6,2,Fair,95,168000
+Dell,Intel Core i5,6,32,512,HDD,Dedicated,15.6,6,Excellent,41,222000
+Toshiba,Intel Core i3,8,16,1024,HDD,Integrated,13.3,5,Excellent,65,109000
+Lenovo,Intel Core i5,6,8,512,SSD,Dedicated,14.0,7,Fair,53,131000
+Lenovo,Intel Celeron,7,8,256,SSD,Integrated,14.0,6,Fair,50,51000
+HP,Intel Core i5,12,8,512,SSD,Integrated,14.0,1,Good,67,309000
+Lenovo,AMD Ryzen 5,2,16,512,SSD,Integrated,13.3,8,Excellent,43,118000
+Dell,Intel Core i7,5,4,512,SSD,Integrated,13.3,8,Fair,63,101000
+Lenovo,Intel Celeron,5,16,512,HDD,Integrated,17.3,6,Good,87,81000
+Acer,AMD Ryzen 7,6,16,256,HDD,Integrated,15.6,4,Excellent,51,211000
+HP,AMD Ryzen 5,4,8,128,SSD,Integrated,17.3,5,Good,43,122000
+Dell,Intel Celeron,6,16,512,HDD,Integrated,15.6,7,Good,58,64000
+Lenovo,Intel Core i5,4,8,512,SSD,Integrated,15.6,8,Fair,40,74000
+Acer,Intel Core i5,7,8,256,SSD,Integrated,15.6,4,Good,82,155000
+Dell,Intel Celeron,10,8,256,SSD,Integrated,15.6,3,Fair,92,108000
+Asus,Intel Core i5,9,8,512,HDD,Integrated,15.6,4,Good,63,152000
+Apple,Apple M1,1,8,256,SSD,Integrated,15.6,1,Excellent,75,843000
+HP,Intel Core i5,7,32,256,SSD,Integrated,13.3,6,Excellent,41,193000
+HP,Intel Core i5,9,8,128,SSD,Integrated,17.3,4,Fair,100,124000
+HP,Intel Core i7,4,16,1024,SSD,Integrated,13.3,7,Good,85,182000
+Toshiba,Intel Celeron,10,4,256,SSD,Integrated,17.3,1,Fair,92,84000
+Apple,Apple M1,1,4,256,SSD,Integrated,15.6,4,Good,62,416000
+Dell,AMD Ryzen 7,3,4,1024,SSD,Integrated,14.0,5,Good,84,221000
+Lenovo,Intel Core i7,4,32,256,SSD,Integrated,15.6,8,Good,96,169000
+Asus,AMD Ryzen 5,4,8,512,SSD,Integrated,14.0,6,Good,55,129000
+Dell,Intel Core i5,5,8,256,SSD,Integrated,13.3,7,Good,53,102000
+Acer,Intel Core i7,6,16,256,SSD,Integrated,14.0,5,Good,99,189000
+HP,Intel Core i5,9,16,1024,SSD,Integrated,17.3,4,Good,54,258000
+HP,AMD Ryzen 5,5,8,512,SSD,Integrated,15.6,5,Good,78,156000
+Dell,AMD Ryzen 7,2,8,512,HDD,Integrated,15.6,8,Fair,78,91000
+Lenovo,Intel Core i7,5,8,256,SSD,Integrated,14.0,8,Good,52,108000
+Dell,Intel Core i5,6,8,1024,SSD,Integrated,15.6,6,Good,54,149000
+Asus,Intel Core i7,9,16,256,SSD,Integrated,17.3,2,Good,65,359000
+Apple,Intel Core i5,12,16,256,SSD,Integrated,15.6,1,Excellent,40,523000
+Lenovo,Intel Core i7,12,4,1024,HDD,Integrated,17.3,1,Fair,62,326000
+HP,Intel Core i5,10,8,128,SSD,Integrated,15.6,1,Fair,72,202000
+Dell,Intel Core i3,6,32,512,HDD,Integrated,14.0,7,Good,90,136000
+Lenovo,Intel Core i3,10,16,256,SSD,Integrated,15.6,3,Excellent,88,236000
+Lenovo,Intel Core i5,8,4,256,SSD,Integrated,14.0,3,Fair,70,162000
+Acer,Intel Core i5,5,16,256,SSD,Integrated,13.3,6,Good,100,128000
+HP,Intel Core i5,7,4,512,SSD,Integrated,17.3,6,Excellent,85,143000
+HP,Intel Core i5,4,8,1024,HDD,Integrated,14.0,8,Fair,41,61000
+Acer,AMD Ryzen 5,5,16,512,HDD,Integrated,14.0,5,Good,53,125000
+Lenovo,Intel Core i3,10,16,128,SSD,Integrated,14.0,3,Good,60,182000
+Asus,Intel Core i5,5,4,128,SSD,Integrated,15.6,6,Excellent,78,107000
+Lenovo,Intel Core i7,12,4,1024,SSD,Dedicated,17.3,1,Good,66,642000
+Toshiba,Intel Core i3,8,8,128,SSD,Integrated,14.0,3,Good,86,109000
+Lenovo,Intel Core i7,11,8,256,SSD,Integrated,13.3,2,Good,76,343000
+Toshiba,Intel Core i7,10,8,512,SSD,Integrated,15.6,2,Fair,66,278000
+Lenovo,Intel Core i7,6,16,256,SSD,Integrated,15.6,7,Excellent,99,176000
+Apple,Apple M1,1,16,256,SSD,Integrated,15.6,4,Good,81,493000
+Asus,AMD Ryzen 7,3,8,128,SSD,Integrated,15.6,8,Excellent,48,113000
+Asus,Intel Core i3,9,8,128,SSD,Integrated,15.6,3,Excellent,98,147000
+Dell,Intel Core i7,9,4,512,SSD,Integrated,14.0,4,Excellent,87,269000
+Apple,Intel Core i5,10,32,128,SSD,Integrated,14.0,1,Fair,88,595000
+Acer,Intel Core i7,6,16,512,SSD,Integrated,15.6,6,Good,41,168000
+Lenovo,Intel Core i5,7,16,256,SSD,Integrated,14.0,4,Excellent,67,236000
+Dell,AMD Ryzen 5,5,4,512,SSD,Integrated,15.6,1,Excellent,86,342000
+Apple,Intel Core i5,11,8,1024,SSD,Integrated,14.0,1,Excellent,96,628000
+HP,Intel Celeron,6,4,512,SSD,Integrated,14.0,7,Good,76,61000
+Acer,Intel Core i5,9,8,1024,SSD,Integrated,17.3,2,Fair,72,253000
+HP,Intel Core i7,10,32,256,SSD,Integrated,15.6,2,Good,98,457000
+Lenovo,Intel Celeron,7,32,512,SSD,Integrated,13.3,6,Excellent,52,175000
+Dell,Intel Core i3,6,8,1024,SSD,Integrated,15.6,5,Good,96,176000
+Lenovo,Intel Core i7,5,16,512,SSD,Integrated,15.6,6,Good,88,167000
+Dell,AMD Ryzen 5,5,8,256,HDD,Integrated,15.6,2,Excellent,61,219000
+Asus,Intel Core i5,6,8,128,SSD,Integrated,14.0,6,Good,97,95000
+Lenovo,Intel Celeron,8,8,128,SSD,Integrated,15.6,5,Good,41,67000
+Acer,Intel Core i5,6,16,512,SSD,Integrated,14.0,5,Good,44,148000
+Dell,AMD Ryzen 7,5,8,256,SSD,Integrated,14.0,4,Fair,51,185000
+HP,Intel Core i3,7,8,512,SSD,Integrated,17.3,6,Good,78,111000
+Lenovo,Intel Core i5,4,8,1024,SSD,Integrated,15.6,7,Good,63,132000
+HP,Intel Core i5,11,8,512,SSD,Integrated,17.3,1,Fair,55,241000
+Dell,Intel Core i5,7,8,256,SSD,Integrated,17.3,6,Excellent,65,120000
+HP,Intel Core i3,11,8,256,SSD,Integrated,17.3,1,Excellent,69,207000
+Lenovo,Intel Core i5,9,8,1024,SSD,Integrated,17.3,4,Fair,62,204000
+Asus,Intel Core i7,11,16,128,SSD,Integrated,15.6,2,Fair,87,312000
+Asus,Intel Core i5,9,16,256,SSD,Dedicated,13.3,2,Excellent,75,439000
+Dell,Intel Core i3,7,8,512,SSD,Integrated,15.6,4,Good,46,141000
+HP,Intel Celeron,10,16,128,SSD,Integrated,15.6,2,Fair,82,123000
+HP,Intel Core i5,12,16,256,SSD,Integrated,15.6,1,Excellent,42,337000
+Dell,Intel Core i3,4,8,512,SSD,Integrated,15.6,8,Good,86,81000
+Asus,Intel Core i7,7,16,256,SSD,Integrated,14.0,5,Good,40,187000
+Asus,Intel Core i5,8,8,512,HDD,Dedicated,14.0,5,Good,69,196000
+HP,Intel Core i7,9,8,512,SSD,Integrated,15.6,2,Excellent,46,352000
+HP,Intel Core i3,10,16,512,SSD,Dedicated,14.0,3,Excellent,58,302000
+Lenovo,Intel Core i3,5,8,512,SSD,Integrated,15.6,7,Good,98,83000
+Acer,AMD Ryzen 5,5,16,512,SSD,Integrated,15.6,2,Fair,58,224000
+Dell,Intel Core i3,9,16,512,SSD,Integrated,17.3,4,Excellent,52,214000
+Toshiba,Intel Core i7,12,32,256,HDD,Integrated,15.6,1,Excellent,43,439000
+Lenovo,Intel Core i7,9,16,512,HDD,Dedicated,17.3,4,Fair,93,323000
+HP,Intel Core i5,5,4,512,SSD,Dedicated,15.6,7,Fair,64,126000
+Lenovo,Intel Core i7,9,16,512,SSD,Integrated,14.0,2,Fair,76,341000
+Lenovo,Intel Core i5,6,16,1024,SSD,Integrated,14.0,5,Good,99,200000
+HP,Intel Core i5,5,8,256,SSD,Integrated,15.6,7,Fair,45,75000
+HP,Intel Core i5,5,16,256,SSD,Integrated,17.3,8,Good,47,74000
+HP,Intel Core i7,12,4,512,SSD,Integrated,14.0,1,Good,87,375000
+HP,Intel Core i5,4,4,256,HDD,Integrated,14.0,8,Excellent,83,66000
+Asus,Intel Core i5,11,8,256,SSD,Integrated,14.0,2,Good,54,245000
+HP,AMD Ryzen 5,3,8,512,SSD,Integrated,14.0,8,Good,55,102000
+Dell,Intel Core i5,7,8,128,HDD,Integrated,17.3,6,Fair,77,94000
+Dell,AMD Ryzen 7,2,4,128,SSD,Integrated,15.6,6,Fair,95,106000
+HP,Intel Core i5,5,8,1024,SSD,Integrated,15.6,6,Good,70,153000
+Lenovo,Intel Core i3,4,16,512,SSD,Dedicated,15.6,8,Good,84,130000
+Acer,Intel Core i5,5,4,256,SSD,Dedicated,17.3,8,Good,90,109000
+Lenovo,Intel Core i5,9,16,512,SSD,Integrated,17.3,3,Fair,47,215000
+HP,Intel Core i3,9,8,1024,HDD,Integrated,17.3,4,Good,62,107000
+Dell,Intel Core i5,7,4,512,SSD,Integrated,15.6,4,Fair,82,159000
+Acer,Intel Core i5,7,16,512,SSD,Integrated,15.6,4,Good,99,241000
+Acer,Intel Core i5,6,8,512,HDD,Dedicated,13.3,7,Good,71,128000
+Acer,Intel Core i5,4,16,512,SSD,Dedicated,13.3,8,Fair,57,104000
+Lenovo,Intel Core i5,10,8,256,HDD,Integrated,13.3,1,Good,41,259000
+Asus,AMD Ryzen 7,2,32,128,HDD,Integrated,17.3,8,Good,78,134000
+HP,Intel Core i7,9,8,512,SSD,Integrated,14.0,3,Good,47,333000
+HP,AMD Ryzen 5,3,4,256,SSD,Integrated,13.3,6,Fair,81,85000
+HP,Intel Core i5,8,8,256,SSD,Integrated,13.3,5,Fair,45,118000
+Lenovo,Intel Core i5,9,32,256,SSD,Integrated,15.6,2,Good,73,378000
+HP,Intel Core i5,10,8,1024,SSD,Integrated,15.6,3,Good,64,270000
+Lenovo,Intel Core i7,6,8,1024,HDD,Integrated,15.6,7,Excellent,91,154000
+Lenovo,Intel Core i5,10,4,512,SSD,Integrated,13.3,2,Good,46,236000
+Dell,Intel Core i3,8,32,256,SSD,Dedicated,15.6,4,Fair,66,224000
+Dell,Intel Core i3,10,8,256,HDD,Integrated,17.3,2,Good,49,145000
+Dell,Intel Core i5,12,16,512,SSD,Integrated,15.6,1,Fair,92,331000
+Dell,Intel Core i3,9,4,256,HDD,Integrated,15.6,4,Good,75,90000
+Dell,Intel Core i3,5,32,512,HDD,Integrated,15.6,7,Excellent,64,135000
+Lenovo,Intel Core i5,4,8,256,SSD,Integrated,14.0,8,Good,85,77000
+Toshiba,Intel Core i5,7,4,512,SSD,Integrated,14.0,4,Good,61,153000
+Dell,Intel Core i3,7,4,512,HDD,Integrated,15.6,4,Fair,48,66000
+Dell,Intel Core i7,4,16,1024,SSD,Integrated,14.0,8,Fair,42,124000
+Lenovo,AMD Ryzen 5,2,8,256,SSD,Integrated,17.3,7,Good,94,102000
+Dell,Intel Core i7,8,8,512,HDD,Integrated,14.0,4,Good,68,234000
+Asus,Intel Core i3,9,16,256,SSD,Integrated,13.3,3,Good,53,169000
+Apple,Intel Core i7,6,16,1024,SSD,Integrated,17.3,7,Good,92,334000
+HP,AMD Ryzen 5,5,8,1024,HDD,Integrated,15.6,2,Fair,51,192000
+Acer,Intel Core i5,9,4,256,HDD,Integrated,13.3,4,Fair,64,99000
+HP,AMD Ryzen 7,6,4,512,SSD,Integrated,15.6,2,Fair,87,232000
+Acer,Intel Core i5,9,8,512,SSD,Integrated,14.0,4,Excellent,79,198000
+Dell,Intel Core i7,9,16,256,SSD,Integrated,15.6,2,Good,68,404000
+HP,Intel Core i7,6,4,256,SSD,Integrated,15.6,5,Good,78,175000
+Lenovo,Intel Core i5,9,4,512,SSD,Integrated,15.6,2,Good,58,218000
+HP,Intel Core i7,5,8,512,SSD,Integrated,17.3,7,Good,70,156000
+HP,Intel Core i5,10,8,256,SSD,Integrated,15.6,2,Excellent,96,278000
+Acer,Intel Core i3,4,32,512,SSD,Integrated,14.0,7,Good,82,132000
+Lenovo,Intel Core i5,4,16,256,SSD,Integrated,15.6,8,Fair,99,87000
+Asus,Intel Core i5,10,16,512,SSD,Integrated,15.6,1,Good,52,365000
+Lenovo,Intel Core i5,6,16,512,SSD,Dedicated,15.6,6,Good,80,253000
+Dell,AMD Ryzen 7,5,8,256,SSD,Integrated,17.3,3,Fair,92,228000
+Lenovo,Intel Core i3,9,16,128,SSD,Integrated,15.6,3,Good,83,154000
+Dell,Intel Core i7,9,8,512,SSD,Dedicated,15.6,2,Excellent,73,485000
+Dell,Intel Core i7,7,8,256,SSD,Integrated,17.3,4,Good,77,247000
+Lenovo,Intel Core i3,5,4,512,HDD,Integrated,13.3,7,Good,52,51000
+Toshiba,Intel Core i3,4,8,512,SSD,Integrated,13.3,8,Fair,88,46000
+Toshiba,Intel Core i5,12,8,512,HDD,Integrated,17.3,1,Good,86,218000
+Dell,Intel Core i7,11,32,1024,SSD,Integrated,15.6,1,Good,80,655000
+HP,Intel Core i3,12,8,512,SSD,Integrated,14.0,1,Good,99,259000
+Lenovo,Intel Core i3,9,4,512,SSD,Integrated,15.6,4,Fair,72,109000
+Dell,Intel Core i5,5,16,512,SSD,Integrated,13.3,8,Good,48,110000
+HP,AMD Ryzen 5,5,8,512,HDD,Integrated,17.3,1,Good,68,212000
+Apple,Intel Core i5,4,32,256,SSD,Integrated,14.0,7,Good,100,223000
+Lenovo,Intel Core i3,5,4,512,SSD,Dedicated,13.3,8,Good,57,103000
+Lenovo,Intel Core i7,5,4,512,SSD,Integrated,14.0,6,Excellent,48,161000
+Lenovo,Intel Core i3,11,8,512,SSD,Integrated,13.3,1,Good,67,235000
+Apple,Intel Core i5,12,16,512,HDD,Integrated,15.6,1,Excellent,53,537000
+Apple,Intel Core i5,12,8,256,SSD,Dedicated,14.0,1,Good,73,664000
+HP,Intel Core i7,8,4,1024,SSD,Integrated,17.3,5,Good,63,239000
+Apple,Apple M1,1,4,256,SSD,Integrated,13.3,2,Fair,48,537000
+HP,Intel Core i7,7,16,512,SSD,Integrated,14.0,5,Excellent,97,277000
+Asus,AMD Ryzen 7,2,8,512,SSD,Integrated,15.6,6,Good,88,154000
+HP,AMD Ryzen 5,6,16,256,SSD,Integrated,14.0,3,Good,46,206000
+Asus,Intel Core i3,8,16,512,SSD,Dedicated,17.3,5,Good,78,224000
+Dell,AMD Ryzen 5,5,16,1024,HDD,Integrated,15.6,3,Good,44,212000
+Acer,Intel Core i5,11,4,512,SSD,Integrated,14.0,1,Good,56,294000
+Dell,Intel Core i3,12,16,1024,SSD,Dedicated,14.0,1,Fair,40,357000
+HP,Intel Core i5,9,8,256,SSD,Integrated,13.3,3,Fair,53,159000
+Dell,Intel Core i3,4,16,512,SSD,Integrated,14.0,8,Excellent,86,109000
+HP,Intel Core i5,9,4,512,SSD,Integrated,17.3,2,Good,42,210000
+Asus,Intel Core i3,8,8,1024,SSD,Integrated,17.3,3,Fair,55,159000
+Lenovo,Intel Celeron,7,8,512,SSD,Integrated,14.0,4,Good,100,120000
+Asus,Intel Core i7,7,16,128,HDD,Integrated,14.0,6,Fair,94,130000
+Dell,Intel Core i7,11,4,256,HDD,Dedicated,15.6,1,Good,97,487000
+Dell,Intel Core i7,8,4,256,SSD,Integrated,15.6,4,Excellent,82,266000
+HP,Intel Core i7,6,16,256,SSD,Integrated,14.0,7,Good,43,159000
+Dell,Intel Core i3,7,8,128,SSD,Dedicated,14.0,6,Good,95,146000
+Dell,Intel Celeron,10,4,512,SSD,Integrated,15.6,2,Fair,51,124000
+HP,Intel Core i5,4,8,256,SSD,Dedicated,17.3,7,Fair,86,131000
+HP,Intel Core i5,12,16,1024,SSD,Integrated,14.0,1,Fair,91,385000
+Asus,Intel Core i3,5,16,512,SSD,Dedicated,15.6,8,Excellent,83,167000
+Lenovo,Intel Core i3,4,8,256,SSD,Integrated,14.0,8,Good,40,57000
+Apple,Intel Core i7,12,4,128,SSD,Integrated,15.6,1,Good,49,536000
+Lenovo,Intel Celeron,9,4,256,SSD,Integrated,15.6,4,Fair,45,60000
+Asus,Intel Core i7,4,8,256,HDD,Integrated,14.0,8,Good,55,108000
+HP,Intel Core i7,8,8,1024,SSD,Integrated,13.3,4,Excellent,49,297000
+HP,AMD Ryzen 5,4,16,512,SSD,Integrated,17.3,5,Fair,73,141000
+Apple,Intel Core i7,7,16,512,SSD,Integrated,15.6,5,Fair,75,306000
+Dell,Intel Core i5,6,8,256,SSD,Integrated,14.0,6,Good,58,127000
+HP,Intel Core i3,11,16,128,SSD,Integrated,13.3,2,Good,64,206000
+Acer,Intel Core i5,7,8,512,SSD,Integrated,14.0,4,Excellent,57,163000
+Dell,Intel Celeron,7,8,512,SSD,Integrated,13.3,6,Excellent,60,79000
+Apple,Intel Core i7,4,4,256,SSD,Integrated,15.6,7,Fair,85,140000
+HP,Intel Celeron,11,8,256,SSD,Integrated,15.6,1,Fair,93,127000
+Lenovo,Intel Core i3,4,16,128,SSD,Integrated,13.3,8,Excellent,83,83000
+Lenovo,AMD Ryzen 7,5,16,256,SSD,Integrated,14.0,5,Good,69,233000
+Dell,Intel Core i5,11,8,256,SSD,Integrated,14.0,2,Fair,50,216000
+HP,Intel Core i5,11,4,256,SSD,Integrated,13.3,2,Fair,61,209000
+Lenovo,Intel Core i7,4,16,256,SSD,Integrated,17.3,8,Fair,56,104000
+Acer,Intel Core i3,6,16,512,SSD,Integrated,13.3,7,Excellent,72,109000
+Lenovo,Intel Core i5,4,4,256,SSD,Integrated,14.0,8,Good,72,72000
+Dell,AMD Ryzen 7,7,4,128,SSD,Integrated,15.6,1,Fair,80,279000
+Apple,Apple M1,1,8,512,SSD,Integrated,13.3,4,Good,93,514000
+Dell,AMD Ryzen 7,5,4,256,HDD,Integrated,15.6,2,Fair,82,232000
+HP,Intel Core i7,6,8,256,SSD,Integrated,15.6,6,Excellent,83,183000
+Asus,Intel Core i3,10,16,128,SSD,Integrated,15.6,2,Good,85,211000
+HP,Intel Core i3,11,16,1024,HDD,Integrated,14.0,1,Good,99,287000
+Acer,Intel Core i5,9,8,256,HDD,Dedicated,14.0,3,Excellent,47,234000
+Dell,Intel Celeron,7,4,128,SSD,Integrated,14.0,5,Fair,53,45000
+HP,Intel Core i5,5,4,256,HDD,Integrated,14.0,8,Good,66,77000
+HP,Intel Celeron,6,8,128,SSD,Integrated,17.3,6,Fair,90,51000
+Dell,Intel Core i7,11,16,128,SSD,Integrated,14.0,1,Good,44,445000
+Apple,Intel Core i5,4,8,512,SSD,Integrated,17.3,7,Excellent,74,186000
+HP,Intel Core i5,4,16,256,SSD,Integrated,13.3,8,Good,68,94000
+Acer,Intel Core i7,10,4,128,SSD,Integrated,14.0,3,Fair,52,206000
+Acer,Intel Core i3,6,8,128,HDD,Dedicated,15.6,5,Good,43,137000
+Asus,Intel Core i5,5,16,512,SSD,Integrated,14.0,7,Good,69,126000
+Dell,Intel Celeron,11,16,512,SSD,Integrated,13.3,1,Fair,42,218000
+Apple,Apple M1,1,16,512,SSD,Integrated,15.6,5,Fair,83,393000
+Dell,Intel Core i5,5,8,256,SSD,Integrated,15.6,8,Fair,71,71000
+Dell,Intel Celeron,8,8,256,SSD,Integrated,13.3,3,Good,54,115000
+Acer,Intel Core i7,12,16,256,SSD,Integrated,15.6,1,Good,67,392000
+Asus,AMD Ryzen 7,4,8,256,SSD,Integrated,14.0,4,Excellent,44,257000
+Apple,Apple M1,1,8,256,SSD,Integrated,13.3,4,Good,47,474000
+Toshiba,Intel Core i7,7,8,1024,SSD,Dedicated,15.6,4,Excellent,91,318000
+HP,Intel Core i5,12,16,256,SSD,Integrated,15.6,1,Good,56,276000
+Dell,Intel Core i7,7,8,1024,SSD,Integrated,13.3,5,Good,77,254000
+HP,Intel Core i5,7,32,512,HDD,Integrated,15.6,5,Excellent,50,245000
+Lenovo,Intel Core i3,9,8,128,SSD,Dedicated,14.0,4,Excellent,75,223000
+Asus,Intel Core i5,6,4,1024,SSD,Integrated,14.0,5,Good,67,144000
+HP,AMD Ryzen 7,2,16,512,SSD,Integrated,15.6,7,Good,63,143000
+Lenovo,Intel Core i7,10,16,256,SSD,Integrated,15.6,2,Excellent,72,391000
+Lenovo,Intel Celeron,8,16,256,SSD,Integrated,17.3,5,Fair,53,88000
+HP,Intel Core i3,10,16,512,SSD,Integrated,13.3,3,Good,70,211000
+Asus,Intel Core i7,6,8,512,SSD,Dedicated,15.6,5,Excellent,58,310000
+Lenovo,Intel Core i7,7,4,256,HDD,Integrated,17.3,5,Fair,78,121000
+HP,Intel Core i3,6,16,512,SSD,Integrated,13.3,5,Fair,87,125000
+Dell,AMD Ryzen 7,2,4,128,SSD,Dedicated,14.0,8,Good,75,150000
+Lenovo,Intel Core i3,9,8,512,SSD,Integrated,14.0,3,Good,87,175000
+Toshiba,Intel Core i3,11,16,256,SSD,Integrated,17.3,2,Good,97,186000
+Asus,Intel Core i3,6,8,256,HDD,Integrated,14.0,5,Good,42,79000
+Lenovo,Intel Core i3,4,8,1024,SSD,Dedicated,15.6,8,Good,70,136000
+HP,Intel Core i5,6,8,512,SSD,Integrated,14.0,7,Fair,55,99000
+Dell,Intel Core i3,5,32,128,SSD,Integrated,14.0,8,Good,48,108000
+Toshiba,Intel Core i7,11,8,1024,SSD,Integrated,15.6,2,Good,55,356000
+Lenovo,Intel Core i7,10,4,256,SSD,Integrated,15.6,2,Good,95,315000
+Asus,Intel Core i5,11,4,256,HDD,Dedicated,13.3,1,Good,87,412000
+Acer,AMD Ryzen 5,4,4,256,HDD,Integrated,17.3,6,Good,46,80000
+Apple,Intel Core i5,12,16,256,SSD,Integrated,15.6,1,Good,61,539000
+Acer,Intel Core i5,4,16,256,HDD,Integrated,14.0,7,Good,73,89000
+HP,AMD Ryzen 7,3,16,1024,SSD,Dedicated,15.6,5,Excellent,41,364000
+Lenovo,AMD Ryzen 5,2,8,256,SSD,Integrated,14.0,6,Excellent,68,121000
+Dell,Intel Core i5,7,16,512,SSD,Integrated,13.3,5,Excellent,89,225000
+Lenovo,Intel Core i5,10,16,512,HDD,Dedicated,15.6,2,Fair,51,366000
+Dell,AMD Ryzen 5,2,8,256,SSD,Integrated,15.6,7,Excellent,67,117000
+HP,Intel Core i5,5,32,512,SSD,Dedicated,15.6,8,Fair,71,154000
+Dell,Intel Core i7,7,16,256,SSD,Integrated,15.6,5,Good,98,211000
+HP,Intel Celeron,10,8,256,SSD,Integrated,17.3,3,Good,42,114000
+Toshiba,AMD Ryzen 5,4,8,512,HDD,Integrated,17.3,6,Good,73,99000
+Lenovo,AMD Ryzen 5,4,8,512,SSD,Integrated,13.3,3,Good,92,219000
+Apple,Intel Core i7,8,4,512,HDD,Integrated,14.0,3,Good,69,371000
+HP,Intel Core i3,5,4,512,SSD,Integrated,17.3,6,Good,47,81000
+HP,Intel Core i5,9,16,512,HDD,Integrated,15.6,4,Excellent,70,237000
+Lenovo,AMD Ryzen 7,4,8,128,SSD,Integrated,13.3,6,Good,40,137000
+Asus,Intel Core i7,8,4,512,SSD,Integrated,17.3,5,Good,64,199000
+Lenovo,AMD Ryzen 5,3,8,256,SSD,Integrated,15.6,7,Excellent,40,107000
+HP,Intel Core i5,12,4,1024,HDD,Integrated,15.6,1,Excellent,42,275000
+Lenovo,Intel Celeron,10,32,256,SSD,Integrated,14.0,3,Good,41,208000
+Acer,Intel Core i7,6,16,512,SSD,Integrated,15.6,6,Good,41,164000
+Dell,Intel Core i5,5,4,512,SSD,Integrated,15.6,8,Excellent,59,97000
+Apple,Intel Core i5,5,8,256,SSD,Integrated,15.6,8,Excellent,90,148000
+Dell,Intel Core i5,5,4,256,HDD,Integrated,15.6,7,Good,91,67000
+Dell,Intel Core i3,9,16,512,SSD,Dedicated,14.0,4,Excellent,100,283000
+Lenovo,AMD Ryzen 7,5,8,256,SSD,Integrated,15.6,2,Fair,89,240000
+HP,Intel Core i5,10,8,256,SSD,Integrated,14.0,2,Good,75,228000
+Apple,Intel Core i5,5,16,512,SSD,Integrated,17.3,6,Fair,50,179000
+Dell,Intel Core i7,10,8,512,SSD,Integrated,13.3,2,Good,82,405000
+Dell,Intel Celeron,4,16,128,SSD,Integrated,15.6,8,Good,47,57000
+HP,AMD Ryzen 5,7,4,512,SSD,Integrated,14.0,2,Good,83,225000
+Acer,Intel Core i5,10,16,512,SSD,Integrated,15.6,2,Good,60,310000
+Dell,Intel Celeron,9,16,1024,SSD,Integrated,13.3,2,Excellent,43,272000
+Toshiba,Intel Core i5,10,8,256,SSD,Dedicated,15.6,1,Excellent,83,409000
+HP,Intel Core i5,6,8,128,SSD,Integrated,15.6,7,Good,91,94000
+Toshiba,Intel Core i5,10,4,128,SSD,Integrated,14.0,3,Good,99,156000
+Lenovo,Intel Celeron,11,16,512,SSD,Integrated,15.6,2,Good,89,224000
+Toshiba,Intel Core i5,7,16,128,SSD,Integrated,15.6,5,Good,87,128000
+Lenovo,AMD Ryzen 5,4,8,256,SSD,Integrated,15.6,3,Good,94,237000
+Dell,AMD Ryzen 5,6,16,256,SSD,Integrated,17.3,1,Excellent,77,396000
+HP,Intel Core i5,6,8,512,HDD,Integrated,17.3,7,Good,97,88000
+Toshiba,Intel Core i3,4,32,512,SSD,Dedicated,15.6,8,Excellent,90,158000
+Lenovo,AMD Ryzen 5,5,8,512,SSD,Integrated,14.0,5,Good,95,158000
+Dell,Intel Core i5,8,4,512,SSD,Dedicated,17.3,3,Good,64,366000
+Apple,Intel Core i7,4,16,512,SSD,Integrated,15.6,8,Excellent,51,233000
+HP,AMD Ryzen 5,7,16,128,HDD,Integrated,14.0,2,Excellent,77,316000
+Lenovo,Intel Core i5,8,8,256,SSD,Dedicated,15.6,5,Good,99,239000
+Toshiba,Intel Core i7,6,16,128,HDD,Integrated,17.3,5,Good,66,172000
+Lenovo,AMD Ryzen 5,4,8,256,SSD,Integrated,17.3,3,Good,95,165000
+Dell,Intel Core i7,8,16,256,SSD,Integrated,13.3,5,Good,54,214000
+Dell,Intel Core i7,4,8,1024,SSD,Integrated,15.6,7,Fair,53,136000
+HP,Intel Core i5,10,8,256,SSD,Integrated,13.3,3,Excellent,65,202000
+Dell,Intel Core i3,10,8,512,SSD,Integrated,14.0,3,Good,71,170000
+Toshiba,Intel Core i7,7,16,512,SSD,Integrated,15.6,5,Good,69,209000
+HP,Intel Core i7,11,8,1024,SSD,Integrated,15.6,1,Excellent,49,522000
+Asus,Intel Core i5,5,8,256,SSD,Dedicated,14.0,7,Good,48,143000
+Dell,Intel Core i5,9,16,512,SSD,Dedicated,17.3,4,Good,80,257000
+HP,Intel Core i3,5,8,256,SSD,Integrated,15.6,8,Excellent,82,70000
+Lenovo,Intel Core i3,6,8,512,SSD,Dedicated,15.6,7,Fair,59,111000
+HP,Intel Core i7,5,4,256,SSD,Integrated,13.3,6,Excellent,52,137000
+Dell,Intel Core i3,4,8,1024,HDD,Integrated,13.3,8,Excellent,83,59000
+Asus,Intel Celeron,10,16,1024,SSD,Integrated,15.6,3,Good,90,242000
+Lenovo,Intel Core i3,7,8,1024,SSD,Integrated,17.3,6,Good,41,126000
+Dell,Intel Core i3,5,8,512,SSD,Dedicated,14.0,7,Fair,54,100000
+HP,Intel Core i7,12,4,256,SSD,Integrated,15.6,1,Fair,50,321000
+Asus,Intel Core i5,8,4,128,HDD,Integrated,15.6,3,Excellent,71,158000
+HP,Intel Core i5,8,8,256,SSD,Integrated,15.6,3,Fair,45,129000
+HP,AMD Ryzen 5,5,8,256,SSD,Integrated,13.3,5,Excellent,92,160000
+Lenovo,AMD Ryzen 5,5,8,256,SSD,Integrated,15.6,1,Excellent,68,344000
+HP,Intel Core i5,4,8,256,SSD,Integrated,15.6,7,Excellent,68,104000
+HP,Intel Core i3,8,16,128,SSD,Integrated,14.0,5,Excellent,74,121000
+HP,Intel Core i5,4,4,256,SSD,Dedicated,15.6,7,Good,81,157000
+Dell,AMD Ryzen 7,7,8,256,HDD,Integrated,14.0,1,Good,96,456000
+Asus,Intel Core i7,7,16,512,SSD,Integrated,17.3,6,Excellent,50,200000
+Dell,AMD Ryzen 5,3,8,256,SSD,Integrated,14.0,7,Fair,40,90000
+Dell,Intel Celeron,11,8,256,SSD,Integrated,15.6,2,Excellent,80,148000
+Apple,Intel Core i5,10,32,512,HDD,Integrated,14.0,2,Fair,90,475000
+Dell,Intel Core i5,7,8,512,SSD,Integrated,14.0,5,Good,90,190000
+HP,Intel Core i5,6,4,256,SSD,Dedicated,15.6,5,Fair,98,171000
+Acer,Intel Core i3,4,16,256,HDD,Integrated,15.6,7,Excellent,69,82000
+Lenovo,AMD Ryzen 5,5,8,128,HDD,Dedicated,13.3,2,Excellent,50,351000
+Lenovo,Intel Core i5,9,4,256,SSD,Integrated,14.0,3,Fair,82,154000
+Dell,Intel Core i5,6,16,256,HDD,Integrated,15.6,6,Good,67,126000
+Toshiba,Intel Core i7,4,4,256,SSD,Integrated,15.6,8,Good,59,72000
+HP,Intel Celeron,6,8,1024,SSD,Integrated,15.6,5,Good,89,119000
+Acer,Intel Core i7,4,16,128,SSD,Integrated,15.6,8,Fair,55,90000
+HP,Intel Celeron,11,16,256,SSD,Integrated,14.0,1,Fair,83,181000
+Asus,Intel Core i5,10,8,128,SSD,Dedicated,15.6,1,Good,66,368000
+Asus,AMD Ryzen 7,4,4,512,SSD,Integrated,13.3,6,Excellent,62,165000
+Lenovo,Intel Core i5,5,8,1024,SSD,Integrated,14.0,7,Excellent,58,148000
+Dell,Intel Celeron,4,4,128,SSD,Integrated,15.6,7,Excellent,44,40000
+Lenovo,Intel Core i7,7,16,256,SSD,Integrated,15.6,4,Fair,40,211000
+HP,Intel Celeron,7,16,256,SSD,Integrated,17.3,6,Good,50,83000
+Lenovo,Intel Core i5,4,8,1024,SSD,Integrated,13.3,8,Excellent,76,121000
+Toshiba,Intel Core i7,8,8,256,HDD,Integrated,14.0,3,Good,47,203000
+HP,AMD Ryzen 5,2,16,512,SSD,Integrated,15.6,6,Good,72,154000
+HP,Intel Core i7,6,8,256,SSD,Integrated,15.6,5,Excellent,46,183000
+Dell,AMD Ryzen 5,3,16,512,SSD,Integrated,15.6,6,Fair,42,126000
+HP,Intel Core i7,5,8,1024,SSD,Integrated,15.6,7,Good,66,181000
+HP,Intel Core i3,6,8,512,SSD,Integrated,15.6,6,Excellent,83,117000
+Asus,Intel Celeron,10,8,512,SSD,Integrated,15.6,3,Excellent,60,134000
+Dell,AMD Ryzen 5,7,16,256,SSD,Integrated,14.0,2,Fair,59,257000
+Dell,Intel Core i5,5,8,512,SSD,Integrated,13.3,8,Good,63,84000
+HP,Intel Core i3,9,8,128,SSD,Dedicated,15.6,3,Fair,90,185000
+HP,Intel Core i5,4,8,256,SSD,Integrated,15.6,7,Good,48,94000
+Dell,Intel Core i3,5,8,512,SSD,Integrated,14.0,8,Fair,41,60000
+Asus,Intel Core i7,7,32,512,SSD,Integrated,15.6,4,Good,95,368000
+Lenovo,Intel Core i5,9,16,256,SSD,Integrated,15.6,3,Fair,52,213000
+Lenovo,Intel Core i3,7,16,256,SSD,Integrated,15.6,5,Good,100,128000
+Acer,Intel Core i5,8,8,512,SSD,Integrated,13.3,5,Fair,63,133000
+Lenovo,Intel Core i5,10,8,1024,HDD,Integrated,15.6,3,Fair,64,176000
+Lenovo,Intel Core i7,5,16,256,SSD,Integrated,15.6,6,Good,94,197000
+Asus,Intel Core i5,7,8,256,SSD,Integrated,15.6,5,Fair,87,128000
+Lenovo,Intel Core i7,4,4,256,HDD,Integrated,14.0,8,Good,50,103000
+HP,Intel Core i5,7,8,128,SSD,Integrated,15.6,5,Good,76,115000
+Asus,Intel Core i5,10,4,512,HDD,Integrated,15.6,3,Good,51,149000
+Dell,AMD Ryzen 7,3,8,1024,SSD,Dedicated,14.0,6,Excellent,57,349000
+HP,Intel Core i7,4,16,512,HDD,Integrated,14.0,8,Good,84,129000
+HP,Intel Core i3,7,4,512,SSD,Dedicated,14.0,4,Good,97,215000
+Dell,Intel Core i7,7,4,128,SSD,Integrated,17.3,4,Fair,42,175000
+Apple,Apple M1,1,8,256,SSD,Integrated,15.6,2,Fair,40,582000
+Lenovo,Intel Core i7,4,16,512,SSD,Integrated,14.0,7,Good,69,167000
+Apple,Apple M1,1,16,512,SSD,Integrated,15.6,3,Fair,81,531000
+Toshiba,Intel Core i5,5,32,256,SSD,Integrated,14.0,8,Fair,98,102000
+Dell,Intel Core i7,8,16,256,SSD,Dedicated,14.0,4,Fair,79,307000
+HP,Intel Core i7,11,8,1024,SSD,Integrated,15.6,1,Fair,76,441000
+Lenovo,Intel Core i5,4,8,512,SSD,Dedicated,13.3,8,Fair,67,117000
+Dell,AMD Ryzen 5,5,8,256,SSD,Integrated,15.6,2,Excellent,99,292000
+Asus,Intel Core i5,5,8,512,SSD,Integrated,13.3,8,Good,75,101000
+HP,Intel Core i5,7,16,128,SSD,Integrated,15.6,5,Excellent,66,174000
+Dell,Intel Core i5,8,4,512,SSD,Integrated,14.0,5,Good,99,163000
+HP,Intel Core i3,9,8,256,HDD,Dedicated,14.0,3,Good,58,212000
+Apple,Apple M1,1,8,512,SSD,Integrated,15.6,5,Excellent,89,530000
+Dell,AMD Ryzen 7,4,16,512,HDD,Integrated,15.6,6,Good,98,183000
+HP,Intel Core i5,7,16,512,HDD,Integrated,15.6,6,Fair,63,110000
+Acer,Intel Core i7,11,32,256,SSD,Integrated,15.6,2,Fair,65,336000
+Lenovo,Intel Core i3,11,8,256,HDD,Integrated,13.3,2,Excellent,66,167000
+Lenovo,Intel Core i7,10,16,256,SSD,Dedicated,15.6,1,Fair,70,423000
+Apple,Intel Core i5,10,8,512,SSD,Integrated,14.0,3,Fair,71,283000
+HP,Intel Core i5,4,16,256,SSD,Integrated,14.0,7,Fair,73,84000
+HP,AMD Ryzen 7,6,16,256,HDD,Integrated,13.3,3,Excellent,80,292000
+Dell,AMD Ryzen 5,5,8,256,SSD,Integrated,14.0,4,Good,72,168000
+Asus,Intel Core i5,11,4,1024,SSD,Integrated,13.3,2,Excellent,98,362000
+Lenovo,Intel Core i3,4,8,256,SSD,Integrated,15.6,8,Excellent,53,57000
+Lenovo,Intel Core i3,8,16,256,SSD,Integrated,15.6,4,Good,78,143000
+Lenovo,Intel Celeron,7,16,128,SSD,Integrated,15.6,6,Good,85,88000
+Apple,Intel Core i7,8,4,256,HDD,Integrated,14.0,4,Excellent,48,304000
+Lenovo,Intel Core i3,12,16,512,SSD,Integrated,14.0,1,Excellent,42,328000
+Apple,Intel Core i5,11,4,512,HDD,Integrated,17.3,1,Fair,62,298000
+Acer,AMD Ryzen 5,5,16,1024,SSD,Integrated,14.0,2,Fair,83,278000
+HP,Intel Core i5,6,8,256,SSD,Dedicated,15.6,5,Good,63,208000
+Dell,Intel Core i5,8,8,512,SSD,Dedicated,14.0,4,Fair,88,258000
+Apple,Intel Core i5,9,8,256,SSD,Dedicated,14.0,4,Good,78,399000
+Acer,AMD Ryzen 7,7,8,512,SSD,Integrated,15.6,2,Fair,69,251000
+Acer,Intel Core i5,10,16,512,SSD,Integrated,15.6,3,Excellent,69,274000
+Dell,Intel Celeron,11,16,256,SSD,Integrated,13.3,1,Excellent,49,222000
+Apple,Intel Core i5,4,16,128,HDD,Dedicated,15.6,7,Fair,91,179000
+HP,Intel Core i3,11,32,256,SSD,Integrated,15.6,1,Good,55,364000
+Dell,Intel Core i5,6,8,256,SSD,Integrated,17.3,5,Good,94,177000
+Dell,Intel Celeron,7,4,128,SSD,Integrated,13.3,4,Fair,84,46000
+HP,Intel Core i3,9,8,512,HDD,Integrated,15.6,4,Excellent,55,123000
+Lenovo,Intel Core i5,10,8,128,SSD,Dedicated,15.6,1,Excellent,64,416000
+Dell,Intel Core i5,7,16,512,SSD,Integrated,15.6,4,Fair,100,234000
+HP,Intel Core i5,10,8,256,HDD,Dedicated,13.3,3,Excellent,88,311000
+Dell,AMD Ryzen 7,2,16,256,SSD,Integrated,15.6,8,Good,86,126000
+Apple,Intel Core i7,6,4,128,SSD,Dedicated,13.3,6,Excellent,86,338000
+Dell,Intel Core i7,7,8,256,SSD,Integrated,13.3,6,Good,65,160000
+HP,Intel Core i3,7,4,256,SSD,Integrated,14.0,6,Excellent,81,83000
+Lenovo,Intel Celeron,7,32,256,SSD,Integrated,14.0,6,Good,97,141000
+Acer,Intel Core i5,10,16,256,SSD,Integrated,15.6,3,Excellent,96,230000
+HP,Intel Core i3,11,16,256,SSD,Integrated,14.0,1,Excellent,67,289000
+Dell,AMD Ryzen 5,3,4,256,SSD,Integrated,15.6,7,Good,42,71000
+Lenovo,Intel Core i5,7,8,256,SSD,Integrated,13.3,4,Fair,46,123000
+Dell,Intel Core i7,10,8,128,SSD,Dedicated,15.6,3,Good,46,282000
+Acer,AMD Ryzen 5,4,4,256,HDD,Integrated,15.6,5,Good,65,89000
+Lenovo,Intel Core i3,6,32,256,HDD,Integrated,13.3,6,Good,40,155000
+Toshiba,AMD Ryzen 5,6,8,512,SSD,Integrated,14.0,2,Fair,96,194000
+HP,Intel Core i3,9,16,512,SSD,Integrated,14.0,2,Excellent,100,263000
+Dell,Intel Core i3,8,16,512,SSD,Integrated,15.6,3,Fair,75,166000
+Dell,Intel Core i3,7,4,512,SSD,Integrated,15.6,5,Good,82,97000
+Lenovo,Intel Core i3,5,8,512,SSD,Integrated,17.3,8,Good,79,86000
+Acer,Intel Celeron,4,4,256,SSD,Integrated,15.6,8,Fair,99,40000
+Lenovo,AMD Ryzen 5,5,8,256,HDD,Dedicated,17.3,2,Good,100,341000
+HP,Intel Celeron,5,8,512,SSD,Integrated,14.0,7,Fair,47,55000
+Lenovo,Intel Core i7,8,8,256,HDD,Integrated,15.6,4,Good,89,222000
+HP,Intel Core i5,10,4,512,SSD,Dedicated,13.3,3,Excellent,77,322000
+HP,Intel Core i3,6,16,256,SSD,Dedicated,15.6,7,Good,52,140000
+Lenovo,AMD Ryzen 7,5,16,512,SSD,Integrated,15.6,3,Good,91,323000
+Acer,Intel Core i3,10,8,256,HDD,Integrated,17.3,2,Good,40,127000
+HP,Intel Core i3,5,4,256,HDD,Integrated,13.3,8,Good,98,41000
+Apple,Intel Core i5,8,8,512,SSD,Integrated,15.6,5,Good,52,221000
+HP,Intel Core i5,4,32,256,SSD,Dedicated,15.6,8,Fair,85,153000
+HP,Intel Core i5,5,8,256,HDD,Integrated,15.6,6,Excellent,62,101000
+Dell,Intel Core i5,10,8,256,SSD,Integrated,14.0,1,Fair,80,264000
+Dell,Intel Core i7,8,32,256,SSD,Integrated,15.6,4,Good,70,319000
+Dell,Intel Core i7,11,8,256,SSD,Integrated,17.3,2,Good,42,339000
+Lenovo,Intel Core i3,7,8,256,HDD,Integrated,15.6,6,Fair,77,69000
+Lenovo,Intel Core i7,8,8,128,SSD,Integrated,15.6,4,Good,95,220000
+Dell,Intel Core i7,6,32,256,SSD,Integrated,15.6,7,Excellent,85,242000
+HP,Intel Core i3,5,8,1024,SSD,Integrated,15.6,8,Fair,98,85000
+HP,Intel Core i7,9,8,256,HDD,Integrated,15.6,2,Excellent,73,339000
+Acer,Intel Core i7,8,8,256,SSD,Integrated,15.6,4,Excellent,92,203000
+Lenovo,Intel Celeron,9,8,256,SSD,Integrated,15.6,4,Good,88,103000
+Dell,AMD Ryzen 5,2,8,256,SSD,Dedicated,15.6,6,Fair,61,151000
+Lenovo,Intel Core i3,5,32,256,HDD,Integrated,15.6,6,Good,84,129000
+Dell,Intel Celeron,8,8,1024,SSD,Integrated,17.3,5,Fair,58,108000
+HP,Intel Core i3,6,8,512,HDD,Integrated,13.3,5,Fair,79,67000
+Lenovo,Intel Core i7,10,4,512,SSD,Integrated,17.3,1,Good,82,403000
+Apple,Apple M1,1,8,512,SSD,Integrated,15.6,5,Good,72,434000
+Asus,Intel Core i3,7,8,256,SSD,Integrated,15.6,4,Good,80,122000
+Lenovo,Intel Core i7,9,8,256,SSD,Dedicated,17.3,2,Fair,64,390000
+Dell,Intel Core i7,10,4,256,HDD,Integrated,17.3,3,Good,48,212000
+Apple,Apple M1,1,8,512,SSD,Integrated,15.6,5,Fair,50,416000
+Dell,Intel Core i5,10,16,128,SSD,Dedicated,17.3,2,Excellent,47,430000
+Dell,Intel Core i5,10,8,256,SSD,Integrated,13.3,2,Fair,89,224000
+Lenovo,Intel Core i3,7,8,512,SSD,Integrated,13.3,5,Good,60,110000
+Asus,Intel Core i3,11,8,256,SSD,Integrated,15.6,1,Excellent,84,222000
+Dell,Intel Core i7,4,8,128,SSD,Integrated,15.6,7,Fair,69,104000
+Acer,Intel Core i7,7,4,512,SSD,Integrated,17.3,5,Excellent,46,180000
+Apple,Apple M1,1,8,256,SSD,Integrated,14.0,1,Excellent,86,929000
+Lenovo,Intel Core i3,6,4,512,SSD,Integrated,15.6,7,Fair,56,72000
+HP,Intel Core i5,6,4,256,SSD,Dedicated,17.3,6,Good,85,130000
+Lenovo,Intel Core i5,7,8,256,SSD,Integrated,15.6,5,Fair,96,148000
+Apple,Apple M1,1,8,1024,SSD,Integrated,15.6,1,Fair,54,727000
+Lenovo,Intel Core i5,12,8,256,SSD,Integrated,14.0,1,Good,93,317000
+HP,AMD Ryzen 5,5,4,512,SSD,Integrated,15.6,2,Fair,72,214000
+HP,Intel Core i7,5,16,1024,HDD,Integrated,14.0,6,Excellent,59,200000
+Apple,Apple M1,1,4,512,SSD,Integrated,15.6,2,Good,46,620000
+Dell,Intel Core i3,6,16,1024,SSD,Integrated,15.6,5,Good,84,172000
+HP,Intel Core i5,9,8,1024,SSD,Integrated,15.6,2,Excellent,94,363000
+Lenovo,AMD Ryzen 7,5,8,1024,SSD,Integrated,13.3,3,Fair,50,287000
+Lenovo,Intel Core i7,9,16,1024,SSD,Integrated,14.0,3,Excellent,90,425000
+Dell,Intel Core i7,8,8,256,SSD,Integrated,14.0,3,Excellent,90,320000
+HP,Intel Core i3,5,16,256,SSD,Integrated,17.3,7,Excellent,47,106000
+Asus,Intel Core i7,11,16,512,SSD,Dedicated,14.0,2,Fair,69,430000
+Asus,AMD Ryzen 5,2,4,512,SSD,Dedicated,15.6,7,Fair,47,109000
+Dell,Intel Core i7,10,4,512,SSD,Integrated,14.0,1,Good,95,457000
+Asus,Intel Core i5,6,8,512,SSD,Integrated,15.6,7,Excellent,58,116000
+Lenovo,Intel Core i7,7,16,256,SSD,Integrated,17.3,4,Good,65,313000
+HP,Intel Core i7,7,8,256,HDD,Integrated,15.6,5,Fair,72,141000
+Dell,Intel Core i5,10,8,128,SSD,Dedicated,13.3,1,Fair,54,321000
+Acer,Intel Core i7,4,32,1024,SSD,Dedicated,15.6,7,Excellent,51,228000
+Lenovo,AMD Ryzen 7,3,4,512,SSD,Integrated,14.0,7,Fair,44,101000
+Lenovo,Intel Core i5,11,8,1024,SSD,Integrated,14.0,1,Fair,40,293000
+HP,Intel Core i7,4,4,512,SSD,Dedicated,15.6,7,Good,80,179000
+Apple,Apple M1,1,8,256,SSD,Integrated,15.6,3,Good,51,578000
+HP,AMD Ryzen 5,2,8,512,SSD,Integrated,14.0,6,Good,90,126000
+HP,Intel Core i7,10,4,256,SSD,Integrated,14.0,2,Good,65,329000
+Asus,Intel Core i3,6,4,128,SSD,Dedicated,15.6,7,Good,65,108000
+Lenovo,Intel Core i7,5,8,256,HDD,Integrated,14.0,6,Good,92,159000
+HP,Intel Core i7,6,8,256,SSD,Integrated,13.3,6,Fair,88,129000
+Asus,Intel Core i7,4,4,512,SSD,Dedicated,17.3,7,Fair,82,136000
+Apple,Apple M1,1,16,1024,SSD,Integrated,15.6,3,Good,64,771000
+Acer,Intel Celeron,10,8,512,SSD,Integrated,14.0,1,Good,84,166000
+Lenovo,Intel Core i3,11,4,512,SSD,Dedicated,13.3,2,Good,100,371000
+HP,AMD Ryzen 7,3,16,256,SSD,Integrated,14.0,6,Fair,86,137000
+Apple,Intel Core i5,10,4,256,SSD,Integrated,15.6,1,Excellent,99,448000
+Dell,AMD Ryzen 5,5,8,256,SSD,Integrated,14.0,2,Excellent,41,237000
+Apple,Intel Core i7,8,8,512,SSD,Integrated,15.6,5,Good,70,320000
+Lenovo,Intel Core i7,8,8,512,SSD,Integrated,15.6,4,Fair,45,190000
+Lenovo,Intel Core i7,6,16,256,SSD,Integrated,14.0,6,Fair,79,158000
+Dell,AMD Ryzen 7,5,8,1024,HDD,Integrated,15.6,1,Fair,55,294000
+Dell,Intel Core i3,6,4,256,SSD,Dedicated,15.6,7,Good,82,124000
+HP,Intel Core i5,5,8,512,SSD,Integrated,15.6,6,Good,76,131000
+HP,Intel Core i7,8,8,1024,SSD,Integrated,14.0,5,Fair,97,179000
+Dell,AMD Ryzen 7,3,16,1024,SSD,Integrated,15.6,6,Good,60,246000
+HP,Intel Core i5,7,8,256,SSD,Integrated,15.6,6,Excellent,66,129000
+Lenovo,Intel Core i3,12,4,256,SSD,Integrated,15.6,1,Fair,76,151000
+Dell,Intel Core i5,6,16,128,SSD,Dedicated,15.6,7,Excellent,60,186000
+Lenovo,AMD Ryzen 5,4,4,256,SSD,Integrated,15.6,4,Good,48,137000
+HP,AMD Ryzen 5,4,4,128,SSD,Dedicated,13.3,4,Fair,82,192000
+Asus,Intel Core i7,10,16,512,HDD,Integrated,15.6,2,Excellent,50,352000
+HP,Intel Core i5,7,4,128,SSD,Integrated,14.0,5,Fair,45,86000
+Dell,Intel Core i7,7,4,256,SSD,Integrated,17.3,5,Excellent,90,192000
+Asus,AMD Ryzen 5,5,8,256,SSD,Integrated,14.0,2,Fair,55,177000
+Lenovo,AMD Ryzen 7,4,16,512,SSD,Dedicated,17.3,6,Fair,69,253000
+HP,Intel Core i3,7,8,512,SSD,Integrated,14.0,4,Good,68,164000
+HP,AMD Ryzen 5,4,16,256,SSD,Integrated,15.6,3,Good,95,229000
+Dell,Intel Core i7,9,8,256,SSD,Integrated,15.6,2,Fair,100,335000
+Toshiba,Intel Core i5,4,16,512,SSD,Integrated,14.0,8,Good,81,90000
+HP,Intel Core i5,10,8,256,HDD,Dedicated,15.6,1,Fair,90,357000
+Lenovo,Intel Core i5,9,8,512,SSD,Integrated,15.6,3,Good,57,219000
+Lenovo,Intel Celeron,12,16,128,SSD,Integrated,15.6,1,Good,52,175000
+HP,Intel Core i5,9,8,512,SSD,Integrated,14.0,3,Fair,89,200000
+Dell,AMD Ryzen 5,4,4,256,HDD,Dedicated,15.6,3,Excellent,61,256000
+Lenovo,Intel Core i5,8,8,128,SSD,Integrated,14.0,3,Good,96,191000
+Lenovo,Intel Core i3,10,8,512,SSD,Integrated,15.6,2,Good,87,204000
+Asus,Intel Core i5,6,8,512,SSD,Integrated,15.6,5,Fair,99,149000
+Apple,Intel Core i5,8,8,512,SSD,Integrated,17.3,3,Good,76,373000
+Apple,Apple M1,1,16,128,SSD,Integrated,17.3,2,Fair,49,625000
+Asus,AMD Ryzen 7,6,8,256,SSD,Integrated,13.3,3,Excellent,58,289000
+HP,Intel Core i5,11,16,512,SSD,Dedicated,15.6,2,Good,57,456000
+Dell,Intel Core i3,5,16,256,SSD,Integrated,15.6,6,Good,63,100000
+Dell,AMD Ryzen 7,3,8,256,SSD,Integrated,15.6,8,Good,97,105000
+Asus,Intel Core i7,4,4,512,SSD,Dedicated,15.6,8,Good,71,167000
+Asus,Intel Core i5,7,8,128,SSD,Integrated,14.0,5,Good,76,134000
+Dell,Intel Core i5,12,8,512,SSD,Integrated,13.3,1,Fair,96,354000
+HP,Intel Core i7,9,8,512,HDD,Dedicated,15.6,3,Good,75,364000
+Dell,Intel Core i3,8,32,128,SSD,Integrated,13.3,3,Good,92,212000
+HP,Intel Core i3,10,8,128,SSD,Integrated,15.6,3,Excellent,93,159000
+Asus,Intel Core i5,10,8,256,SSD,Integrated,15.6,1,Good,50,243000
+Lenovo,Intel Core i5,5,8,512,SSD,Integrated,17.3,8,Good,42,90000
+Acer,Intel Core i3,5,8,1024,SSD,Integrated,15.6,6,Fair,51,85000
+HP,Intel Celeron,10,8,256,SSD,Integrated,14.0,3,Good,47,109000
+Apple,Intel Core i5,9,4,256,SSD,Integrated,14.0,3,Fair,53,243000
+Dell,Intel Core i3,7,4,512,SSD,Integrated,17.3,5,Fair,85,102000
+Toshiba,Intel Core i5,9,4,512,SSD,Integrated,13.3,2,Good,79,174000
+Apple,Apple M1,1,32,256,SSD,Integrated,15.6,5,Fair,45,377000
+Dell,Intel Core i5,4,16,512,SSD,Integrated,17.3,8,Good,86,108000
+Lenovo,Intel Core i7,5,8,1024,HDD,Integrated,14.0,8,Good,94,115000
+Acer,Intel Core i3,7,16,1024,SSD,Dedicated,14.0,5,Good,57,225000
+Dell,Intel Core i5,9,8,512,SSD,Integrated,14.0,3,Excellent,95,280000
+Lenovo,AMD Ryzen 5,6,8,512,SSD,Integrated,14.0,4,Excellent,62,221000
+HP,AMD Ryzen 5,5,8,256,SSD,Integrated,14.0,5,Excellent,81,154000
+Dell,Intel Core i7,8,8,256,SSD,Integrated,15.6,3,Fair,42,208000
+Lenovo,Intel Celeron,9,8,512,HDD,Integrated,13.3,2,Good,96,128000
+Lenovo,AMD Ryzen 7,4,16,256,HDD,Integrated,17.3,6,Good,70,176000
+HP,Intel Core i7,10,16,256,SSD,Integrated,13.3,2,Good,89,402000
+Asus,AMD Ryzen 5,4,8,256,SSD,Integrated,15.6,7,Good,62,104000
+HP,Intel Core i7,4,16,256,SSD,Integrated,14.0,8,Good,71,118000
+Acer,Intel Core i5,9,16,256,HDD,Integrated,14.0,2,Fair,70,211000
+HP,AMD Ryzen 5,6,8,1024,HDD,Integrated,14.0,2,Fair,98,199000
+Dell,Intel Core i7,10,8,256,SSD,Integrated,17.3,3,Excellent,51,294000
+HP,AMD Ryzen 5,5,16,256,SSD,Integrated,14.0,5,Good,89,164000
+Dell,Intel Core i7,8,8,128,HDD,Integrated,14.0,4,Good,79,242000
+Lenovo,Intel Celeron,11,4,1024,SSD,Integrated,13.3,2,Good,73,182000
+Apple,Intel Core i7,9,32,512,SSD,Integrated,14.0,3,Good,66,695000
+Asus,Intel Core i5,11,8,512,SSD,Integrated,14.0,1,Good,95,331000
+Dell,Intel Core i7,4,4,512,HDD,Dedicated,17.3,8,Good,52,130000
+Asus,AMD Ryzen 5,5,32,512,SSD,Integrated,15.6,5,Fair,59,210000
+Acer,Intel Core i5,4,32,256,SSD,Integrated,15.6,8,Excellent,91,132000
+HP,Intel Core i5,4,16,256,HDD,Integrated,17.3,8,Good,49,79000
+Apple,Apple M1,1,4,1024,SSD,Integrated,15.6,4,Fair,63,406000
+HP,Intel Core i5,5,8,256,SSD,Integrated,14.0,7,Good,56,103000
+Lenovo,Intel Core i3,6,16,1024,HDD,Integrated,15.6,5,Excellent,42,147000
+Asus,AMD Ryzen 7,4,8,256,SSD,Integrated,15.6,6,Good,45,148000
+Dell,Intel Core i5,11,8,512,SSD,Integrated,14.0,2,Good,62,260000
+Lenovo,Intel Core i7,8,16,256,HDD,Integrated,15.6,5,Excellent,85,212000
+Asus,Intel Core i5,5,32,256,SSD,Integrated,15.6,6,Excellent,100,193000
+Dell,Intel Celeron,4,8,128,SSD,Integrated,14.0,8,Fair,64,40000
+Dell,Intel Core i7,5,16,512,SSD,Integrated,15.6,7,Good,98,170000
+Lenovo,Intel Core i5,4,8,256,SSD,Integrated,13.3,8,Good,77,92000
+Dell,Intel Celeron,7,8,256,SSD,Integrated,15.6,4,Excellent,45,104000
+HP,Intel Core i5,10,8,1024,SSD,Dedicated,14.0,3,Excellent,76,446000
+Dell,Intel Core i7,4,8,512,HDD,Integrated,15.6,8,Fair,53,92000
+HP,AMD Ryzen 5,3,16,256,SSD,Integrated,14.0,5,Good,59,160000
+Dell,Intel Core i7,6,8,1024,HDD,Integrated,15.6,6,Good,95,219000
+Lenovo,AMD Ryzen 7,5,16,256,SSD,Integrated,15.6,1,Good,92,452000
+Acer,Intel Core i7,4,8,256,HDD,Dedicated,14.0,7,Excellent,88,162000
+Asus,Intel Core i7,5,8,512,HDD,Integrated,13.3,8,Good,95,109000
+Lenovo,Intel Core i7,6,8,512,SSD,Integrated,15.6,5,Good,91,206000
+Lenovo,Intel Core i3,11,16,512,SSD,Integrated,14.0,1,Good,52,264000
+Asus,Intel Core i7,8,16,512,SSD,Integrated,17.3,4,Good,94,297000
+Acer,AMD Ryzen 5,6,16,128,SSD,Integrated,13.3,4,Fair,54,135000
+HP,Intel Core i5,5,8,1024,SSD,Integrated,13.3,7,Good,59,143000
+Asus,AMD Ryzen 7,6,32,128,SSD,Integrated,14.0,1,Excellent,76,510000
+HP,Intel Core i3,10,32,512,SSD,Dedicated,13.3,2,Fair,67,406000
+HP,Intel Core i5,9,8,256,SSD,Integrated,15.6,3,Fair,100,179000
+Acer,AMD Ryzen 7,4,8,256,HDD,Integrated,15.6,6,Fair,40,98000
+Apple,Apple M1,1,16,512,SSD,Integrated,15.6,5,Excellent,97,543000
+Toshiba,Intel Core i5,6,16,256,SSD,Integrated,15.6,7,Fair,83,96000
+Apple,Intel Core i7,4,8,128,SSD,Integrated,15.6,8,Good,63,155000
+HP,Intel Core i5,8,8,1024,SSD,Integrated,14.0,5,Excellent,45,191000
+Dell,AMD Ryzen 7,3,8,128,SSD,Integrated,15.6,7,Excellent,67,109000
+Apple,Apple M1,1,8,512,SSD,Integrated,15.6,4,Good,72,567000
+Lenovo,Intel Core i5,8,32,256,SSD,Integrated,13.3,3,Fair,91,245000
+Dell,AMD Ryzen 5,7,8,512,SSD,Integrated,14.0,1,Good,60,319000
+HP,AMD Ryzen 5,3,16,128,SSD,Integrated,13.3,8,Excellent,76,98000
+Toshiba,Intel Core i3,5,4,256,HDD,Integrated,14.0,7,Excellent,67,44000
+Acer,AMD Ryzen 7,4,8,256,HDD,Dedicated,14.0,6,Good,90,201000
+Acer,Intel Core i5,10,8,512,SSD,Dedicated,15.6,3,Good,73,288000
+Dell,Intel Celeron,7,8,256,HDD,Integrated,15.6,6,Fair,75,49000
+HP,Intel Core i7,5,8,1024,SSD,Integrated,15.6,6,Good,47,185000
+Dell,Intel Core i7,11,4,128,SSD,Dedicated,15.6,1,Excellent,55,540000
+HP,AMD Ryzen 7,4,8,1024,SSD,Integrated,13.3,6,Fair,74,162000
+Apple,Intel Core i5,7,16,1024,SSD,Integrated,13.3,6,Good,95,329000
+HP,Intel Core i7,8,4,512,SSD,Integrated,15.6,3,Good,47,234000
+Asus,AMD Ryzen 5,4,8,512,SSD,Integrated,14.0,4,Good,59,186000
+Lenovo,Intel Core i7,9,16,512,SSD,Integrated,14.0,3,Excellent,55,382000
+HP,Intel Core i3,7,8,512,SSD,Integrated,13.3,4,Good,87,139000
+Asus,Intel Core i5,4,16,256,HDD,Integrated,13.3,7,Excellent,70,91000
+Acer,AMD Ryzen 5,2,8,1024,SSD,Integrated,17.3,7,Fair,71,87000
+Acer,Intel Core i7,5,16,128,SSD,Integrated,17.3,8,Excellent,80,125000
+Lenovo,Intel Core i5,10,8,128,SSD,Integrated,14.0,2,Good,75,236000
+Toshiba,Intel Core i7,10,16,256,SSD,Integrated,13.3,2,Good,97,336000
+Acer,Intel Core i7,9,32,1024,SSD,Integrated,17.3,3,Good,83,436000
+Lenovo,Intel Core i5,4,4,128,SSD,Dedicated,14.0,8,Excellent,42,100000
+Lenovo,Intel Celeron,9,4,256,SSD,Integrated,17.3,4,Excellent,41,71000
+Lenovo,Intel Core i7,4,8,1024,HDD,Integrated,14.0,7,Fair,48,89000
+HP,Intel Core i7,4,4,256,SSD,Integrated,15.6,7,Good,68,118000
+Apple,Intel Core i5,4,8,1024,HDD,Integrated,17.3,7,Fair,79,129000
+HP,Intel Core i5,7,16,512,HDD,Integrated,17.3,5,Excellent,85,194000
+Lenovo,Intel Core i7,6,4,256,SSD,Integrated,15.6,7,Fair,99,101000
+Apple,Intel Core i7,6,8,256,HDD,Integrated,17.3,5,Fair,79,230000
+Apple,Intel Core i7,5,4,512,HDD,Dedicated,15.6,7,Good,52,238000
+Dell,AMD Ryzen 5,3,16,512,SSD,Dedicated,17.3,7,Good,60,183000
+Lenovo,Intel Core i7,6,8,512,SSD,Dedicated,17.3,7,Good,46,220000
+Dell,Intel Core i7,9,16,256,SSD,Integrated,13.3,3,Excellent,97,460000
+Dell,Intel Core i3,11,8,1024,SSD,Integrated,15.6,1,Fair,72,266000
+Acer,Intel Core i7,8,16,256,HDD,Integrated,15.6,5,Excellent,49,200000
+HP,Intel Core i7,4,16,512,SSD,Integrated,15.6,7,Good,52,162000
+Lenovo,Intel Core i7,10,4,128,SSD,Integrated,15.6,1,Good,100,425000
+Acer,Intel Core i3,9,4,512,SSD,Dedicated,14.0,2,Excellent,80,271000
+Apple,Apple M1,1,16,512,SSD,Integrated,13.3,1,Excellent,42,1158000
+HP,Intel Core i3,9,16,256,SSD,Integrated,14.0,4,Excellent,85,155000
+Lenovo,Intel Core i7,9,32,512,SSD,Integrated,17.3,3,Excellent,77,461000
+Dell,AMD Ryzen 5,6,16,256,HDD,Dedicated,14.0,2,Good,96,397000
+HP,Intel Core i3,5,4,256,SSD,Integrated,14.0,8,Good,67,46000
+Asus,Intel Core i3,7,8,1024,SSD,Integrated,15.6,4,Good,86,171000
+HP,Intel Core i5,9,16,256,SSD,Integrated,15.6,4,Excellent,99,232000
+Lenovo,Intel Core i5,5,16,512,SSD,Integrated,14.0,7,Fair,47,124000
+Apple,Intel Core i7,8,8,128,HDD,Integrated,15.6,3,Fair,51,272000
+Apple,Apple M1,1,8,128,SSD,Integrated,15.6,2,Good,71,611000
+Lenovo,Intel Core i7,6,4,256,HDD,Integrated,15.6,7,Excellent,45,115000
+Dell,Intel Core i7,9,8,128,SSD,Integrated,14.0,2,Good,60,321000
+HP,Intel Core i3,4,8,128,SSD,Integrated,15.6,8,Good,66,45000
+Lenovo,Intel Core i3,6,8,256,SSD,Integrated,14.0,7,Fair,54,61000
+Dell,Intel Celeron,7,8,512,HDD,Integrated,15.6,5,Good,52,64000
+Acer,Intel Core i5,7,16,128,SSD,Dedicated,13.3,4,Excellent,46,268000
+Lenovo,AMD Ryzen 5,6,8,1024,SSD,Dedicated,15.6,4,Good,63,301000
+HP,Intel Celeron,4,16,256,SSD,Integrated,14.0,7,Good,76,75000
+Lenovo,Intel Core i3,11,8,256,SSD,Integrated,14.0,1,Fair,97,185000
+Dell,AMD Ryzen 5,6,8,512,SSD,Integrated,13.3,2,Good,68,254000
+Asus,Intel Core i5,6,8,256,HDD,Dedicated,17.3,6,Fair,44,126000
+Asus,Intel Core i3,6,16,512,SSD,Integrated,14.0,5,Fair,74,142000
+Asus,Intel Core i5,11,16,256,SSD,Integrated,14.0,2,Fair,86,248000
+Dell,Intel Core i3,9,4,1024,SSD,Integrated,15.6,3,Good,48,186000
+Toshiba,Intel Core i7,9,8,512,SSD,Integrated,14.0,4,Good,53,197000
+HP,Intel Core i7,4,8,1024,HDD,Integrated,14.0,8,Good,96,129000
+Acer,Intel Core i3,6,8,512,HDD,Integrated,13.3,5,Good,85,95000
+HP,Intel Core i5,5,8,256,SSD,Integrated,14.0,7,Good,89,101000
+Dell,AMD Ryzen 5,7,8,1024,SSD,Integrated,13.3,2,Good,97,361000
+Apple,Apple M1,1,16,256,SSD,Integrated,15.6,5,Good,89,509000
+Acer,Intel Core i5,5,8,512,SSD,Integrated,13.3,6,Good,95,113000
+Asus,Intel Core i3,4,8,1024,SSD,Integrated,15.6,7,Excellent,71,129000
+Asus,Intel Core i5,7,16,1024,HDD,Integrated,15.6,5,Fair,60,123000
+Lenovo,Intel Core i3,9,8,512,HDD,Dedicated,15.6,3,Fair,70,202000
+HP,Intel Core i7,10,8,512,SSD,Integrated,13.3,2,Good,73,373000
+Asus,Intel Core i5,7,4,512,SSD,Integrated,14.0,5,Good,90,163000
+Asus,Intel Core i7,11,16,512,HDD,Integrated,15.6,2,Good,70,368000
+Dell,Intel Core i7,5,8,256,HDD,Integrated,14.0,6,Excellent,68,162000
+HP,Intel Core i5,10,16,256,SSD,Integrated,15.6,1,Fair,56,240000
+Lenovo,AMD Ryzen 5,4,4,256,SSD,Dedicated,15.6,7,Good,51,131000
+Lenovo,Intel Celeron,5,16,256,SSD,Integrated,17.3,6,Fair,53,70000
+HP,AMD Ryzen 7,5,8,1024,SSD,Integrated,15.6,4,Fair,98,276000
+Asus,Intel Core i5,4,8,128,SSD,Integrated,15.6,8,Good,61,67000
+HP,Intel Core i7,7,16,256,SSD,Integrated,15.6,5,Fair,46,175000
+Dell,Intel Celeron,11,8,256,HDD,Integrated,15.6,1,Good,62,147000
+HP,AMD Ryzen 5,3,4,128,SSD,Integrated,14.0,8,Good,53,63000
+Acer,Intel Core i3,7,8,128,SSD,Integrated,15.6,4,Fair,100,84000
+Asus,Intel Core i5,7,16,256,SSD,Integrated,14.0,6,Good,85,140000
+Asus,Intel Celeron,6,4,512,SSD,Integrated,15.6,6,Good,60,72000
+Apple,Intel Core i5,9,16,1024,SSD,Integrated,13.3,3,Excellent,87,565000
+Lenovo,Intel Core i7,10,8,512,SSD,Integrated,15.6,1,Excellent,43,430000
+Lenovo,Intel Core i3,4,4,1024,SSD,Dedicated,13.3,7,Good,86,166000
+HP,Intel Core i3,8,32,256,SSD,Dedicated,13.3,3,Good,61,340000
+HP,Intel Core i5,11,4,512,SSD,Integrated,14.0,1,Excellent,85,375000
+Toshiba,AMD Ryzen 5,2,32,512,SSD,Dedicated,17.3,7,Fair,97,164000
+Apple,Intel Core i5,5,8,1024,SSD,Dedicated,14.0,7,Fair,84,240000
+HP,Intel Core i3,8,8,256,SSD,Integrated,15.6,5,Good,46,106000
+Acer,Intel Core i5,9,8,512,SSD,Dedicated,15.6,3,Fair,84,238000
+Lenovo,Intel Core i5,8,16,256,SSD,Dedicated,15.6,3,Good,66,303000
+HP,Intel Core i5,4,4,512,SSD,Integrated,15.6,7,Fair,54,73000
+Lenovo,Intel Core i3,4,32,256,SSD,Integrated,14.0,8,Fair,83,96000
+Apple,Intel Core i5,8,4,256,SSD,Integrated,15.6,5,Good,64,179000
+Acer,Intel Core i7,11,16,512,SSD,Integrated,15.6,2,Fair,90,311000
+Apple,Intel Core i5,5,4,256,HDD,Integrated,14.0,8,Excellent,98,115000
+HP,Intel Core i7,10,8,512,SSD,Integrated,14.0,1,Excellent,91,535000
+Acer,AMD Ryzen 5,3,32,256,SSD,Integrated,14.0,5,Good,56,178000
+Acer,Intel Core i3,5,8,128,HDD,Integrated,15.6,6,Good,69,62000
+Dell,AMD Ryzen 5,5,4,512,SSD,Integrated,13.3,2,Good,60,233000
+Acer,Intel Core i7,10,16,512,SSD,Integrated,15.6,1,Fair,46,323000
+Lenovo,AMD Ryzen 7,6,8,1024,SSD,Integrated,17.3,4,Good,77,285000
+Lenovo,AMD Ryzen 7,4,8,512,HDD,Dedicated,14.0,3,Excellent,82,354000
+Dell,Intel Core i5,5,8,512,SSD,Integrated,13.3,7,Excellent,81,138000
+HP,Intel Core i3,5,8,512,HDD,Integrated,15.6,6,Good,97,92000
+Dell,Intel Core i3,4,8,128,SSD,Integrated,13.3,7,Good,53,68000
+Acer,Intel Core i7,5,16,256,SSD,Integrated,15.6,6,Good,69,168000
+Lenovo,AMD Ryzen 7,5,32,256,SSD,Integrated,15.6,3,Fair,65,332000
+HP,Intel Core i7,5,8,256,SSD,Integrated,15.6,8,Fair,74,101000
+Lenovo,Intel Core i5,4,8,512,SSD,Integrated,15.6,7,Good,47,110000
+Acer,Intel Core i3,5,16,128,SSD,Dedicated,15.6,8,Excellent,74,114000
+HP,Intel Core i5,10,8,512,SSD,Integrated,15.6,3,Good,88,234000
+Lenovo,Intel Core i7,5,8,1024,SSD,Dedicated,17.3,8,Fair,62,132000
+Acer,Intel Core i5,5,16,256,SSD,Dedicated,14.0,8,Excellent,90,150000
+Apple,Intel Core i7,7,32,128,SSD,Integrated,13.3,4,Fair,67,363000
+Asus,Intel Core i7,6,8,128,SSD,Integrated,13.3,6,Good,46,169000
+Lenovo,Intel Celeron,4,8,512,SSD,Integrated,14.0,7,Fair,89,63000
+Lenovo,Intel Core i5,7,8,256,SSD,Dedicated,14.0,6,Good,54,181000
+Lenovo,Intel Core i7,6,8,256,SSD,Integrated,14.0,7,Good,76,144000
+Lenovo,Intel Core i5,7,16,256,SSD,Integrated,13.3,6,Excellent,78,160000
+Acer,Intel Core i7,10,8,256,SSD,Integrated,14.0,1,Fair,69,294000
+Lenovo,Intel Core i7,4,4,512,SSD,Integrated,14.0,7,Fair,76,124000
+HP,Intel Core i7,5,16,1024,SSD,Integrated,15.6,8,Fair,65,145000
+Toshiba,Intel Core i3,6,16,128,SSD,Integrated,14.0,7,Fair,60,54000
+HP,Intel Core i7,6,8,256,SSD,Integrated,13.3,7,Good,99,127000
+Dell,AMD Ryzen 7,3,4,256,SSD,Integrated,15.6,8,Excellent,45,107000
+Lenovo,Intel Core i3,9,32,256,HDD,Integrated,13.3,4,Good,44,169000
+HP,AMD Ryzen 7,2,8,512,SSD,Integrated,13.3,8,Excellent,65,103000
+Lenovo,AMD Ryzen 5,4,16,512,HDD,Integrated,14.0,4,Good,50,218000
+Dell,Intel Core i5,4,16,512,SSD,Integrated,17.3,8,Fair,50,83000
+Lenovo,Intel Core i5,7,8,128,SSD,Integrated,15.6,6,Good,61,101000
+Asus,Intel Core i5,8,8,256,SSD,Dedicated,15.6,3,Good,72,276000
+Toshiba,Intel Core i5,8,8,256,SSD,Integrated,15.6,4,Good,79,142000
+Lenovo,Intel Core i3,4,16,128,HDD,Integrated,14.0,8,Fair,67,54000
+Lenovo,Intel Core i3,10,4,1024,SSD,Integrated,15.6,2,Good,63,217000
+HP,Intel Core i5,5,4,512,SSD,Integrated,15.6,8,Good,81,82000
+Toshiba,Intel Core i7,6,16,128,SSD,Dedicated,15.6,7,Good,84,190000
+HP,Intel Core i7,9,8,128,SSD,Integrated,14.0,3,Good,69,272000
+Dell,Intel Core i7,7,16,512,SSD,Integrated,14.0,5,Excellent,100,288000
+Apple,Intel Core i5,6,32,512,SSD,Integrated,14.0,5,Fair,93,295000
+Dell,Intel Core i5,10,32,1024,SSD,Integrated,15.6,1,Good,75,556000
+Apple,Intel Core i5,4,32,256,HDD,Integrated,17.3,8,Good,82,205000
+Lenovo,Intel Celeron,6,16,256,HDD,Integrated,13.3,6,Good,94,78000
+Acer,AMD Ryzen 7,3,16,128,SSD,Integrated,15.6,8,Good,79,117000
+Acer,Intel Core i3,7,4,256,SSD,Integrated,15.6,6,Excellent,48,66000
+HP,Intel Celeron,4,4,256,HDD,Integrated,17.3,7,Excellent,69,40000
+Lenovo,Intel Core i3,10,8,1024,SSD,Integrated,15.6,2,Excellent,54,307000
+HP,Intel Core i3,10,4,512,SSD,Integrated,15.6,1,Excellent,94,255000
+Apple,Intel Core i7,7,8,256,SSD,Integrated,14.0,4,Fair,46,290000
+Apple,Intel Core i5,5,8,256,SSD,Integrated,14.0,8,Fair,64,107000
+Dell,Intel Core i7,10,4,512,SSD,Integrated,15.6,2,Good,49,320000
+HP,Intel Core i7,6,8,1024,SSD,Integrated,15.6,6,Fair,74,165000
+Lenovo,Intel Core i5,11,16,256,SSD,Integrated,15.6,2,Excellent,60,286000
+HP,Intel Core i3,10,4,256,SSD,Integrated,15.6,1,Fair,83,165000
+HP,AMD Ryzen 7,4,8,256,SSD,Integrated,14.0,3,Good,72,237000
+Dell,Intel Core i3,9,4,1024,SSD,Integrated,15.6,4,Good,45,145000
+Dell,Intel Core i7,9,8,256,SSD,Integrated,15.6,2,Excellent,85,425000
+Acer,Intel Core i7,11,32,512,HDD,Integrated,15.6,2,Excellent,98,439000
+HP,Intel Core i5,10,16,256,SSD,Integrated,13.3,1,Excellent,70,386000
+Dell,Intel Core i7,9,8,256,HDD,Integrated,15.6,4,Good,78,239000
+Apple,Intel Core i7,5,16,512,SSD,Integrated,15.6,8,Fair,84,206000
+Dell,AMD Ryzen 7,4,16,256,SSD,Dedicated,14.0,5,Good,50,322000
+Lenovo,Intel Core i5,10,8,128,SSD,Integrated,15.6,1,Good,42,251000
+Lenovo,Intel Core i5,6,8,256,SSD,Integrated,14.0,7,Fair,40,76000
+Dell,Intel Core i5,6,8,1024,SSD,Integrated,14.0,5,Good,68,192000
+HP,Intel Core i7,7,16,512,SSD,Integrated,17.3,5,Fair,93,197000
+HP,AMD Ryzen 7,4,16,256,HDD,Dedicated,14.0,7,Good,88,192000
+Dell,Intel Core i5,6,4,1024,SSD,Dedicated,14.0,7,Good,67,198000
+HP,Intel Core i3,10,8,256,SSD,Integrated,15.6,3,Fair,100,123000
+Dell,Intel Core i3,12,4,256,SSD,Integrated,15.6,1,Good,54,180000
+Acer,AMD Ryzen 7,2,8,512,SSD,Dedicated,13.3,6,Good,85,204000
+Acer,Intel Core i7,6,8,128,HDD,Integrated,15.6,7,Good,44,101000
+Acer,AMD Ryzen 7,7,8,128,SSD,Dedicated,15.6,1,Excellent,85,515000
+Dell,Intel Celeron,5,16,256,SSD,Integrated,15.6,8,Good,100,60000
+Dell,Intel Core i3,7,8,512,SSD,Integrated,17.3,5,Good,85,129000
+Apple,Intel Core i7,6,4,512,SSD,Integrated,14.0,6,Good,52,246000
+HP,Intel Core i5,6,16,256,SSD,Integrated,15.6,6,Fair,62,112000
+Asus,Intel Core i3,4,32,128,HDD,Integrated,13.3,8,Excellent,65,106000
+Acer,AMD Ryzen 5,5,8,256,SSD,Dedicated,14.0,1,Excellent,95,383000
+Lenovo,Intel Celeron,9,4,512,SSD,Integrated,15.6,2,Excellent,50,160000
+Acer,AMD Ryzen 7,5,32,256,SSD,Dedicated,15.6,1,Excellent,79,793000
+HP,Intel Core i7,4,4,128,HDD,Integrated,13.3,8,Excellent,56,95000
+Dell,Intel Core i5,7,16,256,SSD,Dedicated,15.6,6,Good,84,218000
+Lenovo,Intel Core i5,10,4,1024,SSD,Integrated,14.0,3,Good,65,279000
+Dell,AMD Ryzen 5,4,8,256,HDD,Integrated,15.6,7,Excellent,75,92000
+HP,AMD Ryzen 7,2,8,256,SSD,Integrated,15.6,8,Fair,82,111000
+HP,Intel Core i5,11,8,128,SSD,Integrated,15.6,1,Excellent,86,321000
+Dell,Intel Core i3,4,8,128,SSD,Integrated,14.0,7,Fair,94,65000
+HP,Intel Core i5,10,32,256,SSD,Integrated,14.0,3,Excellent,80,348000
+Asus,Intel Core i5,5,16,256,SSD,Integrated,15.6,6,Good,71,137000
+Dell,Intel Core i5,8,8,256,SSD,Integrated,15.6,4,Good,48,170000
+Dell,Intel Celeron,4,32,256,HDD,Integrated,13.3,7,Good,61,93000
+HP,Intel Core i5,11,8,512,HDD,Integrated,17.3,1,Fair,54,218000
+Lenovo,Intel Core i5,9,8,512,SSD,Integrated,14.0,3,Good,94,248000
+Asus,Intel Core i5,9,16,512,HDD,Integrated,15.6,2,Good,59,238000
+HP,AMD Ryzen 7,4,8,256,SSD,Dedicated,14.0,6,Fair,83,183000
+HP,Intel Core i7,4,16,1024,SSD,Integrated,15.6,7,Excellent,100,209000
+Dell,AMD Ryzen 5,4,16,256,SSD,Integrated,13.3,4,Fair,53,161000
+Asus,Intel Core i7,6,8,128,SSD,Integrated,15.6,5,Excellent,86,195000
+Acer,Intel Core i3,8,8,512,SSD,Integrated,14.0,3,Good,43,146000
+Asus,Intel Core i3,11,8,512,HDD,Integrated,15.6,2,Good,83,174000
+Lenovo,Intel Core i3,4,32,512,HDD,Integrated,14.0,7,Good,99,121000
+Lenovo,Intel Core i7,7,8,512,SSD,Integrated,14.0,4,Excellent,83,278000
+Apple,Intel Core i7,11,8,256,SSD,Dedicated,14.0,2,Fair,88,583000
+Asus,Intel Core i3,9,8,512,SSD,Integrated,15.6,3,Fair,54,152000
+Lenovo,Intel Core i5,6,4,128,SSD,Integrated,14.0,7,Excellent,52,88000
+Dell,Intel Core i3,5,16,256,SSD,Integrated,15.6,7,Good,64,90000
+Lenovo,Intel Core i5,5,8,256,SSD,Integrated,15.6,8,Excellent,69,82000
+HP,Intel Core i3,10,8,128,SSD,Integrated,13.3,2,Good,60,158000
+HP,Intel Core i5,5,4,512,SSD,Integrated,14.0,8,Excellent,95,103000
+HP,Intel Core i3,10,4,512,HDD,Dedicated,15.6,2,Excellent,88,260000
+Toshiba,Intel Core i7,12,16,512,SSD,Integrated,15.6,1,Good,70,392000
+HP,AMD Ryzen 5,6,8,256,SSD,Dedicated,15.6,4,Fair,51,197000
+HP,AMD Ryzen 5,2,8,128,SSD,Integrated,15.6,8,Good,62,71000
+Lenovo,Intel Core i7,12,8,512,SSD,Dedicated,15.6,1,Good,83,745000
+HP,Intel Celeron,6,4,128,SSD,Integrated,14.0,5,Excellent,49,56000
+HP,Intel Core i5,5,8,256,SSD,Integrated,14.0,7,Good,96,120000
+Toshiba,Intel Core i5,10,16,256,SSD,Integrated,14.0,3,Fair,87,177000
+Dell,Intel Core i3,7,8,256,SSD,Dedicated,15.6,6,Good,54,152000
+Acer,AMD Ryzen 5,6,8,256,HDD,Integrated,14.0,4,Excellent,46,145000
+Dell,Intel Core i7,7,8,256,SSD,Integrated,14.0,5,Good,87,197000
+Asus,Intel Core i7,5,16,256,SSD,Dedicated,15.6,6,Excellent,49,245000
+HP,Intel Core i3,4,8,256,SSD,Integrated,15.6,8,Good,63,53000
+Lenovo,Intel Core i5,11,4,512,SSD,Integrated,14.0,2,Fair,46,209000
+Dell,Intel Core i3,7,8,1024,SSD,Integrated,15.6,6,Fair,77,119000
+Lenovo,Intel Core i5,7,16,1024,HDD,Integrated,15.6,5,Good,97,175000
+Lenovo,Intel Celeron,4,4,1024,SSD,Integrated,15.6,8,Fair,74,64000
+Lenovo,Intel Core i7,6,8,256,SSD,Integrated,15.6,5,Excellent,70,221000
+HP,AMD Ryzen 7,7,4,512,SSD,Dedicated,17.3,1,Excellent,64,551000
+Lenovo,AMD Ryzen 5,2,8,256,SSD,Integrated,15.6,8,Fair,81,69000
+Lenovo,Intel Core i5,8,4,512,SSD,Integrated,15.6,4,Good,85,173000
+Lenovo,Intel Core i5,6,8,256,SSD,Integrated,14.0,5,Good,66,138000
+Acer,Intel Core i7,6,16,256,HDD,Integrated,15.6,5,Good,62,172000
+Acer,Intel Core i3,5,16,256,HDD,Integrated,17.3,8,Fair,95,51000
+Apple,Intel Core i5,11,16,256,SSD,Dedicated,15.6,2,Excellent,71,673000
+Dell,Intel Core i5,8,8,256,SSD,Integrated,15.6,4,Fair,93,153000
+HP,Intel Core i3,8,16,512,SSD,Integrated,15.6,4,Good,40,160000
+HP,AMD Ryzen 5,5,16,128,SSD,Integrated,15.6,2,Good,89,234000
+HP,Intel Core i7,7,16,256,HDD,Integrated,13.3,6,Good,54,175000
+Lenovo,Intel Core i3,12,8,256,SSD,Integrated,15.6,1,Excellent,42,196000
+Asus,Intel Core i3,4,8,256,SSD,Integrated,15.6,8,Excellent,48,67000
+HP,Intel Celeron,4,16,256,SSD,Integrated,14.0,8,Excellent,72,78000
+Apple,Intel Core i7,7,8,512,SSD,Integrated,14.0,5,Fair,73,248000
+HP,Intel Core i7,10,16,512,HDD,Integrated,14.0,1,Fair,89,375000
+Acer,Intel Core i3,9,8,512,SSD,Integrated,15.6,3,Excellent,79,157000
+Lenovo,Intel Core i3,11,32,512,HDD,Integrated,14.0,1,Fair,99,350000
+Asus,AMD Ryzen 7,5,8,128,SSD,Integrated,15.6,5,Fair,68,154000
+Dell,AMD Ryzen 5,3,16,256,SSD,Dedicated,15.6,8,Excellent,76,162000
+Acer,Intel Core i3,12,4,128,SSD,Integrated,17.3,1,Excellent,53,159000
+HP,Intel Core i7,10,4,256,SSD,Integrated,14.0,2,Good,69,281000
+Apple,Intel Core i5,4,32,512,SSD,Integrated,15.6,8,Fair,50,197000
+Lenovo,Intel Core i3,11,8,512,SSD,Dedicated,14.0,2,Excellent,88,409000
+Asus,Intel Celeron,6,8,512,SSD,Integrated,15.6,7,Fair,65,56000
+HP,Intel Celeron,10,8,512,HDD,Integrated,15.6,1,Fair,95,116000
+Lenovo,Intel Core i5,9,32,128,SSD,Integrated,15.6,4,Excellent,78,265000
+Apple,Apple M1,1,16,256,SSD,Integrated,13.3,5,Good,45,438000
+Apple,Intel Core i5,7,8,512,HDD,Integrated,14.0,5,Excellent,88,246000
+Lenovo,AMD Ryzen 5,6,8,256,SSD,Dedicated,17.3,2,Fair,57,306000
+Dell,Intel Core i5,6,4,512,HDD,Integrated,15.6,6,Good,77,92000
+Acer,Intel Core i5,9,8,256,SSD,Dedicated,17.3,4,Good,69,243000
+Acer,Intel Core i7,4,8,1024,HDD,Integrated,15.6,7,Excellent,87,117000
+Lenovo,AMD Ryzen 5,2,8,512,SSD,Integrated,13.3,8,Excellent,40,96000
+Asus,Intel Core i5,9,32,512,SSD,Integrated,15.6,2,Excellent,54,426000
+Dell,Intel Core i7,9,4,1024,SSD,Integrated,13.3,3,Good,63,303000
+Lenovo,Intel Core i3,4,4,1024,SSD,Integrated,13.3,8,Good,91,93000
+Dell,Intel Core i3,5,16,128,SSD,Integrated,17.3,8,Good,47,76000
+Acer,AMD Ryzen 7,6,16,512,SSD,Dedicated,15.6,2,Good,76,547000
+Apple,Intel Core i5,11,16,256,SSD,Integrated,14.0,1,Good,82,542000
+Apple,Intel Core i5,12,4,512,SSD,Integrated,17.3,1,Fair,58,382000
+Lenovo,Intel Core i5,11,4,1024,SSD,Integrated,14.0,2,Excellent,58,323000
+HP,Intel Core i7,6,8,1024,HDD,Dedicated,15.6,5,Good,64,233000
+Lenovo,AMD Ryzen 7,3,8,256,HDD,Dedicated,14.0,7,Excellent,52,176000
+Dell,Intel Core i5,12,8,256,SSD,Integrated,15.6,1,Fair,61,224000
+Apple,Intel Core i7,4,16,256,SSD,Dedicated,14.0,8,Good,44,277000
+Lenovo,AMD Ryzen 5,2,4,128,SSD,Integrated,15.6,7,Excellent,40,69000
+Apple,Intel Core i7,4,8,256,SSD,Integrated,14.0,8,Fair,70,125000
+Apple,Intel Core i7,10,8,512,SSD,Dedicated,15.6,1,Good,98,855000
+Dell,Intel Core i5,6,4,1024,HDD,Dedicated,17.3,6,Fair,41,124000
+Lenovo,Intel Core i5,10,8,256,HDD,Integrated,13.3,2,Excellent,41,236000
+Dell,Intel Celeron,7,8,256,SSD,Integrated,15.6,4,Excellent,56,92000
+Acer,AMD Ryzen 5,4,16,256,SSD,Integrated,15.6,6,Excellent,59,150000
+Dell,AMD Ryzen 7,4,16,1024,SSD,Integrated,15.6,6,Excellent,41,234000
+HP,Intel Core i3,9,8,256,HDD,Dedicated,15.6,3,Excellent,58,237000
+HP,Intel Core i5,5,8,512,SSD,Integrated,15.6,6,Good,62,127000
+HP,Intel Core i5,6,8,128,SSD,Integrated,15.6,6,Good,54,101000
+Acer,Intel Celeron,7,4,512,SSD,Integrated,17.3,5,Fair,52,57000
+Dell,Intel Core i5,10,16,256,SSD,Integrated,17.3,2,Excellent,83,308000
+Acer,Intel Core i5,7,16,256,SSD,Integrated,15.6,6,Good,96,149000
+Lenovo,Intel Core i5,6,4,512,HDD,Dedicated,15.6,6,Excellent,69,191000
+Asus,Intel Core i5,12,8,512,SSD,Integrated,17.3,1,Good,54,350000
+Acer,Intel Celeron,6,16,256,SSD,Integrated,15.6,5,Fair,85,88000
+Lenovo,Intel Core i5,8,16,1024,SSD,Dedicated,15.6,5,Good,41,271000
+HP,Intel Core i3,5,8,512,SSD,Integrated,13.3,6,Excellent,99,133000
+Lenovo,Intel Core i7,12,8,256,SSD,Integrated,14.0,1,Good,88,419000
+Acer,Intel Celeron,6,16,512,SSD,Integrated,15.6,5,Fair,100,100000
+Acer,Intel Core i3,6,8,128,SSD,Integrated,14.0,7,Excellent,78,61000
+Lenovo,Intel Core i7,5,16,512,SSD,Integrated,15.6,7,Good,100,171000
+Lenovo,AMD Ryzen 7,5,8,256,SSD,Integrated,15.6,1,Good,41,322000
+HP,Intel Core i5,7,16,512,SSD,Integrated,15.6,4,Excellent,42,242000
+Dell,Intel Core i7,10,8,512,SSD,Integrated,14.0,1,Good,79,422000
+Lenovo,Intel Core i5,6,4,256,HDD,Integrated,15.6,6,Good,76,100000
+Dell,AMD Ryzen 7,6,8,256,SSD,Integrated,14.0,4,Fair,93,206000
+Asus,Intel Core i7,5,8,512,HDD,Dedicated,14.0,6,Good,53,194000
+HP,Intel Core i7,7,4,256,SSD,Integrated,14.0,5,Fair,73,154000
+Acer,AMD Ryzen 5,2,8,128,HDD,Integrated,15.6,6,Good,67,88000
+Lenovo,Intel Core i5,8,8,512,SSD,Integrated,15.6,3,Fair,50,220000
+Dell,Intel Core i3,12,8,256,SSD,Integrated,15.6,1,Fair,73,194000
+Apple,Intel Core i7,6,8,1024,SSD,Dedicated,17.3,5,Fair,46,352000
+Lenovo,Intel Core i3,8,4,128,SSD,Integrated,13.3,3,Good,77,105000
+Lenovo,Intel Core i5,8,8,512,HDD,Integrated,17.3,4,Fair,76,115000
+HP,AMD Ryzen 5,5,32,512,SSD,Integrated,17.3,5,Excellent,90,251000
+HP,AMD Ryzen 5,3,16,256,SSD,Integrated,15.6,5,Good,100,172000
+Lenovo,AMD Ryzen 5,2,4,256,SSD,Integrated,15.6,6,Fair,86,79000
+Asus,Intel Core i3,6,8,256,SSD,Dedicated,14.0,6,Fair,84,128000
+Apple,Intel Core i5,4,8,256,SSD,Integrated,15.6,7,Good,67,140000
+Apple,Intel Core i5,8,8,512,SSD,Integrated,14.0,4,Good,91,294000
+Lenovo,Intel Core i5,7,8,512,SSD,Dedicated,13.3,4,Excellent,92,351000
+Asus,Intel Core i7,7,16,1024,SSD,Dedicated,15.6,5,Good,69,314000
+HP,AMD Ryzen 5,6,32,256,HDD,Integrated,15.6,4,Good,90,227000
+HP,Intel Core i5,9,4,512,SSD,Integrated,15.6,4,Fair,82,139000
+Toshiba,Intel Core i5,8,4,512,SSD,Integrated,17.3,4,Fair,74,133000
+Lenovo,Intel Core i3,5,4,1024,SSD,Integrated,17.3,6,Good,84,120000
+Dell,Intel Core i5,4,32,256,SSD,Integrated,14.0,8,Excellent,100,146000
+Lenovo,Intel Core i5,10,8,128,SSD,Integrated,15.6,2,Good,96,249000
+Acer,Intel Core i5,7,8,512,SSD,Integrated,14.0,5,Fair,68,129000
+Acer,Intel Core i5,8,8,256,SSD,Dedicated,15.6,3,Fair,99,257000
+HP,Intel Core i5,6,16,256,HDD,Integrated,13.3,5,Excellent,62,161000
+Dell,Intel Core i7,7,32,256,HDD,Integrated,15.6,5,Excellent,50,272000
+Lenovo,Intel Core i5,8,8,512,SSD,Integrated,14.0,5,Good,94,169000
+Asus,Intel Core i5,10,8,256,SSD,Integrated,15.6,2,Fair,94,216000
+HP,Intel Core i7,5,4,256,SSD,Integrated,13.3,8,Good,70,102000
+Apple,Intel Core i7,4,4,128,SSD,Integrated,15.6,7,Fair,96,130000
+Apple,Intel Core i5,11,8,128,SSD,Integrated,15.6,2,Fair,43,267000
+Lenovo,Intel Core i5,6,16,512,HDD,Integrated,14.0,5,Good,51,172000
+HP,Intel Celeron,8,4,256,SSD,Integrated,14.0,5,Good,58,61000
+Lenovo,AMD Ryzen 5,6,16,256,SSD,Integrated,17.3,1,Fair,82,253000
+Acer,AMD Ryzen 7,5,16,256,SSD,Integrated,17.3,2,Fair,78,265000
+Lenovo,Intel Core i7,5,16,512,SSD,Integrated,17.3,7,Good,85,176000
+Lenovo,Intel Core i5,11,8,256,HDD,Integrated,15.6,1,Excellent,95,301000
+Acer,Intel Core i7,9,8,256,SSD,Integrated,14.0,4,Good,86,200000
+Lenovo,Intel Core i5,8,8,128,SSD,Integrated,15.6,5,Excellent,48,145000
+Dell,AMD Ryzen 5,5,16,128,SSD,Integrated,14.0,3,Good,98,215000
+Asus,Intel Core i7,10,16,256,HDD,Integrated,15.6,2,Excellent,60,380000
+HP,AMD Ryzen 5,3,8,1024,HDD,Integrated,15.6,5,Excellent,77,166000
+Toshiba,Intel Core i5,5,16,512,SSD,Dedicated,14.0,8,Good,82,132000
+HP,Intel Core i7,4,4,128,SSD,Integrated,15.6,7,Good,57,104000
+Asus,AMD Ryzen 7,3,16,512,HDD,Integrated,13.3,7,Fair,53,135000
+Dell,Intel Celeron,6,8,1024,SSD,Integrated,15.6,7,Good,44,90000
+Asus,Intel Core i3,5,16,1024,SSD,Dedicated,15.6,8,Good,85,168000
+HP,AMD Ryzen 5,5,4,512,SSD,Integrated,15.6,3,Fair,65,155000
+Lenovo,Intel Core i5,8,4,128,SSD,Integrated,15.6,5,Excellent,92,116000
+HP,Intel Core i3,8,4,256,HDD,Integrated,15.6,3,Fair,51,72000
+Dell,Intel Core i7,8,4,256,HDD,Integrated,15.6,5,Excellent,55,182000
+Dell,AMD Ryzen 5,5,8,256,HDD,Integrated,15.6,3,Excellent,66,187000
+Acer,Intel Core i3,8,16,256,SSD,Integrated,15.6,3,Good,95,177000
+HP,Intel Core i3,7,16,256,SSD,Integrated,14.0,4,Good,72,161000
+Lenovo,Intel Core i3,7,8,512,SSD,Integrated,15.6,5,Good,46,110000
+Dell,Intel Core i3,9,16,512,SSD,Integrated,14.0,2,Good,62,251000
+Dell,Intel Core i5,6,8,512,SSD,Dedicated,14.0,7,Excellent,80,196000
+Toshiba,Intel Core i5,10,8,256,HDD,Dedicated,15.6,2,Good,59,258000
+Asus,AMD Ryzen 5,6,16,128,SSD,Integrated,15.6,3,Good,44,233000
+Toshiba,Intel Core i5,7,16,1024,SSD,Integrated,13.3,6,Excellent,87,160000
+Asus,Intel Core i7,11,16,1024,HDD,Integrated,13.3,2,Fair,86,357000
+Asus,Intel Core i5,9,8,512,SSD,Dedicated,14.0,4,Good,58,273000
+Asus,AMD Ryzen 7,2,8,256,SSD,Integrated,13.3,8,Fair,98,84000
+Asus,Intel Core i5,6,4,128,SSD,Integrated,17.3,7,Fair,58,65000
+HP,Intel Core i7,6,8,1024,HDD,Integrated,14.0,5,Good,70,168000
+Asus,Intel Core i3,10,8,512,SSD,Integrated,13.3,2,Good,94,204000
+Dell,Intel Core i7,7,8,512,SSD,Integrated,14.0,6,Fair,69,148000
+Lenovo,Intel Core i5,8,16,512,SSD,Integrated,14.0,4,Good,50,229000
+Lenovo,Intel Core i3,6,8,256,SSD,Integrated,15.6,7,Good,79,84000
+Lenovo,Intel Core i5,5,8,256,SSD,Integrated,13.3,7,Excellent,83,113000
+Dell,Intel Core i3,7,8,512,SSD,Integrated,13.3,4,Good,62,145000
+Asus,Intel Core i5,4,16,128,HDD,Integrated,14.0,8,Excellent,67,102000
+Toshiba,AMD Ryzen 7,4,8,512,SSD,Integrated,13.3,3,Fair,79,221000
+Apple,Apple M1,1,8,256,SSD,Integrated,14.0,2,Good,56,740000
+HP,Intel Celeron,9,4,1024,SSD,Integrated,13.3,4,Excellent,81,166000
+Dell,Intel Core i5,7,8,512,SSD,Integrated,13.3,5,Excellent,79,207000
+Toshiba,Intel Core i5,6,8,512,HDD,Integrated,14.0,6,Good,95,98000
+Apple,Intel Core i5,11,16,128,SSD,Integrated,15.6,2,Good,79,390000
+Dell,Intel Celeron,7,8,128,SSD,Integrated,15.6,4,Good,89,81000
+HP,Intel Core i5,11,8,128,SSD,Integrated,14.0,1,Excellent,100,326000
+HP,Intel Core i5,9,8,1024,HDD,Dedicated,13.3,4,Good,44,218000
+Dell,AMD Ryzen 7,3,16,512,SSD,Integrated,14.0,5,Excellent,58,262000
+Asus,Intel Core i5,4,16,256,SSD,Integrated,13.3,8,Fair,91,99000
+Dell,Intel Core i5,11,8,512,SSD,Integrated,13.3,2,Fair,46,231000
+Dell,Intel Core i7,10,4,1024,SSD,Integrated,14.0,3,Good,53,322000
+Acer,Intel Core i5,11,8,512,SSD,Integrated,15.6,1,Good,71,260000
+Acer,Intel Core i3,5,32,256,SSD,Integrated,15.6,6,Fair,51,115000
+Dell,Intel Core i5,7,32,512,HDD,Integrated,17.3,4,Good,48,224000
+Asus,Intel Core i5,10,8,256,SSD,Integrated,15.6,1,Good,59,243000
+Dell,Intel Core i5,11,16,256,SSD,Integrated,17.3,1,Good,86,381000
+HP,Intel Core i7,9,8,512,SSD,Integrated,15.6,3,Fair,91,255000
+Dell,AMD Ryzen 5,3,16,256,SSD,Dedicated,15.6,5,Excellent,40,239000
+Dell,Intel Core i7,7,4,512,SSD,Integrated,14.0,6,Good,84,185000
+Lenovo,AMD Ryzen 7,2,8,512,SSD,Integrated,15.6,8,Good,54,120000
+HP,AMD Ryzen 7,2,8,256,SSD,Integrated,15.6,6,Fair,41,121000
+HP,AMD Ryzen 5,2,4,256,HDD,Integrated,14.0,8,Good,60,67000
+Apple,Intel Core i7,12,8,128,HDD,Integrated,15.6,1,Good,50,578000
+Apple,Apple M1,1,8,256,SSD,Integrated,14.0,4,Excellent,91,518000
+Apple,Intel Core i5,9,8,512,SSD,Integrated,15.6,2,Good,98,508000
+Dell,Intel Core i7,4,8,512,SSD,Integrated,14.0,7,Fair,75,123000
+HP,AMD Ryzen 7,6,8,128,SSD,Dedicated,13.3,2,Good,60,379000
+HP,Intel Celeron,8,4,256,SSD,Integrated,14.0,3,Excellent,44,90000
+HP,Intel Core i7,9,4,512,SSD,Integrated,17.3,3,Good,57,259000
+Acer,Intel Core i5,7,4,512,SSD,Integrated,14.0,6,Excellent,59,116000
+Lenovo,Intel Core i5,10,8,256,SSD,Integrated,14.0,1,Good,42,277000
+Acer,Intel Core i7,7,16,512,HDD,Dedicated,13.3,6,Good,88,232000
+Lenovo,Intel Core i5,10,16,128,SSD,Integrated,15.6,2,Excellent,50,282000
+Lenovo,AMD Ryzen 5,5,8,256,SSD,Dedicated,15.6,2,Good,44,305000
+Lenovo,Intel Core i5,6,8,512,HDD,Integrated,14.0,7,Good,63,93000
+Lenovo,Intel Core i3,4,8,1024,SSD,Dedicated,15.6,8,Excellent,89,136000
+HP,Intel Core i7,4,4,256,SSD,Integrated,15.6,8,Good,76,99000
+Lenovo,Intel Core i5,6,8,512,HDD,Integrated,13.3,7,Good,65,88000
+HP,AMD Ryzen 5,4,8,256,SSD,Integrated,15.6,6,Excellent,68,134000
+HP,Intel Core i3,6,16,512,HDD,Dedicated,15.6,5,Good,97,175000
+Lenovo,Intel Core i7,12,4,1024,HDD,Integrated,13.3,1,Fair,54,291000
+HP,Intel Core i7,6,8,1024,SSD,Integrated,14.0,6,Good,41,163000
+Dell,Intel Core i5,11,16,128,SSD,Integrated,15.6,2,Good,69,244000
+Lenovo,Intel Celeron,9,8,256,SSD,Integrated,14.0,3,Excellent,85,142000
+Acer,Intel Core i5,4,8,512,SSD,Integrated,13.3,8,Good,58,87000
+Lenovo,AMD Ryzen 7,6,4,256,SSD,Integrated,13.3,1,Excellent,50,378000
+Lenovo,AMD Ryzen 7,3,32,256,HDD,Dedicated,14.0,6,Excellent,97,335000
+HP,Intel Core i3,10,8,512,HDD,Dedicated,15.6,3,Good,61,225000
+Apple,Apple M1,1,8,1024,SSD,Integrated,15.6,1,Fair,48,701000
+Dell,Intel Core i7,6,8,256,SSD,Integrated,14.0,5,Good,91,192000
+Acer,Intel Core i7,8,8,256,SSD,Dedicated,15.6,5,Fair,88,222000
+Dell,Intel Core i5,6,8,256,HDD,Integrated,17.3,5,Fair,47,98000
+Lenovo,Intel Core i7,8,16,256,SSD,Integrated,14.0,5,Excellent,56,235000
+Acer,AMD Ryzen 5,2,4,128,SSD,Dedicated,13.3,6,Good,87,138000
+Apple,Intel Core i7,8,8,128,SSD,Integrated,15.6,3,Good,42,361000
+Lenovo,Intel Core i5,8,8,256,SSD,Integrated,13.3,5,Good,83,150000
+HP,AMD Ryzen 5,5,16,1024,HDD,Integrated,15.6,4,Good,92,225000
+Dell,AMD Ryzen 5,6,8,256,SSD,Dedicated,14.0,3,Excellent,43,300000
+Asus,Intel Core i3,10,16,128,SSD,Integrated,13.3,2,Excellent,81,240000
+HP,AMD Ryzen 7,5,16,256,HDD,Integrated,15.6,2,Excellent,76,354000
+Apple,Intel Core i5,10,8,1024,SSD,Dedicated,14.0,3,Good,53,578000
+Apple,Intel Core i5,7,16,1024,SSD,Integrated,13.3,4,Good,72,368000
+Dell,Intel Celeron,8,8,256,SSD,Integrated,15.6,5,Fair,74,68000
+Apple,Intel Core i7,9,4,256,SSD,Dedicated,13.3,4,Good,72,419000
+HP,AMD Ryzen 5,2,16,256,SSD,Dedicated,13.3,7,Excellent,99,201000
+Dell,Intel Core i5,9,8,256,SSD,Integrated,14.0,4,Excellent,48,209000
+Dell,Intel Core i7,8,4,1024,HDD,Integrated,15.6,4,Excellent,71,216000
+HP,Intel Core i7,5,16,512,SSD,Dedicated,15.6,8,Good,45,181000
+HP,Intel Core i3,11,8,512,SSD,Integrated,15.6,2,Fair,90,186000
+Asus,Intel Core i7,10,16,512,HDD,Integrated,14.0,2,Fair,86,294000
+Dell,Intel Core i7,10,8,512,SSD,Integrated,14.0,2,Good,95,385000
+Lenovo,Intel Core i7,8,8,512,SSD,Integrated,14.0,4,Good,40,255000
+Lenovo,AMD Ryzen 7,6,16,512,SSD,Integrated,15.6,2,Good,83,373000
+Toshiba,Intel Core i3,4,8,512,SSD,Integrated,15.6,8,Fair,40,52000
+HP,AMD Ryzen 5,5,8,512,SSD,Integrated,15.6,4,Good,91,178000
+HP,Intel Core i5,11,8,128,SSD,Dedicated,14.0,1,Good,68,376000
+HP,Intel Core i3,8,8,512,SSD,Dedicated,14.0,4,Good,73,214000
+HP,Intel Core i7,9,16,256,SSD,Integrated,17.3,4,Fair,58,216000
+Asus,Intel Core i3,4,8,512,SSD,Integrated,15.6,8,Good,99,77000
+Acer,AMD Ryzen 5,6,16,512,HDD,Integrated,15.6,2,Good,43,225000
+Apple,Apple M1,1,4,256,SSD,Integrated,15.6,2,Fair,83,618000
+Acer,Intel Core i7,6,4,256,SSD,Integrated,14.0,6,Fair,88,104000
+Lenovo,AMD Ryzen 5,6,16,256,SSD,Integrated,14.0,1,Good,96,387000
+Apple,Intel Core i5,5,8,512,SSD,Integrated,15.6,8,Excellent,86,161000
+Toshiba,Intel Core i7,5,8,1024,SSD,Integrated,15.6,7,Excellent,53,150000
+Lenovo,Intel Core i7,9,16,512,SSD,Integrated,14.0,4,Excellent,62,314000
+Asus,Intel Core i5,8,16,256,HDD,Integrated,15.6,5,Excellent,63,170000
+Toshiba,Intel Core i5,5,4,256,SSD,Integrated,15.6,8,Fair,54,42000
+Apple,Intel Core i5,5,16,512,HDD,Integrated,13.3,8,Good,74,147000
+Lenovo,Intel Core i7,10,16,512,SSD,Dedicated,13.3,2,Good,91,468000
+HP,Intel Core i5,10,8,256,SSD,Dedicated,14.0,1,Good,79,454000
+Lenovo,Intel Core i5,5,8,128,HDD,Integrated,14.0,8,Good,79,70000
+HP,Intel Celeron,10,8,256,SSD,Integrated,13.3,3,Good,53,106000
+Dell,Intel Core i5,8,8,256,HDD,Integrated,15.6,5,Good,85,137000
+HP,AMD Ryzen 5,5,4,256,SSD,Integrated,15.6,4,Good,57,127000
+Acer,AMD Ryzen 5,3,32,256,SSD,Dedicated,15.6,8,Good,96,187000
+Asus,Intel Core i7,7,8,256,SSD,Dedicated,15.6,5,Good,82,237000
+Lenovo,Intel Core i5,9,4,1024,SSD,Integrated,17.3,2,Good,98,318000
+Apple,Intel Core i7,10,4,512,HDD,Integrated,15.6,3,Good,55,351000
+Acer,Intel Core i7,6,16,128,HDD,Integrated,14.0,5,Fair,66,161000
+HP,AMD Ryzen 7,5,8,128,SSD,Integrated,15.6,1,Excellent,47,297000
+HP,AMD Ryzen 5,3,16,1024,SSD,Integrated,17.3,5,Excellent,54,209000
+Dell,Intel Core i5,11,32,512,SSD,Dedicated,15.6,1,Good,85,631000
+Acer,Intel Core i7,7,8,256,SSD,Dedicated,15.6,6,Good,67,208000
+Apple,Intel Core i7,10,16,256,SSD,Integrated,15.6,1,Good,49,698000
+Asus,Intel Core i3,6,16,512,SSD,Integrated,15.6,5,Good,78,151000
+Lenovo,Intel Core i5,5,16,1024,HDD,Integrated,17.3,7,Good,64,122000
+Lenovo,Intel Core i5,12,8,1024,SSD,Dedicated,15.6,1,Excellent,99,600000
+Lenovo,Intel Core i3,8,4,256,SSD,Integrated,13.3,3,Good,99,129000
+Acer,AMD Ryzen 7,4,4,512,SSD,Integrated,15.6,3,Good,89,232000
+Apple,Intel Core i5,10,16,256,SSD,Dedicated,17.3,1,Fair,70,565000
+Dell,Intel Core i5,4,8,128,SSD,Integrated,15.6,8,Good,87,100000
+Lenovo,Intel Core i7,4,32,1024,SSD,Integrated,15.6,8,Good,73,185000
+Dell,AMD Ryzen 5,7,8,1024,SSD,Dedicated,15.6,2,Fair,58,376000
+Acer,Intel Celeron,6,32,1024,SSD,Integrated,15.6,6,Good,95,167000
+Dell,Intel Core i5,11,16,256,SSD,Dedicated,14.0,2,Excellent,65,488000
+HP,AMD Ryzen 7,4,8,512,SSD,Dedicated,15.6,3,Good,47,347000
+Asus,Intel Core i5,5,32,1024,SSD,Integrated,13.3,6,Good,84,215000
+Apple,Apple M1,1,4,1024,SSD,Integrated,15.6,3,Good,83,707000
+Apple,Intel Core i5,6,4,256,SSD,Dedicated,15.6,5,Excellent,75,333000
+HP,Intel Core i7,6,8,128,SSD,Integrated,14.0,5,Excellent,76,222000
+Asus,AMD Ryzen 5,2,16,128,SSD,Integrated,13.3,7,Good,76,96000
+Dell,Intel Core i3,6,8,512,SSD,Integrated,14.0,5,Good,61,144000
+Dell,Intel Core i5,12,16,256,SSD,Integrated,15.6,1,Good,73,322000
+Toshiba,Intel Core i5,4,8,1024,HDD,Integrated,14.0,7,Fair,70,75000
+Dell,Intel Core i5,5,16,256,SSD,Integrated,15.6,7,Good,56,124000
+HP,Intel Celeron,10,16,1024,SSD,Integrated,15.6,1,Good,70,318000
+HP,Intel Core i7,4,16,1024,SSD,Integrated,14.0,8,Good,89,118000
+Lenovo,AMD Ryzen 5,3,8,128,SSD,Integrated,15.6,5,Excellent,49,123000
+Apple,Intel Core i5,6,4,256,HDD,Integrated,15.6,5,Fair,61,141000
+Acer,Intel Core i5,7,4,128,SSD,Integrated,14.0,6,Good,77,96000
+Lenovo,Intel Core i7,9,4,1024,SSD,Integrated,14.0,2,Fair,57,344000
+Dell,Intel Core i3,5,8,1024,SSD,Integrated,15.6,7,Good,69,112000
+HP,Intel Core i7,7,16,512,SSD,Integrated,15.6,6,Good,51,201000
+Dell,AMD Ryzen 5,6,4,512,SSD,Dedicated,14.0,2,Excellent,69,465000
+Dell,Intel Core i5,5,8,256,SSD,Integrated,15.6,8,Good,88,85000
+Apple,Apple M1,1,8,1024,SSD,Integrated,15.6,2,Good,98,760000
+Dell,Intel Core i5,7,16,128,SSD,Integrated,15.6,6,Good,62,145000
+Dell,Intel Core i7,7,16,256,HDD,Integrated,15.6,4,Fair,55,220000
+Lenovo,Intel Core i7,10,8,1024,SSD,Integrated,14.0,3,Good,74,372000
+HP,Intel Core i3,8,8,512,SSD,Dedicated,14.0,3,Good,66,248000
+Asus,Intel Core i7,10,8,128,SSD,Integrated,17.3,1,Good,58,395000
+HP,Intel Core i7,12,4,512,SSD,Integrated,14.0,1,Good,100,416000
+Lenovo,Intel Core i7,11,4,512,SSD,Integrated,13.3,2,Good,81,360000
+Toshiba,Intel Core i7,5,16,256,SSD,Integrated,15.6,6,Excellent,46,145000
+HP,AMD Ryzen 5,3,8,1024,SSD,Integrated,15.6,8,Good,57,123000
+Lenovo,Intel Core i5,9,16,1024,SSD,Integrated,14.0,4,Good,86,245000
+Lenovo,AMD Ryzen 7,3,16,512,SSD,Integrated,15.6,8,Excellent,61,148000
+Asus,Intel Core i3,8,16,512,HDD,Integrated,13.3,3,Good,80,192000
+Asus,Intel Core i5,5,8,1024,SSD,Integrated,15.6,8,Excellent,92,116000
+HP,Intel Core i7,6,8,128,SSD,Dedicated,14.0,7,Fair,52,155000
+HP,Intel Core i5,9,8,128,SSD,Integrated,15.6,4,Good,79,184000
+Asus,Intel Core i7,4,4,256,SSD,Integrated,17.3,8,Fair,86,75000
+Lenovo,Intel Core i3,8,8,128,SSD,Integrated,15.6,5,Fair,98,79000
+HP,AMD Ryzen 7,2,32,128,HDD,Integrated,15.6,6,Fair,53,139000
+Lenovo,Intel Core i7,8,32,256,SSD,Dedicated,15.6,5,Excellent,99,370000
+HP,Intel Core i5,5,32,512,SSD,Integrated,13.3,7,Good,74,151000
+Dell,AMD Ryzen 5,4,8,256,HDD,Integrated,17.3,6,Fair,90,87000
+HP,AMD Ryzen 5,4,4,1024,HDD,Integrated,15.6,6,Good,67,105000
+HP,AMD Ryzen 5,7,16,512,SSD,Integrated,15.6,1,Good,91,400000
+Dell,Intel Core i3,4,16,256,SSD,Integrated,15.6,8,Good,68,81000
+Lenovo,Intel Celeron,8,8,1024,HDD,Integrated,15.6,5,Excellent,80,90000
+HP,Intel Core i7,11,4,256,SSD,Integrated,15.6,2,Good,53,320000
+Dell,AMD Ryzen 5,4,8,128,SSD,Integrated,14.0,7,Good,62,99000
+Acer,AMD Ryzen 5,5,4,1024,SSD,Integrated,14.0,2,Good,81,279000
+Lenovo,Intel Core i7,9,16,256,SSD,Integrated,13.3,3,Good,56,304000
+HP,AMD Ryzen 7,2,8,512,HDD,Dedicated,13.3,8,Good,51,132000
+Asus,Intel Celeron,8,4,1024,HDD,Integrated,15.6,3,Excellent,91,107000
+HP,Intel Celeron,4,8,512,SSD,Integrated,15.6,7,Good,61,56000
+Toshiba,Intel Core i5,11,4,1024,SSD,Integrated,13.3,1,Fair,59,277000
+Lenovo,Intel Core i7,10,32,512,HDD,Dedicated,14.0,1,Good,54,706000
+Lenovo,Intel Celeron,4,4,512,SSD,Integrated,13.3,7,Good,50,61000
+Toshiba,Intel Core i5,7,16,512,SSD,Integrated,15.6,6,Fair,93,103000
+Dell,Intel Core i5,4,8,256,SSD,Integrated,13.3,8,Excellent,81,102000
+Toshiba,Intel Core i7,5,32,256,SSD,Dedicated,13.3,8,Good,94,196000
+Dell,Intel Core i7,5,4,128,SSD,Integrated,14.0,6,Fair,53,112000
+Asus,Intel Celeron,6,8,256,SSD,Integrated,17.3,7,Good,54,66000
+Asus,Intel Core i7,7,4,512,SSD,Integrated,14.0,4,Fair,90,202000
+Apple,Intel Core i7,10,4,256,SSD,Integrated,15.6,3,Excellent,45,390000
+Lenovo,AMD Ryzen 5,4,16,256,SSD,Dedicated,15.6,6,Excellent,81,225000
+HP,AMD Ryzen 5,2,8,512,SSD,Integrated,15.6,8,Good,40,91000
+Apple,Intel Core i7,6,8,512,SSD,Dedicated,17.3,5,Excellent,44,400000
+Asus,AMD Ryzen 7,6,8,512,HDD,Integrated,13.3,2,Excellent,47,319000
+Toshiba,Intel Core i7,4,32,128,SSD,Integrated,15.6,7,Excellent,90,160000
+Asus,Intel Core i7,9,8,128,HDD,Integrated,15.6,2,Fair,92,283000
+Toshiba,AMD Ryzen 5,3,16,256,SSD,Integrated,15.6,5,Fair,72,106000
+Lenovo,Intel Celeron,7,8,1024,SSD,Integrated,14.0,5,Fair,63,110000
+Dell,Intel Core i3,11,16,128,SSD,Integrated,15.6,1,Excellent,96,292000
+Asus,Intel Celeron,7,16,512,SSD,Integrated,14.0,5,Excellent,49,120000
+HP,Intel Core i3,9,4,512,SSD,Dedicated,15.6,2,Good,91,346000
+Asus,Intel Core i7,7,16,512,SSD,Dedicated,13.3,5,Good,72,326000
+Toshiba,Intel Core i3,9,16,256,HDD,Integrated,15.6,3,Fair,97,133000
+Acer,Intel Core i3,4,8,256,SSD,Integrated,14.0,7,Excellent,78,69000
+HP,Intel Core i5,7,16,256,HDD,Integrated,13.3,5,Good,92,160000
+Asus,Intel Core i3,7,8,256,SSD,Integrated,15.6,4,Fair,99,101000
+Dell,Intel Core i7,8,8,1024,HDD,Integrated,17.3,5,Fair,94,172000
+Asus,Intel Core i5,9,4,128,SSD,Dedicated,17.3,3,Good,84,266000
+Dell,AMD Ryzen 5,4,8,512,SSD,Dedicated,17.3,7,Good,51,172000
+HP,Intel Core i3,11,16,256,HDD,Integrated,15.6,1,Good,74,248000
+HP,AMD Ryzen 5,4,32,1024,SSD,Integrated,15.6,5,Good,69,266000
+HP,Intel Core i7,12,32,128,HDD,Dedicated,15.6,1,Fair,51,512000
+HP,Intel Core i5,6,8,512,SSD,Integrated,13.3,5,Fair,95,127000
+Acer,Intel Core i3,5,16,1024,SSD,Integrated,15.6,8,Good,57,106000
+Asus,Intel Core i7,6,16,512,SSD,Integrated,15.6,7,Good,88,166000
+Dell,Intel Core i5,5,16,256,SSD,Integrated,15.6,8,Good,41,107000
+Dell,Intel Core i3,6,16,256,HDD,Integrated,13.3,5,Good,52,115000
+Apple,Apple M1,1,16,1024,SSD,Integrated,15.6,4,Good,72,596000
+HP,Intel Core i7,6,8,1024,SSD,Integrated,17.3,6,Good,84,197000
+Asus,Intel Core i7,5,16,256,SSD,Integrated,14.0,8,Fair,93,117000
+Acer,AMD Ryzen 7,5,8,512,SSD,Integrated,14.0,4,Excellent,52,229000
+Asus,AMD Ryzen 5,5,8,256,HDD,Dedicated,13.3,5,Excellent,75,268000
+HP,Intel Core i5,5,8,256,SSD,Integrated,14.0,7,Excellent,91,105000
+HP,AMD Ryzen 7,5,16,1024,SSD,Integrated,14.0,5,Good,96,314000
+HP,Intel Core i5,4,8,256,SSD,Integrated,14.0,7,Good,100,98000
+Lenovo,Intel Core i5,8,4,256,HDD,Integrated,13.3,3,Good,66,142000
+Apple,Apple M1,1,8,256,SSD,Integrated,15.6,5,Fair,45,335000
+HP,Intel Core i7,6,8,1024,HDD,Integrated,17.3,6,Excellent,87,160000
+Lenovo,Intel Core i7,9,8,128,SSD,Integrated,14.0,2,Fair,97,255000
+Apple,Intel Core i5,5,4,256,SSD,Dedicated,15.6,7,Fair,58,158000
+HP,Intel Celeron,9,8,512,HDD,Integrated,14.0,2,Good,66,108000
+Lenovo,Intel Core i7,6,8,1024,SSD,Integrated,15.6,6,Good,93,211000
+HP,AMD Ryzen 7,6,16,256,SSD,Integrated,14.0,4,Good,78,263000
+Acer,Intel Core i5,5,8,512,SSD,Integrated,13.3,7,Fair,99,95000
+Acer,Intel Core i5,5,8,1024,SSD,Integrated,14.0,8,Fair,72,83000
+Lenovo,AMD Ryzen 5,7,8,512,SSD,Dedicated,15.6,2,Excellent,70,415000
+HP,Intel Core i5,7,8,256,SSD,Integrated,14.0,5,Fair,97,129000
+Dell,Intel Core i5,11,8,1024,HDD,Integrated,17.3,1,Good,67,330000
+HP,AMD Ryzen 7,6,8,512,HDD,Integrated,15.6,4,Good,40,178000
+Apple,Intel Core i7,5,4,256,HDD,Integrated,15.6,8,Good,93,145000
+Dell,AMD Ryzen 5,2,8,256,SSD,Integrated,15.6,8,Excellent,80,97000
+Lenovo,Intel Core i7,7,16,512,SSD,Integrated,15.6,5,Excellent,71,241000
+Apple,Apple M1,1,8,512,SSD,Integrated,17.3,3,Fair,44,491000
+Lenovo,Intel Core i3,8,8,512,SSD,Integrated,17.3,3,Good,77,178000
+Asus,AMD Ryzen 5,4,16,512,SSD,Integrated,14.0,7,Good,56,147000
+HP,Intel Core i3,4,32,256,SSD,Integrated,15.6,8,Good,77,103000
+Lenovo,Intel Core i7,4,16,512,SSD,Dedicated,13.3,8,Excellent,59,197000
+Acer,Intel Core i3,11,16,128,SSD,Integrated,13.3,2,Good,84,179000
+Asus,AMD Ryzen 5,4,16,256,SSD,Integrated,15.6,7,Excellent,74,119000
+Lenovo,Intel Core i5,5,8,1024,SSD,Integrated,15.6,6,Excellent,87,169000
+Dell,Intel Core i7,5,8,256,SSD,Integrated,17.3,7,Good,49,149000
+Toshiba,Intel Core i7,12,4,256,SSD,Integrated,14.0,1,Good,44,280000
+Lenovo,AMD Ryzen 5,4,4,512,SSD,Integrated,14.0,5,Excellent,70,137000
+Dell,AMD Ryzen 7,5,4,256,SSD,Dedicated,15.6,3,Excellent,46,360000
+Acer,Intel Core i5,8,8,512,SSD,Integrated,15.6,5,Good,45,145000
+Dell,Intel Core i5,5,16,512,SSD,Integrated,13.3,8,Fair,83,87000
+Dell,Intel Core i7,10,4,128,SSD,Integrated,13.3,2,Good,47,257000
+Dell,Intel Core i3,9,8,512,SSD,Integrated,17.3,3,Good,99,209000
+Dell,Intel Core i7,11,16,256,SSD,Integrated,14.0,2,Good,41,404000
+Dell,Intel Celeron,5,8,512,SSD,Integrated,15.6,8,Good,68,61000
+Lenovo,Intel Core i3,11,8,128,HDD,Integrated,14.0,1,Good,85,181000
+Apple,Intel Core i7,5,8,256,HDD,Dedicated,14.0,8,Good,72,223000
+Lenovo,Intel Core i5,6,16,256,SSD,Integrated,13.3,5,Excellent,78,185000
+Asus,AMD Ryzen 7,4,16,256,HDD,Integrated,14.0,5,Excellent,89,192000
+Asus,AMD Ryzen 5,4,8,512,SSD,Dedicated,17.3,5,Excellent,73,215000
+HP,Intel Core i5,8,4,256,SSD,Integrated,15.6,5,Good,56,110000
+Apple,Apple M1,1,8,256,SSD,Integrated,13.3,1,Excellent,76,832000
+Lenovo,Intel Core i5,8,16,128,SSD,Integrated,15.6,5,Excellent,44,144000
+Lenovo,Intel Core i5,5,16,256,SSD,Dedicated,14.0,6,Excellent,79,219000
+Asus,Intel Core i5,10,16,512,HDD,Integrated,14.0,2,Good,92,261000
+Apple,Intel Core i5,4,32,512,SSD,Integrated,17.3,7,Excellent,57,266000
+Acer,Intel Core i5,11,16,256,SSD,Integrated,17.3,1,Fair,59,261000
+Dell,Intel Core i7,6,16,512,HDD,Integrated,13.3,6,Excellent,73,201000
+HP,Intel Core i7,11,4,256,SSD,Integrated,15.6,2,Fair,57,247000
+Dell,Intel Core i5,6,4,512,SSD,Integrated,15.6,7,Fair,49,74000
+Asus,Intel Core i5,8,4,1024,SSD,Integrated,15.6,5,Good,96,180000
+HP,Intel Core i3,7,16,128,HDD,Integrated,13.3,6,Fair,78,69000
+HP,Intel Core i7,7,8,512,SSD,Integrated,15.6,5,Good,97,216000
+Dell,AMD Ryzen 5,5,8,512,SSD,Dedicated,17.3,5,Good,99,257000
+Lenovo,Intel Core i3,4,4,256,SSD,Dedicated,17.3,8,Good,46,85000
+HP,Intel Core i7,7,8,512,SSD,Integrated,14.0,4,Fair,61,198000
+HP,Intel Core i5,6,8,1024,HDD,Integrated,15.6,6,Good,44,103000
+Dell,Intel Core i5,11,16,256,SSD,Integrated,13.3,1,Excellent,77,423000
+Acer,AMD Ryzen 5,3,16,128,SSD,Integrated,15.6,6,Fair,78,104000
+Asus,Intel Core i3,7,4,256,HDD,Integrated,14.0,5,Fair,72,60000
+Dell,Intel Core i3,4,8,256,HDD,Integrated,15.6,8,Good,50,52000
+Acer,Intel Celeron,6,4,512,SSD,Integrated,15.6,7,Good,96,57000
+Asus,Intel Core i3,10,8,512,HDD,Integrated,15.6,2,Excellent,91,166000
+Lenovo,Intel Core i3,7,8,512,SSD,Integrated,13.3,6,Fair,67,88000
+Lenovo,AMD Ryzen 7,4,8,512,SSD,Dedicated,15.6,5,Fair,98,248000
+Lenovo,Intel Core i7,8,16,512,SSD,Dedicated,14.0,3,Fair,54,381000
+Asus,Intel Celeron,8,8,128,SSD,Integrated,13.3,4,Fair,89,67000
+Lenovo,Intel Core i5,10,8,256,HDD,Dedicated,15.6,3,Fair,62,240000
+Lenovo,Intel Core i7,9,8,256,SSD,Integrated,15.6,4,Excellent,49,281000
+HP,Intel Celeron,8,4,256,SSD,Integrated,14.0,4,Fair,100,61000
+Lenovo,Intel Core i5,5,8,1024,SSD,Integrated,17.3,8,Excellent,61,123000
+Asus,Intel Core i3,10,8,512,SSD,Integrated,17.3,3,Fair,57,138000
+HP,Intel Core i7,7,8,512,HDD,Integrated,13.3,5,Fair,62,161000
+Dell,Intel Core i3,6,8,128,SSD,Integrated,17.3,6,Good,83,75000
+Asus,Intel Core i5,11,8,1024,HDD,Integrated,13.3,2,Excellent,70,299000
+Lenovo,Intel Core i7,5,16,256,SSD,Dedicated,14.0,6,Excellent,97,294000
+Asus,Intel Core i5,11,16,128,HDD,Integrated,15.6,1,Excellent,99,325000
+Asus,Intel Core i5,8,8,1024,SSD,Integrated,15.6,5,Good,91,203000
+Dell,Intel Core i3,8,8,512,SSD,Dedicated,13.3,3,Excellent,55,274000
+HP,Intel Core i3,7,16,512,SSD,Integrated,14.0,6,Good,89,131000
+Toshiba,Intel Core i5,10,16,256,SSD,Integrated,17.3,2,Fair,100,205000
+Apple,Apple M1,1,4,256,SSD,Integrated,14.0,4,Excellent,55,522000
+Asus,Intel Core i3,4,16,256,SSD,Integrated,14.0,8,Fair,100,67000
+HP,Intel Core i5,10,8,256,SSD,Dedicated,15.6,3,Excellent,74,324000
+Lenovo,AMD Ryzen 7,7,16,256,HDD,Integrated,15.6,2,Excellent,46,377000
+Toshiba,Intel Core i7,7,16,256,SSD,Dedicated,15.6,4,Excellent,53,327000
+Apple,Apple M1,1,8,256,SSD,Integrated,15.6,1,Good,50,741000
+Lenovo,Intel Celeron,9,4,512,SSD,Integrated,15.6,2,Fair,78,107000
+Asus,Intel Core i5,5,4,512,SSD,Integrated,15.6,6,Good,55,116000
+HP,Intel Celeron,4,8,1024,SSD,Integrated,14.0,8,Excellent,89,71000
+Acer,Intel Core i3,6,8,1024,SSD,Integrated,13.3,6,Good,90,126000
+Asus,Intel Core i5,11,8,512,SSD,Integrated,14.0,2,Excellent,55,305000
+Lenovo,AMD Ryzen 7,5,4,256,SSD,Integrated,15.6,5,Good,44,167000
+Apple,Apple M1,1,4,256,SSD,Integrated,15.6,3,Excellent,62,566000
+Toshiba,Intel Core i5,12,8,512,SSD,Integrated,15.6,1,Good,47,260000
+Acer,Intel Core i5,5,16,512,SSD,Integrated,15.6,8,Good,100,123000
+Dell,Intel Core i7,4,8,256,SSD,Integrated,13.3,8,Fair,51,94000
+HP,Intel Core i3,5,4,1024,SSD,Integrated,15.6,6,Fair,51,86000
+Toshiba,Intel Core i3,4,8,256,SSD,Integrated,15.6,8,Fair,99,51000
+Dell,Intel Core i7,6,8,512,SSD,Integrated,15.6,7,Good,77,160000
+Dell,Intel Core i7,4,8,512,SSD,Dedicated,14.0,8,Excellent,48,200000
+HP,Intel Core i5,4,4,1024,SSD,Integrated,14.0,8,Fair,69,83000
+Lenovo,Intel Core i5,9,8,512,HDD,Integrated,14.0,3,Excellent,56,211000
+Asus,Intel Core i7,9,8,256,SSD,Dedicated,15.6,3,Fair,96,288000
+Dell,Intel Celeron,9,8,256,SSD,Integrated,13.3,3,Fair,93,109000
+Dell,Intel Core i5,5,8,128,SSD,Dedicated,15.6,8,Good,91,118000
+HP,Intel Core i3,5,16,512,SSD,Integrated,15.6,8,Good,68,98000
+Asus,Intel Celeron,12,16,512,SSD,Integrated,14.0,1,Excellent,69,277000
+Dell,Intel Core i3,11,8,512,SSD,Integrated,15.6,1,Good,78,266000
+Lenovo,Intel Core i7,11,8,256,SSD,Integrated,13.3,2,Good,52,355000
+Asus,Intel Core i3,6,8,256,HDD,Integrated,15.6,5,Fair,49,67000
+Apple,Apple M1,1,4,256,SSD,Integrated,15.6,3,Excellent,68,496000
+Apple,Intel Core i5,9,8,256,SSD,Integrated,15.6,2,Good,91,445000
+Apple,Apple M1,1,16,512,SSD,Integrated,15.6,1,Good,50,775000
+Asus,Intel Core i5,4,8,256,SSD,Integrated,14.0,7,Good,80,83000
+HP,AMD Ryzen 5,2,16,256,SSD,Integrated,15.6,8,Fair,98,99000
+Lenovo,Intel Celeron,6,4,1024,SSD,Integrated,15.6,5,Fair,73,86000
+Acer,Intel Core i5,6,8,256,HDD,Integrated,15.6,7,Fair,88,71000
+Acer,AMD Ryzen 5,3,8,512,SSD,Integrated,14.0,7,Fair,68,88000
+Dell,Intel Core i5,5,8,1024,SSD,Integrated,14.0,7,Good,99,163000
+HP,Intel Core i5,11,8,256,SSD,Integrated,15.6,2,Excellent,94,270000
+Dell,AMD Ryzen 5,2,8,256,SSD,Integrated,14.0,7,Fair,97,74000
+Apple,Intel Core i5,7,8,512,SSD,Dedicated,14.0,4,Good,84,487000
+Lenovo,Intel Core i5,10,4,512,SSD,Integrated,15.6,1,Fair,88,245000
+HP,AMD Ryzen 7,5,8,256,SSD,Dedicated,14.0,2,Fair,52,383000
+Dell,Intel Celeron,10,16,256,SSD,Integrated,15.6,1,Good,97,248000
+Lenovo,AMD Ryzen 7,3,32,512,SSD,Integrated,15.6,8,Fair,78,125000
+Dell,AMD Ryzen 5,7,4,256,SSD,Integrated,17.3,2,Fair,84,196000
+Acer,Intel Core i7,10,8,256,SSD,Dedicated,15.6,3,Excellent,87,446000
+Asus,AMD Ryzen 7,6,16,256,HDD,Integrated,14.0,3,Good,61,290000
+Apple,Intel Core i5,12,16,256,SSD,Integrated,15.6,1,Good,92,542000
+Asus,Intel Core i5,4,32,512,SSD,Integrated,17.3,8,Excellent,42,141000
+HP,Intel Core i7,12,8,256,SSD,Integrated,15.6,1,Fair,42,316000
+Dell,AMD Ryzen 5,2,4,256,SSD,Integrated,17.3,6,Good,48,96000
+Asus,AMD Ryzen 7,6,4,256,SSD,Integrated,15.6,2,Good,64,279000
+Dell,Intel Core i3,6,4,256,SSD,Integrated,15.6,5,Good,89,92000
+Lenovo,Intel Core i3,7,32,512,SSD,Integrated,14.0,6,Good,84,161000
+HP,Intel Core i5,4,8,256,SSD,Integrated,17.3,8,Fair,75,67000
+Lenovo,Intel Core i3,4,8,256,SSD,Integrated,13.3,8,Good,62,58000
+Apple,Intel Core i5,11,4,256,SSD,Integrated,17.3,2,Excellent,45,328000
+HP,Intel Celeron,4,8,128,SSD,Integrated,13.3,7,Good,63,49000
+Dell,Intel Core i5,11,8,256,SSD,Integrated,14.0,1,Fair,68,270000
+Lenovo,Intel Core i7,5,8,1024,SSD,Integrated,15.6,8,Fair,99,132000
+HP,Intel Core i3,11,8,128,SSD,Integrated,17.3,2,Good,88,168000
+Dell,Intel Core i5,11,8,512,SSD,Integrated,14.0,2,Good,90,335000
+Acer,Intel Core i5,8,8,256,SSD,Dedicated,15.6,4,Fair,96,220000
+Dell,Intel Core i7,11,16,256,SSD,Integrated,17.3,2,Fair,56,305000
+Apple,Apple M1,1,8,256,SSD,Integrated,14.0,4,Good,60,408000
+Acer,AMD Ryzen 5,4,8,256,SSD,Integrated,15.6,4,Good,97,146000
+Lenovo,AMD Ryzen 7,6,16,128,HDD,Integrated,14.0,4,Good,89,263000
+HP,Intel Core i3,11,16,1024,HDD,Integrated,15.6,2,Good,73,208000
+Acer,Intel Core i3,8,4,1024,SSD,Dedicated,15.6,3,Good,91,279000
+Asus,Intel Core i7,8,16,128,SSD,Integrated,14.0,4,Good,77,215000
+Lenovo,Intel Core i7,5,16,128,SSD,Dedicated,13.3,8,Good,94,202000
+Asus,AMD Ryzen 5,4,8,256,SSD,Dedicated,17.3,5,Fair,41,155000
+Lenovo,AMD Ryzen 5,3,8,1024,SSD,Integrated,13.3,7,Good,97,154000
+Asus,AMD Ryzen 5,4,16,256,SSD,Dedicated,14.0,3,Fair,42,260000
+Lenovo,Intel Core i3,6,8,256,SSD,Integrated,17.3,6,Good,82,85000
+Lenovo,AMD Ryzen 5,4,4,128,HDD,Dedicated,14.0,4,Good,56,184000
+Apple,Intel Core i5,4,4,256,SSD,Integrated,15.6,8,Good,95,103000
+HP,Intel Celeron,9,16,512,SSD,Integrated,13.3,2,Excellent,77,240000
+HP,Intel Core i5,6,16,256,SSD,Dedicated,15.6,7,Fair,47,120000
+HP,Intel Core i7,4,16,512,SSD,Integrated,14.0,7,Good,74,152000
+HP,Intel Core i5,6,4,512,SSD,Integrated,15.6,6,Good,56,95000
+Lenovo,Intel Core i7,4,16,128,SSD,Dedicated,14.0,7,Good,79,186000
+Asus,Intel Core i5,10,8,1024,SSD,Integrated,15.6,2,Good,45,278000
+Lenovo,AMD Ryzen 5,5,8,128,SSD,Integrated,17.3,3,Excellent,68,191000
+Acer,Intel Core i7,4,8,256,SSD,Integrated,14.0,7,Fair,55,92000
+Acer,Intel Core i5,7,4,1024,SSD,Integrated,15.6,6,Good,87,148000
+Apple,Intel Core i5,8,16,128,SSD,Dedicated,14.0,3,Good,42,364000
+Asus,AMD Ryzen 5,2,8,512,SSD,Dedicated,15.6,8,Excellent,100,168000
+Toshiba,AMD Ryzen 7,4,16,1024,SSD,Integrated,15.6,3,Fair,79,290000
+Apple,Intel Core i5,6,16,256,SSD,Dedicated,15.6,6,Excellent,52,322000
+Apple,Intel Core i7,4,8,512,SSD,Integrated,14.0,7,Good,81,199000
+HP,Intel Core i5,6,16,128,HDD,Integrated,15.6,5,Good,55,147000
+Apple,Intel Core i5,4,8,1024,HDD,Integrated,15.6,8,Good,73,135000
+Lenovo,Intel Core i5,12,8,512,SSD,Integrated,14.0,1,Fair,82,293000
+HP,Intel Core i3,6,8,256,SSD,Integrated,15.6,5,Good,68,88000
+Dell,Intel Core i5,5,16,1024,SSD,Integrated,15.6,7,Fair,72,137000
+Acer,Intel Core i5,6,16,256,SSD,Integrated,15.6,7,Good,49,111000
+Lenovo,Intel Core i7,4,8,512,SSD,Integrated,14.0,8,Good,59,110000
+Asus,AMD Ryzen 5,5,16,1024,SSD,Dedicated,13.3,4,Good,54,303000
+HP,Intel Core i5,12,16,512,HDD,Integrated,15.6,1,Good,63,324000
+Apple,Intel Core i7,4,8,128,SSD,Integrated,13.3,7,Excellent,57,201000
+Asus,Intel Core i5,4,8,1024,SSD,Integrated,14.0,8,Good,62,125000
+HP,AMD Ryzen 5,5,8,128,HDD,Integrated,15.6,1,Good,45,267000
+HP,Intel Core i7,12,4,128,SSD,Dedicated,14.0,1,Good,56,489000
+Lenovo,Intel Core i7,10,8,256,HDD,Integrated,15.6,2,Excellent,68,290000
+HP,Intel Core i3,5,16,512,SSD,Dedicated,15.6,7,Good,43,150000
+Dell,Intel Core i7,5,8,512,SSD,Dedicated,15.6,8,Good,77,175000
+Lenovo,AMD Ryzen 5,4,16,256,HDD,Integrated,15.6,7,Good,96,115000
+Lenovo,Intel Core i5,11,4,1024,SSD,Dedicated,15.6,2,Good,63,482000
+Lenovo,Intel Celeron,6,16,512,SSD,Integrated,13.3,5,Excellent,60,131000
+Dell,Intel Core i7,8,8,512,SSD,Integrated,14.0,4,Good,99,262000
+HP,AMD Ryzen 5,3,16,512,SSD,Integrated,13.3,6,Good,68,130000
+Dell,AMD Ryzen 7,4,8,256,SSD,Integrated,13.3,6,Good,86,179000
+Acer,Intel Core i5,9,8,128,SSD,Integrated,15.6,3,Good,68,166000
+Asus,Intel Celeron,5,32,512,SSD,Integrated,15.6,7,Excellent,93,143000
+Dell,Intel Core i5,9,8,128,SSD,Integrated,14.0,2,Fair,48,172000
+Lenovo,Intel Core i7,4,8,512,SSD,Integrated,14.0,8,Excellent,78,138000
+HP,Intel Core i7,9,8,1024,SSD,Integrated,15.6,2,Good,73,453000
+Lenovo,Intel Celeron,12,4,256,SSD,Integrated,14.0,1,Good,48,116000
+HP,Intel Core i5,6,8,256,SSD,Integrated,14.0,7,Good,48,86000
+Asus,Intel Core i5,7,32,256,HDD,Integrated,14.0,4,Fair,67,185000
+Asus,Intel Core i5,10,8,512,SSD,Dedicated,14.0,3,Good,96,317000
+Lenovo,AMD Ryzen 5,4,4,1024,SSD,Integrated,14.0,7,Good,66,115000
+Dell,Intel Core i3,9,8,256,SSD,Integrated,15.6,4,Good,88,132000
+Lenovo,Intel Core i3,7,16,256,HDD,Dedicated,15.6,6,Good,71,168000
+Lenovo,Intel Celeron,11,8,256,SSD,Integrated,14.0,2,Excellent,64,147000
+HP,Intel Core i7,10,16,512,SSD,Dedicated,14.0,3,Good,85,432000
+HP,Intel Core i5,7,8,512,SSD,Integrated,15.6,6,Good,77,141000
+Lenovo,AMD Ryzen 7,3,8,1024,SSD,Integrated,13.3,6,Excellent,72,228000
+Dell,AMD Ryzen 7,2,8,128,SSD,Integrated,15.6,8,Good,49,99000
+Acer,Intel Core i5,4,8,256,SSD,Integrated,15.6,8,Good,67,69000
+HP,Intel Core i5,10,16,256,SSD,Integrated,17.3,2,Excellent,46,246000
+Lenovo,AMD Ryzen 5,4,8,512,SSD,Dedicated,14.0,4,Fair,99,242000
+Dell,Intel Core i7,10,4,512,SSD,Dedicated,17.3,2,Fair,94,420000
+Dell,Intel Core i5,8,8,256,HDD,Dedicated,15.6,3,Fair,84,243000
+Toshiba,Intel Core i7,10,8,256,SSD,Integrated,17.3,1,Fair,98,264000
+Acer,Intel Core i5,9,16,512,SSD,Integrated,17.3,3,Good,69,225000
+Lenovo,Intel Core i7,11,8,512,SSD,Integrated,14.0,1,Good,78,472000
+Lenovo,Intel Celeron,6,16,128,SSD,Integrated,17.3,5,Good,88,102000
+HP,Intel Celeron,9,8,1024,SSD,Integrated,15.6,3,Good,85,211000
+Lenovo,AMD Ryzen 5,4,8,256,SSD,Integrated,14.0,6,Good,74,116000
+Asus,Intel Core i7,6,32,1024,HDD,Dedicated,14.0,6,Good,59,274000
+Lenovo,Intel Core i7,5,8,1024,HDD,Integrated,15.6,6,Fair,97,137000
+Toshiba,Intel Core i5,11,32,256,SSD,Dedicated,15.6,1,Fair,82,391000
+Dell,Intel Core i7,11,8,512,SSD,Integrated,14.0,1,Fair,46,397000
+Lenovo,Intel Core i3,6,4,512,SSD,Integrated,15.6,5,Good,78,106000
+Lenovo,Intel Core i5,8,16,512,SSD,Integrated,14.0,3,Fair,48,217000
+Acer,Intel Core i3,12,8,256,SSD,Dedicated,15.6,1,Good,91,362000
+Asus,Intel Core i7,7,8,256,SSD,Dedicated,15.6,5,Fair,72,219000
+HP,Intel Core i3,8,16,256,SSD,Integrated,15.6,4,Excellent,87,144000
+Asus,AMD Ryzen 5,2,8,512,SSD,Integrated,17.3,7,Good,73,104000
+Dell,Intel Core i3,6,8,256,SSD,Dedicated,14.0,6,Fair,58,129000
+HP,AMD Ryzen 5,4,8,256,SSD,Dedicated,17.3,4,Good,78,250000
+Lenovo,AMD Ryzen 5,7,4,256,SSD,Integrated,15.6,1,Good,71,252000
+Asus,Intel Core i5,5,16,256,SSD,Integrated,13.3,7,Good,40,93000
+HP,AMD Ryzen 7,5,8,512,HDD,Integrated,13.3,5,Excellent,69,198000
+Lenovo,Intel Core i3,7,8,256,SSD,Integrated,15.6,6,Good,76,77000
+Dell,Intel Core i3,5,8,256,HDD,Integrated,13.3,8,Fair,49,41000
+Toshiba,Intel Core i7,7,8,256,SSD,Integrated,15.6,5,Good,44,147000
+HP,Intel Core i5,9,8,256,HDD,Integrated,15.6,4,Good,56,139000
+Dell,Intel Core i3,7,8,512,HDD,Integrated,14.0,5,Good,91,90000
+Dell,Intel Celeron,9,16,1024,SSD,Integrated,14.0,3,Fair,60,166000
+Acer,Intel Core i5,4,8,256,SSD,Dedicated,13.3,8,Good,52,106000
+Apple,Apple M1,1,16,256,SSD,Integrated,13.3,2,Good,70,744000
+Asus,Intel Core i5,9,8,256,SSD,Integrated,15.6,2,Fair,77,204000
+HP,Intel Core i3,4,4,256,SSD,Integrated,14.0,7,Fair,69,48000
+HP,Intel Core i5,5,32,256,SSD,Integrated,15.6,8,Fair,50,109000
+Dell,Intel Core i5,4,16,512,SSD,Integrated,15.6,7,Good,47,152000
+HP,Intel Core i3,6,8,256,SSD,Integrated,13.3,6,Good,84,86000
+Lenovo,Intel Core i5,6,32,256,HDD,Integrated,15.6,5,Fair,74,171000
+Dell,Intel Core i5,8,8,512,SSD,Integrated,14.0,4,Good,63,193000
+Apple,Intel Core i5,5,16,256,SSD,Integrated,13.3,7,Good,61,178000
+Lenovo,Intel Core i3,4,16,512,SSD,Dedicated,15.6,8,Good,60,124000
+Dell,Intel Core i5,10,8,256,SSD,Integrated,14.0,1,Excellent,98,302000
+Lenovo,Intel Core i3,10,16,512,SSD,Integrated,17.3,2,Excellent,72,267000
+Lenovo,Intel Core i5,10,8,512,SSD,Integrated,17.3,1,Good,76,350000
+HP,Intel Core i7,11,8,256,SSD,Integrated,14.0,1,Fair,42,289000
+Acer,Intel Core i5,6,4,512,SSD,Integrated,15.6,7,Excellent,93,91000
+Apple,Intel Core i5,9,16,1024,SSD,Integrated,14.0,4,Excellent,96,469000
+Lenovo,Intel Core i3,5,8,1024,HDD,Integrated,15.6,8,Good,47,63000
+HP,Intel Celeron,8,8,256,HDD,Integrated,13.3,4,Excellent,71,93000
+Apple,Intel Core i7,10,16,512,HDD,Integrated,15.6,1,Good,72,639000
+HP,Intel Core i3,5,4,256,SSD,Integrated,15.6,6,Excellent,42,67000
+HP,Intel Core i7,9,8,256,HDD,Integrated,17.3,3,Good,73,245000
+Asus,Intel Core i5,10,32,256,SSD,Integrated,14.0,1,Good,75,387000
+Lenovo,Intel Core i5,8,4,256,SSD,Integrated,13.3,4,Good,68,151000
+Toshiba,Intel Core i3,7,16,128,HDD,Integrated,15.6,4,Good,49,115000
+Asus,Intel Celeron,9,16,512,SSD,Integrated,15.6,4,Good,60,141000
+HP,AMD Ryzen 7,5,8,512,SSD,Dedicated,13.3,1,Excellent,44,518000
+Lenovo,Intel Core i7,8,8,256,HDD,Integrated,17.3,4,Good,76,251000
+Dell,AMD Ryzen 5,2,4,256,SSD,Integrated,15.6,7,Good,42,71000
+Dell,Intel Core i5,5,8,512,SSD,Dedicated,17.3,8,Fair,75,109000
+Dell,AMD Ryzen 5,4,4,512,SSD,Integrated,15.6,6,Good,65,117000
+Dell,Intel Core i5,6,16,128,HDD,Integrated,14.0,6,Good,78,157000
+Acer,AMD Ryzen 5,6,16,256,SSD,Dedicated,13.3,4,Good,71,239000
+Apple,Intel Core i5,6,16,256,HDD,Integrated,13.3,5,Fair,43,153000
+Asus,Intel Celeron,8,8,512,SSD,Integrated,13.3,4,Good,96,118000
+Lenovo,Intel Core i5,5,32,256,SSD,Integrated,14.0,6,Good,88,202000
+Apple,Intel Core i5,8,16,256,SSD,Integrated,15.6,5,Fair,42,202000
+Dell,AMD Ryzen 7,2,16,256,HDD,Integrated,15.6,8,Excellent,71,121000
+Acer,Intel Core i3,8,4,256,SSD,Integrated,13.3,5,Excellent,52,77000
+Dell,Intel Core i5,7,8,512,SSD,Dedicated,15.6,5,Good,77,217000
+HP,Intel Celeron,10,8,256,SSD,Integrated,14.0,2,Good,54,129000
+Dell,AMD Ryzen 7,7,16,256,SSD,Integrated,15.6,2,Good,83,399000
+HP,Intel Celeron,9,4,256,SSD,Integrated,15.6,4,Good,61,82000
+Lenovo,AMD Ryzen 7,5,16,256,SSD,Integrated,15.6,4,Excellent,78,278000
+Acer,Intel Core i7,7,4,1024,SSD,Integrated,14.0,4,Excellent,41,234000
+Asus,Intel Core i7,9,16,512,SSD,Integrated,15.6,2,Fair,85,306000
+Toshiba,Intel Core i7,8,4,256,SSD,Integrated,14.0,4,Fair,58,151000
+HP,Intel Celeron,8,4,256,HDD,Integrated,15.6,4,Excellent,92,63000
+Asus,Intel Core i5,6,8,256,SSD,Integrated,14.0,6,Good,45,108000
+Lenovo,Intel Core i3,11,8,256,SSD,Integrated,13.3,1,Good,58,226000
+Lenovo,Intel Core i5,4,8,1024,SSD,Integrated,14.0,7,Good,91,137000
+Dell,Intel Core i5,7,16,1024,SSD,Integrated,15.6,6,Excellent,86,219000
+Acer,Intel Core i7,5,8,256,SSD,Integrated,14.0,6,Excellent,85,160000
+HP,Intel Core i5,4,8,512,HDD,Integrated,14.0,7,Excellent,85,104000
+Lenovo,AMD Ryzen 5,6,32,1024,SSD,Integrated,14.0,3,Good,42,402000
+HP,Intel Core i5,5,8,1024,SSD,Integrated,13.3,6,Good,78,134000
+Lenovo,AMD Ryzen 7,6,16,256,SSD,Integrated,15.6,4,Good,85,243000
+Dell,Intel Core i3,4,16,1024,SSD,Integrated,15.6,7,Fair,58,119000
+Acer,Intel Celeron,11,8,512,SSD,Integrated,17.3,2,Good,73,161000
+Lenovo,Intel Core i5,9,8,128,SSD,Integrated,15.6,4,Good,55,186000
+Dell,Intel Core i5,5,8,128,SSD,Integrated,14.0,6,Excellent,75,111000
+Asus,Intel Core i5,7,32,256,SSD,Dedicated,15.6,5,Good,82,298000
+Toshiba,Intel Core i5,7,32,256,SSD,Dedicated,14.0,4,Fair,71,219000
+HP,Intel Core i7,11,8,512,HDD,Integrated,13.3,1,Fair,97,386000
+Lenovo,Intel Core i3,4,16,256,SSD,Integrated,15.6,7,Excellent,72,89000
+Acer,Intel Core i5,4,16,512,SSD,Integrated,15.6,8,Good,87,108000
+Dell,Intel Core i3,9,8,256,SSD,Integrated,14.0,3,Fair,90,112000
+HP,Intel Celeron,6,4,512,SSD,Integrated,14.0,5,Good,41,81000
+Toshiba,Intel Core i7,11,8,1024,SSD,Dedicated,15.6,1,Fair,80,480000
+HP,Intel Core i5,6,8,512,SSD,Integrated,15.6,6,Fair,61,106000
+Dell,Intel Core i5,8,8,128,HDD,Dedicated,15.6,5,Fair,88,194000
+Lenovo,Intel Celeron,12,8,512,SSD,Integrated,15.6,1,Good,78,203000
+Acer,Intel Core i7,8,8,256,SSD,Dedicated,14.0,3,Fair,78,302000
+Lenovo,Intel Core i5,10,16,512,SSD,Integrated,15.6,2,Good,86,346000
+Lenovo,Intel Core i5,5,8,256,SSD,Integrated,14.0,8,Good,42,78000
+Dell,Intel Core i5,7,16,1024,SSD,Integrated,15.6,5,Good,78,205000
+Apple,Intel Core i5,4,8,256,SSD,Integrated,14.0,8,Good,56,126000
+Asus,AMD Ryzen 5,3,32,256,SSD,Dedicated,14.0,6,Excellent,98,239000
+Dell,Intel Core i7,8,8,256,SSD,Integrated,15.6,4,Good,49,239000
+Acer,Intel Core i5,7,4,256,SSD,Integrated,17.3,4,Fair,86,121000
+Dell,AMD Ryzen 5,2,32,512,SSD,Integrated,17.3,7,Good,100,162000
+Dell,Intel Core i5,4,16,256,SSD,Integrated,15.6,8,Excellent,42,90000
+Dell,AMD Ryzen 5,2,8,512,SSD,Integrated,15.6,8,Good,72,90000
+Dell,Intel Core i7,6,4,256,SSD,Dedicated,14.0,7,Good,81,203000
+HP,Intel Core i3,11,32,512,SSD,Integrated,15.6,1,Good,63,368000
+HP,Intel Core i5,7,16,512,SSD,Integrated,15.6,5,Good,65,171000
+Dell,Intel Core i7,9,16,128,HDD,Dedicated,13.3,2,Excellent,74,521000
+Lenovo,Intel Core i5,9,16,256,HDD,Integrated,15.6,4,Excellent,63,195000
+Asus,Intel Core i5,6,4,256,SSD,Integrated,14.0,6,Excellent,96,118000
+HP,Intel Core i3,7,8,128,HDD,Integrated,15.6,4,Excellent,51,90000
+HP,Intel Core i7,8,16,256,SSD,Integrated,17.3,3,Fair,100,266000
+Dell,Intel Core i5,4,8,512,SSD,Integrated,15.6,8,Good,80,97000
+Lenovo,Intel Core i3,4,16,1024,SSD,Integrated,14.0,7,Good,41,124000
+Toshiba,Intel Celeron,8,4,256,SSD,Integrated,14.0,5,Excellent,45,51000
+Toshiba,Intel Core i3,8,4,256,HDD,Dedicated,15.6,4,Good,44,140000
+Apple,Apple M1,1,8,128,SSD,Integrated,15.6,3,Good,80,484000
+Asus,Intel Celeron,8,16,256,SSD,Integrated,15.6,4,Good,79,122000
+Lenovo,Intel Celeron,6,8,256,SSD,Integrated,14.0,6,Fair,87,59000
+Apple,Intel Core i7,9,16,1024,SSD,Integrated,17.3,2,Good,58,642000
+Lenovo,Intel Core i5,11,8,256,SSD,Integrated,13.3,2,Good,94,240000
+HP,Intel Celeron,12,4,512,SSD,Integrated,15.6,1,Fair,87,159000
+HP,AMD Ryzen 7,7,8,256,SSD,Integrated,14.0,2,Excellent,89,352000
+HP,AMD Ryzen 5,7,4,512,SSD,Integrated,15.6,1,Excellent,65,324000
+Dell,Intel Core i5,10,8,512,SSD,Integrated,14.0,3,Fair,82,192000
+Dell,Intel Core i3,4,8,512,SSD,Integrated,14.0,8,Fair,84,71000
+Lenovo,Intel Core i3,5,16,256,SSD,Integrated,14.0,8,Good,64,76000
+HP,Intel Core i3,10,32,512,HDD,Integrated,14.0,1,Excellent,79,371000
+HP,AMD Ryzen 7,4,16,128,SSD,Integrated,14.0,5,Excellent,67,215000
+Acer,AMD Ryzen 5,6,4,1024,SSD,Integrated,13.3,4,Fair,40,169000
+Lenovo,Intel Core i7,6,8,512,HDD,Integrated,14.0,5,Good,64,176000
+Lenovo,Intel Celeron,12,4,512,HDD,Integrated,15.6,1,Good,78,134000
+Dell,Intel Core i5,4,16,128,SSD,Integrated,15.6,7,Good,59,94000
+Acer,Intel Core i7,7,16,128,SSD,Dedicated,14.0,4,Good,55,274000
+Asus,Intel Core i5,10,8,512,SSD,Integrated,15.6,1,Good,75,269000
+HP,Intel Celeron,9,16,512,SSD,Integrated,17.3,3,Good,85,183000
+Lenovo,Intel Core i5,8,32,256,SSD,Integrated,15.6,4,Good,90,232000
+Toshiba,Intel Core i3,4,8,512,SSD,Dedicated,14.0,8,Good,52,91000
+Acer,Intel Core i3,10,4,256,SSD,Integrated,15.6,2,Good,69,138000
+Apple,Apple M1,1,8,128,SSD,Integrated,13.3,1,Good,44,648000
+Acer,AMD Ryzen 5,5,16,1024,SSD,Integrated,15.6,4,Excellent,84,248000
+Apple,Intel Core i5,5,8,512,SSD,Integrated,15.6,7,Fair,55,166000
+Dell,Intel Core i7,5,32,1024,SSD,Integrated,15.6,6,Fair,77,200000
+Lenovo,AMD Ryzen 7,5,16,1024,SSD,Integrated,15.6,5,Excellent,42,261000
+Dell,Intel Core i7,11,8,512,HDD,Dedicated,17.3,1,Good,98,452000
+Lenovo,AMD Ryzen 5,2,4,256,SSD,Dedicated,15.6,8,Excellent,87,134000
+HP,Intel Core i3,10,4,512,SSD,Dedicated,15.6,2,Fair,65,247000
+HP,Intel Core i5,9,16,256,SSD,Integrated,13.3,4,Fair,69,172000
+HP,Intel Celeron,5,8,512,SSD,Integrated,13.3,8,Excellent,43,57000
+HP,Intel Core i3,6,8,128,SSD,Dedicated,15.6,6,Excellent,83,150000
+Dell,Intel Core i7,7,16,256,HDD,Integrated,15.6,5,Excellent,94,250000
+Dell,Intel Core i7,4,8,256,SSD,Integrated,15.6,8,Good,57,113000
+Dell,Intel Core i3,5,16,256,SSD,Integrated,13.3,6,Good,98,121000
+Lenovo,Intel Core i7,11,16,1024,HDD,Integrated,17.3,2,Excellent,69,415000
+HP,Intel Core i7,12,16,512,HDD,Integrated,15.6,1,Fair,49,333000
+HP,Intel Core i5,9,16,256,SSD,Dedicated,15.6,4,Good,42,271000
+Lenovo,Intel Core i5,7,16,512,SSD,Integrated,14.0,5,Good,40,168000
+Dell,AMD Ryzen 5,6,32,128,SSD,Dedicated,15.6,3,Good,74,423000
+Apple,Intel Core i5,7,8,256,SSD,Integrated,15.6,4,Excellent,69,272000
+Asus,Intel Core i3,7,8,512,SSD,Integrated,15.6,4,Excellent,90,150000
+Toshiba,Intel Core i7,11,16,128,SSD,Integrated,17.3,2,Excellent,75,334000
+Lenovo,Intel Core i5,8,8,256,SSD,Integrated,15.6,4,Fair,94,151000
+Lenovo,Intel Core i5,12,8,256,SSD,Integrated,15.6,1,Good,80,312000
+Asus,AMD Ryzen 5,6,4,1024,SSD,Integrated,15.6,2,Fair,42,221000
+Toshiba,Intel Core i5,7,8,512,HDD,Integrated,13.3,5,Good,83,115000
+Asus,Intel Core i7,5,32,256,SSD,Dedicated,14.0,6,Good,40,242000
+Asus,Intel Core i7,6,16,512,SSD,Integrated,14.0,5,Fair,71,179000
+Lenovo,Intel Celeron,11,16,512,SSD,Integrated,15.6,1,Good,74,281000
+Dell,Intel Core i5,4,8,256,SSD,Integrated,15.6,8,Good,80,82000
+HP,Intel Core i7,8,8,1024,SSD,Integrated,15.6,4,Fair,44,253000
+Dell,Intel Core i3,10,8,128,SSD,Integrated,14.0,1,Good,74,170000
+Asus,Intel Core i5,12,8,128,SSD,Integrated,15.6,1,Good,91,287000
+Acer,Intel Core i5,5,8,1024,SSD,Integrated,15.6,7,Excellent,84,146000
+HP,Intel Core i5,4,8,1024,SSD,Integrated,14.0,8,Good,92,109000
+Lenovo,Intel Celeron,11,4,256,SSD,Integrated,15.6,2,Fair,100,90000
+Apple,Apple M1,1,4,128,SSD,Integrated,15.6,5,Fair,55,276000
+Lenovo,AMD Ryzen 5,3,16,256,SSD,Integrated,14.0,6,Excellent,75,134000
+HP,Intel Core i3,6,8,256,HDD,Integrated,13.3,6,Good,44,69000
+Dell,Intel Core i3,12,16,128,SSD,Integrated,15.6,1,Fair,75,227000
+Dell,AMD Ryzen 5,2,8,512,SSD,Integrated,14.0,7,Good,81,119000
+Dell,Intel Core i5,8,8,256,HDD,Integrated,14.0,4,Excellent,63,152000
+Lenovo,Intel Core i5,5,16,128,SSD,Integrated,15.6,7,Fair,72,87000
+Lenovo,Intel Core i3,12,4,512,SSD,Dedicated,14.0,1,Fair,47,259000
+HP,Intel Core i3,6,8,256,SSD,Dedicated,17.3,6,Fair,93,107000
+Dell,Intel Core i3,10,32,256,SSD,Integrated,13.3,2,Fair,93,286000
+HP,Intel Core i3,10,8,256,SSD,Integrated,15.6,1,Good,97,171000
+Apple,Intel Core i5,9,8,512,SSD,Integrated,17.3,2,Excellent,50,430000
+HP,Intel Core i7,4,4,256,SSD,Integrated,14.0,8,Fair,52,83000
+Lenovo,Intel Core i3,4,4,1024,SSD,Integrated,14.0,7,Excellent,88,126000
+Dell,Intel Core i5,12,16,256,SSD,Dedicated,17.3,1,Good,100,581000
+Dell,Intel Core i3,12,8,128,HDD,Integrated,13.3,1,Good,84,205000
+Lenovo,Intel Core i3,12,8,512,SSD,Integrated,15.6,1,Excellent,68,265000
+Acer,Intel Core i3,11,8,128,SSD,Integrated,15.6,2,Good,61,156000
+HP,Intel Core i7,8,16,512,SSD,Integrated,14.0,4,Fair,55,252000
+Dell,Intel Core i3,9,16,256,HDD,Integrated,13.3,4,Good,59,154000
+Dell,AMD Ryzen 7,3,16,1024,SSD,Integrated,15.6,8,Fair,87,145000
+HP,Intel Core i7,11,16,256,SSD,Dedicated,17.3,2,Good,50,475000
+HP,Intel Celeron,6,4,512,SSD,Integrated,15.6,6,Good,89,73000
+Lenovo,Intel Core i5,9,8,256,SSD,Integrated,13.3,3,Good,41,191000
+HP,Intel Core i7,12,16,512,SSD,Integrated,13.3,1,Fair,45,334000
+Dell,Intel Celeron,7,16,512,SSD,Integrated,15.6,6,Good,85,106000
+Lenovo,Intel Core i5,7,8,128,SSD,Integrated,17.3,4,Fair,40,126000
+Asus,Intel Core i5,7,8,512,SSD,Integrated,15.6,6,Fair,87,118000
+Lenovo,Intel Core i5,11,16,128,HDD,Integrated,14.0,2,Good,83,251000
+Acer,Intel Core i5,5,16,512,SSD,Integrated,15.6,7,Good,89,122000
+Lenovo,AMD Ryzen 7,3,8,512,SSD,Dedicated,17.3,5,Good,70,272000
+HP,Intel Core i3,4,8,512,SSD,Integrated,17.3,7,Excellent,65,86000
+Lenovo,Intel Core i5,6,16,512,SSD,Integrated,14.0,7,Excellent,49,149000
+HP,Intel Core i7,10,4,256,SSD,Integrated,15.6,3,Excellent,78,301000
+Lenovo,AMD Ryzen 5,5,8,128,HDD,Dedicated,15.6,3,Good,87,300000
+Apple,Intel Core i7,7,8,128,SSD,Integrated,15.6,6,Good,70,254000
+HP,Intel Core i5,10,16,256,HDD,Integrated,13.3,1,Fair,93,237000
+Dell,AMD Ryzen 5,4,4,1024,HDD,Dedicated,14.0,4,Good,62,242000
+HP,AMD Ryzen 7,5,8,256,SSD,Integrated,14.0,5,Good,50,158000
+HP,AMD Ryzen 5,5,8,128,SSD,Integrated,15.6,4,Excellent,52,182000
+HP,Intel Core i5,11,4,256,SSD,Integrated,15.6,2,Good,71,225000
+Dell,AMD Ryzen 5,4,8,128,SSD,Integrated,15.6,5,Excellent,69,150000
+Dell,Intel Core i7,4,8,512,SSD,Integrated,14.0,8,Good,59,126000
+HP,Intel Core i3,8,16,1024,HDD,Dedicated,13.3,5,Good,78,226000
+HP,AMD Ryzen 7,5,8,1024,SSD,Integrated,15.6,5,Excellent,58,228000
+Dell,Intel Core i5,8,8,512,SSD,Integrated,15.6,5,Excellent,92,187000
+HP,Intel Core i5,8,16,128,SSD,Dedicated,13.3,3,Excellent,57,346000
+Asus,AMD Ryzen 5,2,16,256,SSD,Integrated,14.0,6,Good,83,138000
+Lenovo,AMD Ryzen 7,5,8,256,SSD,Integrated,14.0,1,Good,42,292000
+HP,Intel Core i5,6,16,256,SSD,Integrated,14.0,7,Fair,67,100000
+Asus,AMD Ryzen 5,7,8,512,SSD,Dedicated,13.3,1,Excellent,72,502000
+Lenovo,Intel Core i7,5,8,512,HDD,Integrated,13.3,6,Excellent,55,151000
+HP,Intel Celeron,7,8,256,SSD,Integrated,15.6,4,Good,76,88000
+HP,AMD Ryzen 5,7,8,512,HDD,Dedicated,17.3,2,Good,70,308000
+Dell,Intel Core i7,7,4,512,HDD,Integrated,15.6,5,Fair,84,154000
+HP,AMD Ryzen 5,4,16,128,HDD,Integrated,15.6,6,Excellent,79,140000
+HP,Intel Celeron,8,16,256,SSD,Integrated,13.3,4,Good,42,126000
+Dell,Intel Core i7,9,16,512,SSD,Integrated,14.0,4,Excellent,69,331000
+Apple,Apple M1,1,16,512,SSD,Integrated,15.6,5,Excellent,92,593000
+HP,Intel Core i5,6,16,512,SSD,Integrated,15.6,6,Excellent,41,140000
+Asus,Intel Core i5,10,4,128,SSD,Integrated,15.6,3,Good,49,160000
+HP,Intel Core i7,6,16,512,HDD,Integrated,15.6,7,Good,92,152000
+Dell,Intel Core i3,12,32,128,SSD,Integrated,15.6,1,Fair,53,332000
+Lenovo,Intel Core i5,11,4,512,HDD,Integrated,17.3,1,Good,78,242000
+HP,AMD Ryzen 5,3,8,512,SSD,Dedicated,14.0,7,Good,95,177000
+HP,AMD Ryzen 7,2,16,256,SSD,Integrated,14.0,8,Good,85,114000
+Lenovo,Intel Core i7,4,16,256,SSD,Integrated,15.6,8,Good,45,114000
+Asus,Intel Core i5,11,16,128,SSD,Integrated,13.3,2,Good,62,271000
+Lenovo,Intel Core i3,8,8,128,SSD,Integrated,15.6,3,Good,99,120000
+Apple,Apple M1,1,16,128,SSD,Integrated,15.6,4,Good,43,466000
+Lenovo,Intel Core i5,6,8,1024,SSD,Integrated,15.6,5,Good,74,203000
+Acer,Intel Core i7,9,8,1024,HDD,Integrated,15.6,4,Good,100,233000
+Dell,Intel Core i7,6,16,256,SSD,Dedicated,14.0,5,Good,59,328000
+HP,Intel Core i5,5,8,256,SSD,Integrated,17.3,7,Fair,46,83000
+Lenovo,Intel Celeron,8,8,256,SSD,Integrated,15.6,3,Excellent,52,118000
+Dell,Intel Core i5,6,4,256,SSD,Dedicated,15.6,5,Excellent,94,208000
+Toshiba,Intel Core i5,11,4,1024,SSD,Integrated,17.3,2,Good,84,275000
+Asus,AMD Ryzen 5,4,4,256,HDD,Dedicated,14.0,5,Fair,85,150000
+Dell,Intel Celeron,10,4,128,SSD,Integrated,15.6,1,Fair,48,82000
+Lenovo,Intel Core i7,10,32,256,SSD,Dedicated,13.3,3,Excellent,50,543000
+Toshiba,AMD Ryzen 5,3,16,256,SSD,Integrated,17.3,5,Excellent,64,145000
+Asus,Intel Core i5,6,8,256,SSD,Integrated,17.3,7,Good,52,105000
+Apple,Intel Core i7,9,4,128,HDD,Integrated,14.0,2,Fair,73,312000
+HP,Intel Celeron,11,8,256,SSD,Integrated,14.0,2,Good,68,122000
+Asus,Intel Core i5,6,4,512,SSD,Integrated,13.3,7,Good,51,95000
+HP,Intel Core i7,8,8,512,SSD,Integrated,13.3,3,Fair,83,224000
+Dell,Intel Core i5,7,8,128,SSD,Integrated,14.0,4,Excellent,64,168000
+HP,AMD Ryzen 5,5,4,512,SSD,Integrated,15.6,4,Good,44,182000
+HP,Intel Core i5,10,4,1024,SSD,Dedicated,15.6,2,Good,95,386000
+Lenovo,Intel Core i3,4,16,1024,SSD,Integrated,15.6,8,Fair,96,98000
+Dell,Intel Core i5,4,32,1024,SSD,Integrated,15.6,7,Excellent,85,208000
+Acer,AMD Ryzen 7,2,32,512,SSD,Dedicated,15.6,6,Fair,63,203000
+HP,Intel Core i5,9,4,512,SSD,Integrated,14.0,2,Excellent,88,283000
+Acer,Intel Core i5,8,4,512,SSD,Integrated,13.3,4,Good,51,133000
+Lenovo,Intel Core i5,7,8,512,SSD,Integrated,14.0,4,Good,70,193000
+HP,Intel Core i5,4,16,128,SSD,Integrated,15.6,7,Excellent,61,102000
+Apple,Apple M1,1,4,1024,SSD,Integrated,13.3,2,Excellent,71,818000
+Lenovo,AMD Ryzen 7,6,8,256,SSD,Dedicated,15.6,3,Good,61,353000
+Acer,AMD Ryzen 5,6,32,256,SSD,Integrated,15.6,2,Good,66,339000
+Toshiba,Intel Core i7,7,16,512,SSD,Integrated,14.0,6,Fair,83,143000
+HP,Intel Core i5,5,32,128,SSD,Integrated,15.6,8,Fair,91,94000
+Lenovo,Intel Celeron,8,8,512,SSD,Integrated,15.6,5,Excellent,48,106000
+Lenovo,Intel Core i7,10,8,512,SSD,Dedicated,14.0,1,Excellent,91,617000
+Lenovo,Intel Core i7,5,4,128,SSD,Integrated,14.0,6,Excellent,90,156000
+HP,Intel Core i5,5,8,512,SSD,Integrated,15.6,7,Fair,42,96000
+HP,AMD Ryzen 7,6,4,256,SSD,Integrated,14.0,2,Excellent,43,251000
+Dell,Intel Core i7,10,8,128,SSD,Integrated,15.6,3,Good,88,317000
+Acer,Intel Core i7,7,4,1024,SSD,Integrated,17.3,4,Fair,87,198000
+Asus,Intel Core i7,4,4,1024,SSD,Integrated,17.3,7,Good,69,193000
+Toshiba,Intel Core i7,12,16,512,SSD,Integrated,15.6,1,Good,90,433000
+HP,Intel Core i7,6,8,256,SSD,Integrated,13.3,5,Good,88,178000
+Dell,Intel Core i7,12,8,128,SSD,Integrated,17.3,1,Good,41,416000
+Dell,Intel Core i5,4,16,256,SSD,Integrated,14.0,8,Good,80,111000
+Asus,Intel Core i5,8,8,256,HDD,Integrated,17.3,5,Fair,59,103000
+Asus,Intel Core i5,8,8,128,SSD,Integrated,13.3,3,Good,40,143000
+Dell,Intel Core i5,9,8,1024,SSD,Integrated,17.3,4,Fair,56,186000
+Dell,Intel Core i5,8,4,512,SSD,Integrated,14.0,3,Fair,100,229000
+Asus,Intel Core i3,10,8,128,HDD,Integrated,14.0,2,Excellent,49,128000
+Toshiba,Intel Core i5,6,4,256,SSD,Dedicated,15.6,7,Good,95,108000
+Lenovo,Intel Core i3,4,4,1024,SSD,Integrated,15.6,7,Good,82,94000
+Lenovo,Intel Core i5,9,8,512,SSD,Integrated,17.3,3,Good,93,250000
+Lenovo,Intel Core i3,10,16,128,SSD,Integrated,15.6,1,Excellent,47,252000
+Apple,Apple M1,1,8,512,SSD,Integrated,14.0,2,Fair,61,609000
+Dell,Intel Core i5,4,4,256,SSD,Integrated,15.6,8,Good,77,78000
+Lenovo,Intel Core i7,10,4,256,HDD,Integrated,14.0,3,Good,43,204000
+Acer,Intel Core i5,10,32,256,SSD,Integrated,15.6,1,Fair,61,290000
+Lenovo,AMD Ryzen 7,4,16,512,HDD,Integrated,14.0,5,Excellent,95,229000
+Acer,Intel Core i5,11,16,512,SSD,Integrated,15.6,1,Fair,47,298000
+Lenovo,Intel Core i3,5,32,128,SSD,Integrated,14.0,6,Excellent,54,130000
+Lenovo,Intel Core i7,7,8,512,HDD,Integrated,15.6,6,Good,63,175000
+HP,Intel Core i7,8,4,256,SSD,Integrated,15.6,3,Fair,50,160000
+HP,Intel Core i7,10,16,512,SSD,Dedicated,14.0,1,Good,83,645000
+HP,Intel Core i5,8,16,256,SSD,Dedicated,15.6,3,Good,90,393000
+Dell,Intel Core i5,10,4,256,SSD,Integrated,14.0,3,Excellent,61,183000
+Dell,Intel Core i5,9,8,256,SSD,Integrated,14.0,4,Excellent,60,218000
+Lenovo,Intel Celeron,5,16,256,SSD,Integrated,14.0,7,Good,83,69000
+Lenovo,Intel Core i5,12,32,256,SSD,Dedicated,14.0,1,Good,55,642000
+Asus,AMD Ryzen 5,3,16,512,HDD,Integrated,15.6,5,Fair,72,154000
+Dell,Intel Core i3,11,8,256,SSD,Integrated,14.0,1,Good,93,238000
+Apple,Intel Core i5,4,16,256,SSD,Integrated,15.6,8,Good,52,150000
+Apple,Intel Core i5,4,8,128,SSD,Dedicated,17.3,8,Excellent,72,185000
+Dell,Intel Core i5,10,8,512,HDD,Dedicated,13.3,1,Fair,41,319000
+Dell,Intel Core i3,9,16,1024,SSD,Integrated,14.0,4,Excellent,46,231000
+Lenovo,Intel Core i5,10,4,256,SSD,Integrated,13.3,3,Excellent,57,191000
+Acer,Intel Core i5,5,16,256,SSD,Integrated,15.6,6,Good,92,146000
+Asus,Intel Core i5,9,16,256,SSD,Integrated,14.0,3,Good,58,198000
+HP,Intel Core i5,10,8,1024,SSD,Dedicated,15.6,2,Good,94,410000
+Dell,AMD Ryzen 5,4,16,256,SSD,Dedicated,15.6,5,Fair,52,193000
+Lenovo,Intel Core i7,9,4,512,SSD,Integrated,14.0,4,Good,81,268000
+Acer,AMD Ryzen 7,4,4,256,SSD,Integrated,14.0,6,Excellent,100,153000
+Asus,Intel Core i3,10,8,1024,SSD,Integrated,14.0,2,Good,41,227000
+Lenovo,Intel Core i5,11,16,512,SSD,Integrated,14.0,2,Good,99,343000
+Dell,Intel Core i3,9,8,512,SSD,Integrated,13.3,2,Excellent,54,226000
+Lenovo,Intel Core i7,8,8,256,HDD,Integrated,15.6,4,Excellent,53,223000
+Dell,Intel Core i5,10,16,1024,SSD,Integrated,15.6,2,Fair,96,302000
+HP,AMD Ryzen 5,6,4,128,SSD,Integrated,15.6,4,Fair,82,120000
+HP,Intel Core i5,9,16,1024,SSD,Integrated,13.3,4,Good,92,261000
+HP,Intel Core i7,10,8,512,SSD,Integrated,15.6,1,Good,61,376000
+HP,Intel Core i5,11,16,256,SSD,Dedicated,17.3,1,Good,85,498000
+HP,Intel Core i7,11,4,256,SSD,Integrated,17.3,1,Excellent,66,359000
+Asus,Intel Core i5,7,8,512,SSD,Integrated,17.3,5,Good,87,163000
+Lenovo,AMD Ryzen 5,4,4,256,SSD,Dedicated,14.0,5,Fair,81,149000
+Dell,Intel Core i7,4,16,512,SSD,Integrated,14.0,7,Good,58,182000
+Dell,Intel Core i5,10,4,256,SSD,Dedicated,15.6,2,Excellent,51,388000
+Dell,Intel Core i7,5,32,256,SSD,Integrated,17.3,7,Good,81,208000
+Apple,Apple M1,1,32,1024,SSD,Integrated,15.6,3,Excellent,54,703000
+Lenovo,Intel Core i7,6,16,256,SSD,Integrated,15.6,5,Good,86,256000
+Asus,Intel Core i5,6,16,512,SSD,Integrated,15.6,6,Excellent,86,164000
+Lenovo,Intel Core i3,9,4,128,HDD,Integrated,14.0,4,Good,84,80000
+Lenovo,Intel Core i5,4,8,512,HDD,Integrated,15.6,8,Excellent,66,85000
+Lenovo,AMD Ryzen 5,5,4,512,HDD,Dedicated,14.0,3,Fair,43,205000
+Apple,Intel Core i7,7,8,1024,SSD,Dedicated,14.0,6,Fair,72,332000
+Dell,Intel Core i7,6,8,256,HDD,Integrated,15.6,7,Excellent,72,142000
+HP,Intel Core i7,6,32,256,SSD,Integrated,15.6,5,Good,65,254000
+Acer,Intel Core i5,5,16,256,SSD,Dedicated,15.6,7,Good,72,145000
+HP,Intel Celeron,8,4,512,HDD,Integrated,15.6,4,Excellent,69,53000
+Lenovo,AMD Ryzen 5,2,8,128,SSD,Integrated,15.6,8,Good,74,65000
+Asus,Intel Core i7,11,8,256,HDD,Dedicated,15.6,1,Fair,71,395000
+Apple,Apple M1,1,16,128,SSD,Integrated,14.0,5,Fair,87,387000
+Apple,Intel Core i5,5,8,256,SSD,Integrated,13.3,8,Excellent,98,131000
+HP,Intel Core i7,7,8,256,SSD,Integrated,14.0,6,Good,93,144000
+Asus,Intel Core i5,4,32,256,SSD,Integrated,15.6,8,Excellent,94,121000
+Toshiba,Intel Core i5,6,8,512,SSD,Dedicated,17.3,7,Good,54,146000
+Dell,Intel Core i3,5,8,256,HDD,Integrated,15.6,6,Good,88,79000
+Lenovo,Intel Core i3,6,4,512,SSD,Dedicated,13.3,7,Excellent,42,131000
+HP,AMD Ryzen 5,3,8,256,SSD,Integrated,17.3,8,Excellent,71,88000
+Toshiba,Intel Celeron,7,16,256,SSD,Integrated,15.6,6,Good,41,63000
+Asus,Intel Core i3,6,8,128,SSD,Integrated,15.6,5,Good,83,75000
+Acer,AMD Ryzen 5,4,4,256,SSD,Dedicated,15.6,4,Fair,54,152000
+Acer,AMD Ryzen 7,2,8,512,HDD,Integrated,14.0,6,Good,74,118000
+Dell,AMD Ryzen 5,2,4,512,SSD,Integrated,14.0,7,Good,83,112000
+HP,AMD Ryzen 5,4,16,1024,HDD,Integrated,14.0,5,Good,86,170000
+Dell,Intel Core i5,9,16,128,SSD,Integrated,15.6,3,Excellent,44,252000
+Asus,Intel Core i5,9,16,256,HDD,Integrated,14.0,2,Excellent,66,297000
+Dell,Intel Core i7,9,8,512,SSD,Integrated,15.6,4,Excellent,100,370000
+Acer,Intel Core i3,9,8,512,SSD,Dedicated,15.6,3,Good,96,293000
+Dell,Intel Core i5,6,16,256,HDD,Integrated,15.6,6,Good,99,152000
+Asus,Intel Celeron,10,16,1024,SSD,Integrated,14.0,3,Fair,59,184000
+Dell,AMD Ryzen 7,5,8,512,SSD,Integrated,15.6,3,Good,56,258000
+Asus,AMD Ryzen 7,2,8,512,SSD,Integrated,15.6,6,Fair,59,126000
+HP,Intel Core i3,8,16,512,SSD,Dedicated,15.6,4,Fair,89,238000
+Asus,Intel Core i3,6,16,1024,SSD,Dedicated,15.6,6,Good,85,209000
+Acer,Intel Core i5,8,8,256,SSD,Integrated,15.6,5,Fair,58,111000
+HP,Intel Core i5,6,8,512,SSD,Integrated,13.3,6,Good,72,123000
+Lenovo,Intel Core i7,10,8,256,HDD,Dedicated,13.3,1,Fair,73,359000
+Acer,Intel Core i5,4,16,256,SSD,Integrated,14.0,7,Good,88,112000
+Lenovo,Intel Celeron,5,16,256,SSD,Integrated,13.3,6,Fair,41,92000
+HP,Intel Core i7,6,16,512,SSD,Integrated,17.3,6,Fair,85,169000
+Lenovo,Intel Celeron,7,8,128,SSD,Integrated,15.6,6,Good,41,56000
+Dell,Intel Core i5,12,16,256,SSD,Dedicated,17.3,1,Good,80,476000
+HP,Intel Core i5,9,4,256,SSD,Integrated,17.3,3,Good,96,194000
+Asus,Intel Core i7,5,8,512,SSD,Integrated,14.0,7,Good,61,150000
+Lenovo,Intel Core i5,10,16,512,SSD,Integrated,13.3,2,Fair,71,275000
+Asus,Intel Core i7,4,16,256,SSD,Integrated,15.6,7,Good,61,142000
+Apple,Apple M1,1,16,128,SSD,Integrated,15.6,1,Excellent,78,918000
+Lenovo,Intel Celeron,6,4,512,SSD,Integrated,13.3,5,Excellent,82,104000
+Toshiba,AMD Ryzen 5,2,32,256,SSD,Integrated,15.6,7,Excellent,53,147000
+Lenovo,Intel Core i5,7,4,512,SSD,Dedicated,17.3,6,Excellent,57,214000
+Asus,Intel Core i3,8,16,512,SSD,Integrated,15.6,4,Fair,45,131000
+HP,Intel Core i5,8,16,256,SSD,Integrated,15.6,5,Excellent,89,187000
+HP,Intel Core i5,8,16,512,HDD,Integrated,15.6,3,Good,80,258000
+Lenovo,Intel Core i7,11,8,256,SSD,Integrated,15.6,1,Excellent,56,414000
+HP,Intel Core i7,4,8,256,SSD,Dedicated,14.0,8,Fair,90,139000
+Acer,Intel Core i3,7,16,1024,SSD,Integrated,14.0,4,Good,54,171000
+Acer,Intel Core i7,6,4,1024,SSD,Integrated,14.0,7,Good,85,138000
+HP,Intel Core i5,6,16,512,SSD,Dedicated,14.0,6,Good,51,190000
+Acer,Intel Core i7,7,16,256,HDD,Integrated,15.6,6,Excellent,91,172000
+Apple,Intel Core i5,10,8,512,SSD,Integrated,17.3,2,Good,71,372000
+Dell,Intel Core i3,11,32,256,SSD,Integrated,15.6,2,Good,78,329000
+Apple,Apple M1,1,8,512,SSD,Integrated,14.0,2,Excellent,95,721000
+HP,Intel Celeron,9,16,512,SSD,Integrated,14.0,3,Excellent,88,196000
+Dell,Intel Core i7,6,8,128,SSD,Integrated,15.6,7,Excellent,72,160000
+Toshiba,Intel Core i5,4,8,256,SSD,Integrated,13.3,8,Good,85,72000
+Acer,Intel Celeron,5,8,512,SSD,Integrated,17.3,6,Fair,80,65000
+Lenovo,Intel Core i7,8,8,256,SSD,Integrated,15.6,4,Fair,96,191000
+Lenovo,Intel Core i3,8,8,1024,SSD,Integrated,15.6,5,Good,64,154000
+Asus,Intel Core i7,10,8,512,SSD,Integrated,14.0,3,Good,85,376000
+HP,AMD Ryzen 5,4,16,256,SSD,Integrated,15.6,3,Excellent,42,226000
+HP,Intel Core i5,12,4,512,SSD,Integrated,14.0,1,Excellent,88,366000
+Toshiba,Intel Core i7,11,16,256,SSD,Integrated,15.6,1,Good,86,458000
+Dell,Intel Core i3,9,4,512,SSD,Dedicated,14.0,2,Excellent,48,316000
+Lenovo,Intel Core i7,10,16,256,SSD,Integrated,13.3,1,Fair,84,393000
+HP,Intel Core i7,6,16,256,HDD,Integrated,15.6,6,Good,83,159000
+HP,Intel Core i7,6,4,256,HDD,Integrated,15.6,7,Excellent,60,119000
+Asus,Intel Core i5,9,16,128,SSD,Integrated,15.6,2,Good,58,253000
+Dell,Intel Core i5,6,16,256,SSD,Integrated,15.6,7,Good,72,117000
+Lenovo,Intel Core i7,10,4,256,SSD,Dedicated,14.0,1,Fair,57,402000
+Toshiba,Intel Core i5,5,16,256,SSD,Integrated,14.0,7,Good,77,86000
+HP,Intel Core i5,10,8,256,SSD,Integrated,15.6,2,Excellent,81,271000
+Toshiba,Intel Core i3,9,8,256,SSD,Integrated,15.6,4,Good,95,95000
+Lenovo,Intel Core i5,6,4,1024,SSD,Integrated,14.0,5,Good,53,172000
+Apple,Intel Core i5,7,8,256,SSD,Integrated,15.6,4,Good,92,248000
+Lenovo,Intel Core i5,9,16,128,SSD,Integrated,14.0,2,Good,71,254000
+Lenovo,Intel Core i7,4,8,512,SSD,Integrated,15.6,8,Good,73,122000
+Lenovo,Intel Celeron,12,4,512,SSD,Integrated,15.6,1,Excellent,52,204000
+HP,Intel Core i5,10,16,256,HDD,Integrated,15.6,3,Excellent,74,239000
+HP,Intel Core i7,4,8,256,SSD,Integrated,17.3,8,Excellent,79,118000
+Lenovo,Intel Core i5,5,4,512,SSD,Integrated,17.3,7,Excellent,45,108000
+Lenovo,AMD Ryzen 5,4,8,256,SSD,Integrated,15.6,7,Good,97,104000
+Asus,Intel Core i3,9,16,256,HDD,Integrated,15.6,2,Good,41,195000
+Lenovo,AMD Ryzen 7,3,4,512,SSD,Integrated,13.3,7,Good,71,155000
+Acer,Intel Core i7,6,16,512,HDD,Integrated,13.3,5,Excellent,42,170000
+HP,Intel Core i7,7,4,1024,SSD,Dedicated,15.6,4,Good,58,364000
+Toshiba,Intel Core i5,5,16,512,SSD,Integrated,14.0,6,Fair,65,112000
+Dell,Intel Core i3,9,8,1024,HDD,Integrated,14.0,3,Fair,97,127000
+HP,Intel Core i5,11,16,256,SSD,Dedicated,14.0,1,Excellent,67,491000
+Lenovo,Intel Core i5,6,8,512,SSD,Integrated,15.6,6,Fair,94,129000
+Lenovo,Intel Core i3,6,4,1024,SSD,Integrated,13.3,7,Good,98,97000
+Dell,Intel Core i3,4,16,256,HDD,Integrated,15.6,7,Good,88,99000
+HP,Intel Core i7,10,8,128,SSD,Integrated,15.6,3,Fair,49,254000
+HP,Intel Core i5,10,4,256,SSD,Integrated,17.3,1,Good,84,258000
+HP,Intel Core i5,11,16,512,SSD,Integrated,15.6,2,Fair,68,290000
+Lenovo,Intel Core i5,9,16,512,SSD,Integrated,13.3,4,Good,52,228000
+Lenovo,AMD Ryzen 7,4,16,256,SSD,Integrated,15.6,6,Excellent,43,192000
+HP,Intel Core i5,8,32,512,SSD,Integrated,13.3,5,Good,76,199000
+Apple,Intel Core i7,8,4,1024,SSD,Dedicated,15.6,5,Fair,69,414000
+HP,Intel Core i7,5,4,512,SSD,Integrated,15.6,6,Fair,66,112000
+Dell,Intel Core i3,8,8,128,SSD,Integrated,15.6,4,Good,81,130000
+Dell,Intel Core i7,9,8,256,SSD,Integrated,14.0,4,Good,60,239000
+HP,Intel Core i5,4,16,256,SSD,Integrated,15.6,8,Excellent,65,96000
+Lenovo,Intel Core i7,7,8,256,SSD,Integrated,15.6,4,Fair,100,217000
+Lenovo,Intel Core i3,8,16,256,HDD,Integrated,14.0,5,Good,97,118000
+Acer,Intel Core i3,4,8,256,SSD,Dedicated,14.0,8,Good,84,85000
+HP,Intel Core i5,9,4,256,HDD,Dedicated,15.6,2,Fair,77,277000
+Dell,Intel Core i5,12,8,256,HDD,Dedicated,15.6,1,Good,82,447000
+Dell,Intel Core i5,10,32,256,HDD,Integrated,13.3,2,Good,92,288000
+Asus,Intel Core i5,4,16,512,SSD,Integrated,17.3,8,Good,91,120000
+Acer,Intel Core i7,9,16,256,SSD,Dedicated,15.6,3,Good,89,362000
+Toshiba,Intel Core i5,6,32,512,HDD,Integrated,14.0,7,Good,61,107000
+Lenovo,Intel Core i7,5,8,512,HDD,Integrated,14.0,6,Fair,64,114000
+Dell,Intel Core i5,10,16,256,HDD,Integrated,14.0,2,Excellent,87,307000
+Toshiba,Intel Core i7,12,4,256,HDD,Integrated,15.6,1,Good,65,289000
+Dell,Intel Core i5,6,8,256,HDD,Integrated,14.0,5,Excellent,83,152000
+Dell,Intel Core i7,10,16,128,SSD,Integrated,15.6,3,Fair,62,248000
+Lenovo,AMD Ryzen 7,5,16,128,HDD,Integrated,14.0,1,Good,65,350000
+Asus,Intel Core i7,11,16,512,SSD,Integrated,13.3,1,Excellent,77,460000
+Dell,Intel Core i5,5,32,512,SSD,Dedicated,13.3,7,Good,50,221000
+Dell,AMD Ryzen 7,2,16,128,SSD,Integrated,15.6,8,Good,98,127000
+Lenovo,Intel Celeron,7,8,128,SSD,Integrated,14.0,5,Good,52,74000
+Acer,Intel Core i3,5,16,256,SSD,Dedicated,15.6,6,Good,42,146000
+HP,Intel Core i5,7,32,256,SSD,Integrated,14.0,6,Excellent,71,186000
+HP,Intel Core i7,8,8,512,SSD,Integrated,15.6,5,Good,82,230000
+Apple,Intel Core i7,7,8,512,SSD,Integrated,13.3,6,Good,80,275000
+Dell,Intel Core i5,6,32,1024,HDD,Integrated,13.3,6,Good,63,193000
+Asus,AMD Ryzen 5,4,16,512,SSD,Dedicated,17.3,3,Good,76,323000
+HP,Intel Core i7,12,8,1024,SSD,Integrated,15.6,1,Good,57,543000
+Dell,AMD Ryzen 5,2,4,512,SSD,Integrated,14.0,8,Fair,72,76000
+Apple,Intel Core i5,6,8,256,SSD,Integrated,15.6,6,Excellent,42,196000
+Lenovo,Intel Core i5,9,8,512,SSD,Integrated,14.0,4,Good,70,204000
+Dell,Intel Core i3,6,16,512,SSD,Dedicated,14.0,5,Good,62,221000
+Lenovo,Intel Core i7,9,8,512,SSD,Integrated,14.0,4,Good,78,277000
+Lenovo,AMD Ryzen 5,6,4,1024,SSD,Integrated,14.0,2,Good,76,332000
+Apple,Intel Core i7,7,16,128,SSD,Dedicated,14.0,5,Excellent,86,444000
+Acer,Intel Core i5,9,4,256,SSD,Integrated,15.6,2,Fair,46,164000
+Apple,Intel Core i5,9,8,256,SSD,Integrated,14.0,2,Fair,50,244000
+HP,AMD Ryzen 5,7,8,512,SSD,Integrated,14.0,2,Excellent,68,308000
+Asus,Intel Core i3,6,4,256,SSD,Integrated,14.0,6,Good,52,61000
+HP,Intel Core i3,4,8,256,SSD,Integrated,17.3,7,Fair,82,63000
+Lenovo,Intel Core i7,5,16,256,SSD,Integrated,17.3,6,Good,71,155000
+Lenovo,Intel Core i7,11,16,256,SSD,Dedicated,17.3,2,Excellent,52,510000
+Dell,Intel Core i5,6,16,1024,SSD,Integrated,17.3,6,Excellent,55,192000
+Dell,Intel Core i7,8,4,512,SSD,Integrated,17.3,4,Excellent,94,289000
+HP,Intel Core i7,7,8,128,SSD,Integrated,15.6,5,Good,89,196000
+Lenovo,AMD Ryzen 5,5,4,512,HDD,Dedicated,14.0,3,Good,86,278000
+Apple,Intel Core i5,10,8,256,SSD,Integrated,15.6,3,Fair,93,277000
+Acer,Intel Core i5,5,4,512,SSD,Dedicated,14.0,6,Good,56,149000
+Dell,Intel Core i5,5,8,1024,HDD,Integrated,15.6,6,Good,43,102000
+Toshiba,Intel Core i7,9,4,512,SSD,Integrated,13.3,3,Excellent,100,253000
+Lenovo,AMD Ryzen 5,2,32,256,SSD,Integrated,15.6,8,Good,73,134000
+Lenovo,Intel Core i5,8,8,256,SSD,Integrated,15.6,4,Excellent,72,184000
+Acer,Intel Core i3,6,4,256,SSD,Integrated,15.6,5,Fair,51,61000
+HP,Intel Core i5,8,4,128,SSD,Integrated,15.6,3,Excellent,60,166000
+Lenovo,Intel Celeron,7,16,256,SSD,Integrated,15.6,4,Good,89,132000
+Apple,Intel Core i5,11,16,256,SSD,Integrated,15.6,2,Fair,88,379000
+HP,Intel Celeron,8,8,512,SSD,Integrated,15.6,3,Good,86,130000
+Toshiba,Intel Celeron,9,16,256,HDD,Integrated,14.0,3,Fair,45,84000
+Acer,AMD Ryzen 7,5,4,256,SSD,Integrated,13.3,1,Good,74,338000
+Apple,Intel Core i7,7,4,512,SSD,Dedicated,15.6,4,Good,70,450000
+Toshiba,Intel Core i5,10,8,256,SSD,Integrated,15.6,2,Good,54,198000
+Dell,AMD Ryzen 5,3,8,1024,HDD,Integrated,15.6,5,Fair,73,116000
+Dell,Intel Core i5,7,32,1024,SSD,Integrated,13.3,6,Good,94,223000
+Lenovo,Intel Core i5,8,8,256,SSD,Integrated,14.0,5,Good,75,112000
+Lenovo,AMD Ryzen 5,4,8,256,SSD,Integrated,14.0,5,Excellent,52,143000
+Dell,Intel Core i7,6,32,512,SSD,Dedicated,14.0,7,Good,68,219000
+Asus,Intel Core i3,8,4,256,HDD,Dedicated,14.0,4,Excellent,95,184000
+Asus,Intel Core i3,5,8,256,HDD,Dedicated,15.6,6,Fair,49,115000
+HP,Intel Core i3,7,8,512,SSD,Integrated,15.6,5,Good,96,132000
+Acer,AMD Ryzen 7,7,8,128,SSD,Dedicated,14.0,2,Good,85,377000
+Lenovo,AMD Ryzen 7,4,4,512,SSD,Integrated,15.6,6,Fair,42,117000
+Acer,Intel Core i5,4,4,256,SSD,Integrated,15.6,8,Excellent,76,70000
+Asus,Intel Core i5,5,8,512,HDD,Dedicated,15.6,6,Good,83,160000
+Dell,Intel Core i7,10,4,512,SSD,Integrated,17.3,1,Excellent,48,423000
+HP,Intel Core i3,5,16,512,SSD,Integrated,15.6,8,Fair,97,76000
+Lenovo,Intel Core i7,10,16,128,SSD,Dedicated,14.0,2,Good,85,439000
+Dell,Intel Core i5,8,4,256,SSD,Dedicated,15.6,3,Excellent,85,300000
+Dell,Intel Core i3,6,16,512,SSD,Integrated,15.6,5,Fair,71,138000
+Dell,Intel Core i7,7,8,512,SSD,Integrated,14.0,6,Good,69,209000
+Lenovo,Intel Core i7,4,8,128,SSD,Integrated,14.0,7,Excellent,76,139000
+Lenovo,Intel Core i7,9,4,1024,SSD,Integrated,15.6,4,Good,75,286000
+Dell,AMD Ryzen 5,2,16,1024,HDD,Integrated,15.6,6,Good,89,140000
+Lenovo,Intel Celeron,12,4,512,SSD,Integrated,15.6,1,Fair,82,137000
+Lenovo,Intel Core i5,4,8,1024,SSD,Integrated,14.0,7,Good,98,125000
+HP,Intel Core i5,6,4,1024,SSD,Integrated,14.0,6,Excellent,100,173000
+HP,Intel Core i7,8,8,512,SSD,Integrated,14.0,3,Fair,52,236000
+Dell,AMD Ryzen 5,6,16,256,SSD,Dedicated,13.3,2,Good,57,362000
+Dell,Intel Core i5,9,8,128,SSD,Integrated,17.3,4,Fair,79,121000
+Acer,Intel Core i3,8,16,256,SSD,Integrated,14.0,3,Good,88,185000
+Dell,Intel Core i7,9,16,256,SSD,Dedicated,15.6,3,Fair,50,320000
+Asus,Intel Celeron,8,4,512,SSD,Integrated,15.6,3,Fair,77,91000
+Dell,Intel Core i5,9,4,512,SSD,Integrated,15.6,4,Good,82,162000
+Asus,AMD Ryzen 7,3,32,256,SSD,Integrated,14.0,6,Excellent,51,238000
+Lenovo,Intel Core i5,6,16,256,SSD,Integrated,15.6,5,Good,90,188000
+Dell,Intel Core i3,11,4,1024,HDD,Integrated,15.6,2,Excellent,46,151000
+Lenovo,AMD Ryzen 7,4,4,512,SSD,Dedicated,14.0,4,Good,64,306000
+Asus,Intel Core i5,8,8,128,SSD,Integrated,15.6,4,Excellent,80,162000
+Asus,Intel Core i7,7,8,1024,SSD,Integrated,15.6,4,Good,46,237000
+Acer,Intel Core i5,7,8,512,SSD,Integrated,14.0,4,Good,51,146000
+Lenovo,Intel Core i7,7,16,256,SSD,Integrated,14.0,6,Good,49,176000
+Apple,Intel Core i7,8,8,512,SSD,Integrated,15.6,4,Excellent,48,386000
+Lenovo,Intel Core i5,8,32,1024,SSD,Dedicated,15.6,3,Fair,50,397000
+Dell,Intel Celeron,4,4,256,HDD,Integrated,14.0,8,Good,72,40000
+Lenovo,Intel Core i5,9,16,1024,HDD,Integrated,13.3,4,Fair,46,156000
+Asus,AMD Ryzen 7,2,8,256,SSD,Integrated,14.0,6,Excellent,49,142000
+HP,Intel Celeron,8,4,1024,SSD,Integrated,17.3,5,Excellent,71,111000
+Lenovo,Intel Core i3,5,8,256,SSD,Integrated,14.0,8,Fair,84,56000
+Lenovo,AMD Ryzen 5,4,16,1024,SSD,Integrated,14.0,5,Excellent,48,214000
+HP,Intel Core i7,8,8,1024,SSD,Integrated,15.6,4,Good,44,239000
+HP,AMD Ryzen 7,4,8,512,SSD,Dedicated,14.0,7,Excellent,79,220000
+HP,Intel Core i7,8,8,256,SSD,Integrated,13.3,4,Good,88,236000
+Asus,Intel Core i5,5,8,512,SSD,Integrated,13.3,6,Good,98,125000
+Lenovo,Intel Celeron,4,16,512,SSD,Integrated,15.6,8,Fair,59,69000
+Asus,Intel Core i5,6,8,1024,SSD,Integrated,13.3,6,Fair,68,160000
+HP,AMD Ryzen 7,5,16,256,SSD,Integrated,14.0,2,Good,66,312000
+Lenovo,AMD Ryzen 5,5,8,512,SSD,Integrated,15.6,1,Excellent,70,367000
+HP,Intel Core i3,9,8,256,HDD,Integrated,15.6,2,Good,80,150000
+Dell,Intel Core i5,9,16,256,SSD,Integrated,14.0,2,Good,76,308000
+Lenovo,Intel Core i5,9,16,512,SSD,Integrated,15.6,2,Fair,42,256000
+Dell,Intel Core i5,5,8,256,SSD,Integrated,13.3,8,Excellent,86,97000
+Dell,Intel Core i3,12,4,128,SSD,Integrated,15.6,1,Good,50,153000
+Asus,AMD Ryzen 7,2,8,1024,HDD,Integrated,15.6,8,Good,95,101000
+HP,AMD Ryzen 7,2,4,128,HDD,Integrated,15.6,8,Fair,91,74000
+Apple,Apple M1,1,4,256,SSD,Integrated,14.0,3,Excellent,66,526000
+Asus,Intel Core i5,9,32,128,HDD,Integrated,14.0,4,Good,41,198000
+Apple,Intel Core i7,8,8,256,HDD,Integrated,15.6,3,Excellent,69,379000
+HP,AMD Ryzen 5,5,16,256,SSD,Integrated,15.6,4,Good,63,182000
+Lenovo,Intel Core i5,10,8,512,SSD,Integrated,14.0,3,Fair,66,200000
+Lenovo,Intel Core i5,5,8,512,SSD,Integrated,13.3,6,Good,42,120000
+Acer,Intel Core i7,5,8,512,SSD,Integrated,15.6,7,Fair,68,115000
+HP,Intel Core i5,12,4,128,SSD,Integrated,15.6,1,Good,47,211000
+Dell,Intel Core i5,4,8,256,SSD,Integrated,15.6,7,Fair,76,84000
+Apple,Apple M1,1,8,128,SSD,Integrated,15.6,1,Fair,95,697000
+Dell,Intel Celeron,9,8,512,SSD,Integrated,13.3,2,Good,46,167000
+Apple,Intel Core i7,6,8,128,SSD,Integrated,15.6,7,Fair,66,156000
+Dell,Intel Core i5,9,16,512,HDD,Integrated,15.6,4,Excellent,49,192000
+Acer,Intel Core i7,8,8,512,HDD,Dedicated,14.0,3,Fair,50,241000
+Asus,Intel Core i5,10,8,256,SSD,Dedicated,13.3,2,Excellent,46,380000
+Dell,Intel Core i7,9,8,128,HDD,Integrated,15.6,4,Good,47,190000
+Dell,Intel Core i3,8,16,1024,HDD,Integrated,15.6,5,Excellent,60,153000
+Asus,Intel Core i7,12,16,1024,SSD,Integrated,15.6,1,Excellent,63,578000
+Lenovo,Intel Core i3,6,16,256,SSD,Integrated,14.0,6,Good,57,112000
+Lenovo,Intel Core i5,6,4,128,SSD,Integrated,15.6,7,Good,93,84000
+Dell,AMD Ryzen 7,4,16,512,SSD,Integrated,14.0,5,Fair,97,183000
+Dell,AMD Ryzen 5,3,4,128,HDD,Dedicated,13.3,8,Fair,49,87000
+Lenovo,Intel Core i3,9,32,256,HDD,Integrated,15.6,4,Fair,66,171000
+HP,Intel Core i7,4,16,512,SSD,Dedicated,15.6,7,Fair,54,159000
+Apple,Intel Core i5,11,32,1024,SSD,Dedicated,14.0,1,Excellent,96,1046000
+Dell,AMD Ryzen 7,6,16,128,SSD,Integrated,17.3,2,Good,58,302000
+Dell,Intel Celeron,9,32,256,HDD,Integrated,13.3,2,Excellent,93,277000
+HP,AMD Ryzen 5,3,8,1024,HDD,Integrated,14.0,8,Good,94,99000
+Acer,AMD Ryzen 5,5,8,512,SSD,Integrated,15.6,2,Good,72,235000
+Dell,Intel Core i5,9,16,512,SSD,Integrated,15.6,3,Good,99,297000
+Dell,Intel Core i5,5,16,128,SSD,Integrated,15.6,8,Fair,73,78000
+Acer,Intel Core i5,4,16,256,SSD,Dedicated,14.0,8,Excellent,90,138000
+HP,Intel Core i5,9,16,256,SSD,Integrated,15.6,2,Good,59,224000
+HP,Intel Core i7,11,8,256,SSD,Integrated,15.6,1,Good,77,376000
+Lenovo,Intel Core i7,11,16,256,SSD,Integrated,15.6,2,Good,58,380000
+Dell,Intel Core i7,4,32,256,SSD,Integrated,13.3,8,Good,49,162000
+Dell,Intel Core i3,11,16,128,HDD,Integrated,13.3,2,Excellent,71,210000
+Lenovo,AMD Ryzen 7,6,8,512,SSD,Integrated,15.6,1,Good,60,410000
+HP,Intel Core i3,7,16,256,SSD,Dedicated,15.6,4,Fair,84,191000
+HP,Intel Core i7,11,16,128,SSD,Integrated,15.6,1,Excellent,61,539000
+Lenovo,Intel Core i3,12,32,128,SSD,Integrated,15.6,1,Good,90,341000
+Dell,AMD Ryzen 7,4,16,1024,HDD,Dedicated,17.3,4,Fair,91,255000
+Dell,Intel Core i3,6,8,128,SSD,Integrated,15.6,6,Good,59,73000
+Lenovo,Intel Core i3,6,8,128,HDD,Dedicated,17.3,6,Fair,70,120000
+Dell,AMD Ryzen 5,3,4,128,SSD,Dedicated,13.3,8,Excellent,95,133000
+Lenovo,Intel Core i3,7,4,256,SSD,Integrated,13.3,6,Good,89,71000
+Asus,Intel Core i3,12,32,256,SSD,Integrated,14.0,1,Excellent,64,369000
+HP,Intel Core i5,6,8,512,SSD,Integrated,13.3,7,Good,76,110000
+HP,Intel Core i5,6,8,256,SSD,Integrated,15.6,7,Good,68,88000
+Dell,Intel Core i3,10,16,256,SSD,Integrated,15.6,3,Good,79,192000
+Lenovo,Intel Core i7,8,32,512,SSD,Integrated,13.3,4,Good,85,352000
+Dell,Intel Core i5,11,8,256,SSD,Integrated,17.3,1,Good,79,282000
+Acer,Intel Core i7,4,8,1024,SSD,Integrated,15.6,7,Fair,41,107000
+Toshiba,Intel Core i7,7,16,1024,HDD,Integrated,14.0,5,Fair,94,156000
+Lenovo,AMD Ryzen 7,4,16,512,SSD,Integrated,15.6,7,Fair,82,139000
+HP,Intel Core i7,4,16,512,SSD,Integrated,14.0,7,Good,76,153000
+Asus,AMD Ryzen 5,4,16,1024,HDD,Integrated,14.0,4,Good,93,185000
+Lenovo,AMD Ryzen 7,3,8,1024,SSD,Integrated,14.0,8,Good,67,135000
+HP,Intel Core i5,7,16,256,SSD,Integrated,15.6,5,Good,52,175000
+Dell,Intel Core i5,12,8,256,HDD,Integrated,15.6,1,Fair,98,241000
+Dell,Intel Core i7,11,16,256,HDD,Integrated,13.3,2,Excellent,88,349000
+Dell,Intel Celeron,8,16,256,HDD,Integrated,15.6,4,Excellent,51,131000
+Apple,Intel Core i7,5,8,128,SSD,Dedicated,15.6,8,Excellent,58,274000
+HP,Intel Core i5,5,8,512,SSD,Integrated,14.0,6,Fair,48,105000
+Dell,Intel Core i5,10,8,256,SSD,Integrated,15.6,2,Fair,94,239000
+HP,Intel Core i3,6,8,512,HDD,Integrated,15.6,7,Good,97,60000
+Dell,AMD Ryzen 7,3,16,128,SSD,Dedicated,17.3,6,Fair,40,166000
+HP,Intel Core i5,5,8,512,SSD,Integrated,15.6,6,Good,87,119000
+HP,Intel Core i5,12,4,128,SSD,Integrated,14.0,1,Excellent,55,244000
+Acer,Intel Core i5,8,32,256,SSD,Integrated,15.6,3,Excellent,76,338000
+Lenovo,Intel Core i5,7,4,256,HDD,Integrated,17.3,5,Excellent,55,118000
+HP,Intel Core i7,10,16,1024,SSD,Integrated,14.0,1,Good,97,558000
+Asus,Intel Core i5,10,16,256,SSD,Integrated,17.3,3,Fair,48,181000
+Dell,Intel Core i3,5,8,512,SSD,Dedicated,15.6,6,Fair,75,142000
+HP,Intel Core i5,6,16,512,SSD,Dedicated,15.6,6,Fair,41,170000
+Asus,Intel Core i7,10,4,512,SSD,Integrated,15.6,2,Fair,61,276000
+Lenovo,Intel Core i7,8,8,256,SSD,Integrated,14.0,4,Good,65,230000
+Lenovo,Intel Core i7,8,8,512,SSD,Integrated,15.6,4,Excellent,100,265000
+HP,AMD Ryzen 7,7,16,256,SSD,Integrated,13.3,1,Good,66,409000
+Apple,Apple M1,1,16,512,SSD,Integrated,17.3,2,Good,94,769000
+Acer,Intel Core i7,11,8,256,SSD,Integrated,15.6,2,Fair,85,300000
+HP,Intel Core i5,11,4,512,SSD,Integrated,13.3,2,Good,48,238000
+HP,Intel Celeron,9,4,512,SSD,Integrated,14.0,3,Excellent,100,123000
+Lenovo,Intel Core i7,8,32,256,SSD,Integrated,15.6,5,Excellent,74,281000
+Lenovo,Intel Core i7,4,4,256,SSD,Integrated,15.6,8,Excellent,58,105000
+Dell,Intel Core i5,10,8,512,SSD,Integrated,14.0,1,Good,47,323000
+HP,Intel Core i5,12,4,256,SSD,Integrated,15.6,1,Good,98,267000
+Lenovo,AMD Ryzen 7,2,32,1024,HDD,Dedicated,15.6,8,Excellent,47,220000
+Lenovo,Intel Core i5,4,16,1024,SSD,Dedicated,15.6,7,Fair,79,199000
+Dell,Intel Core i7,6,8,512,SSD,Integrated,15.6,6,Fair,46,164000
+Asus,Intel Core i5,11,4,512,SSD,Integrated,13.3,1,Excellent,61,304000
+Apple,Intel Core i5,6,8,256,SSD,Integrated,15.6,7,Excellent,65,176000
+Dell,Intel Core i5,5,8,256,SSD,Integrated,14.0,7,Good,88,114000
+Dell,Intel Core i7,10,8,1024,SSD,Dedicated,15.6,2,Excellent,78,607000
+HP,AMD Ryzen 5,4,8,512,HDD,Integrated,13.3,3,Good,73,198000
+Asus,Intel Celeron,4,8,256,HDD,Integrated,14.0,7,Good,97,47000
+Acer,Intel Core i3,6,8,512,HDD,Integrated,15.6,5,Good,63,81000
+Dell,Intel Core i3,9,8,1024,SSD,Integrated,15.6,3,Good,56,188000
+Dell,Intel Celeron,10,8,256,HDD,Integrated,15.6,3,Good,46,93000
+Toshiba,Intel Core i7,10,8,256,HDD,Integrated,15.6,1,Good,86,302000
+HP,Intel Core i7,10,8,256,SSD,Integrated,13.3,1,Good,89,330000
+Apple,Apple M1,1,16,256,SSD,Integrated,14.0,4,Good,82,524000
+Lenovo,Intel Core i7,6,16,256,SSD,Integrated,13.3,6,Excellent,82,188000
+Lenovo,Intel Core i3,11,8,256,SSD,Integrated,15.6,2,Fair,74,168000
+Dell,Intel Celeron,10,8,1024,HDD,Integrated,15.6,3,Fair,67,99000
+Asus,Intel Core i7,4,16,512,SSD,Integrated,15.6,7,Good,40,147000
+Dell,Intel Celeron,4,16,256,SSD,Integrated,15.6,8,Excellent,74,73000
+Toshiba,Intel Core i5,11,4,512,HDD,Integrated,14.0,1,Good,43,185000
+Acer,Intel Core i5,9,8,128,SSD,Integrated,15.6,2,Good,81,203000
+Lenovo,Intel Core i7,11,16,128,SSD,Integrated,15.6,2,Fair,51,296000
+Lenovo,Intel Core i5,8,16,512,SSD,Integrated,14.0,3,Excellent,61,318000
+Toshiba,Intel Core i5,6,32,512,SSD,Integrated,17.3,7,Fair,63,100000
+Dell,AMD Ryzen 7,5,4,256,SSD,Integrated,14.0,2,Excellent,77,346000
+Asus,Intel Core i3,6,8,256,SSD,Integrated,15.6,6,Good,75,93000
+HP,AMD Ryzen 7,5,32,512,SSD,Integrated,15.6,2,Excellent,69,434000
+Lenovo,Intel Celeron,7,4,256,SSD,Integrated,15.6,6,Good,100,57000
+HP,Intel Core i3,4,32,128,HDD,Dedicated,15.6,7,Good,97,169000
+Asus,Intel Core i7,5,32,512,SSD,Integrated,15.6,7,Excellent,55,216000
+Dell,Intel Core i7,4,8,512,SSD,Integrated,13.3,8,Fair,98,94000
+Lenovo,AMD Ryzen 5,7,16,512,SSD,Integrated,14.0,2,Excellent,45,309000
+Dell,Intel Celeron,6,8,128,SSD,Integrated,15.6,5,Good,52,75000
+Lenovo,AMD Ryzen 5,7,8,128,SSD,Integrated,15.6,2,Good,68,223000
+Acer,Intel Core i5,9,16,512,HDD,Integrated,17.3,2,Fair,74,174000
+HP,Intel Core i3,7,4,1024,HDD,Integrated,17.3,5,Excellent,49,96000
+HP,Intel Core i5,12,8,512,SSD,Integrated,14.0,1,Good,90,402000
+Lenovo,Intel Core i5,8,16,256,HDD,Integrated,17.3,5,Excellent,68,174000
+Asus,Intel Core i7,11,8,256,SSD,Dedicated,15.6,1,Fair,67,438000
+HP,Intel Core i5,8,8,1024,SSD,Integrated,13.3,5,Good,93,199000
+HP,Intel Core i7,4,8,1024,SSD,Integrated,14.0,8,Good,63,124000
+HP,Intel Core i3,6,8,512,HDD,Integrated,14.0,7,Fair,58,60000
+Lenovo,AMD Ryzen 7,6,4,1024,HDD,Dedicated,17.3,3,Good,46,376000
+HP,Intel Core i7,5,32,256,SSD,Integrated,15.6,7,Good,69,168000
+Apple,Intel Core i7,8,8,512,SSD,Integrated,15.6,3,Fair,96,439000
+Lenovo,Intel Core i7,9,8,512,SSD,Integrated,15.6,2,Good,98,348000
+Acer,Intel Core i5,8,8,1024,SSD,Integrated,17.3,3,Good,98,249000
+HP,Intel Core i5,9,32,256,SSD,Integrated,14.0,3,Good,87,321000
+Dell,Intel Core i3,9,4,1024,HDD,Dedicated,15.6,3,Excellent,97,296000
+Toshiba,Intel Core i3,9,4,256,HDD,Integrated,15.6,4,Fair,72,66000
+Dell,Intel Core i5,9,8,512,SSD,Integrated,14.0,2,Good,70,276000
+HP,Intel Celeron,7,4,256,SSD,Integrated,13.3,5,Good,51,59000
+Apple,Intel Core i7,6,4,256,SSD,Integrated,14.0,7,Excellent,88,203000
+Lenovo,Intel Core i5,7,16,512,SSD,Dedicated,14.0,6,Excellent,41,230000
+Lenovo,Intel Celeron,8,4,256,HDD,Integrated,15.6,5,Good,78,55000
+HP,Intel Core i3,6,16,512,SSD,Integrated,14.0,7,Fair,56,85000
+Asus,Intel Core i5,9,16,512,SSD,Integrated,17.3,4,Good,52,233000
+Asus,Intel Core i5,8,32,256,SSD,Dedicated,15.6,3,Good,88,415000
+Lenovo,Intel Core i5,10,4,256,HDD,Integrated,13.3,1,Good,88,233000
+Dell,Intel Core i7,5,16,512,SSD,Dedicated,14.0,6,Excellent,85,305000
+Dell,Intel Core i7,5,4,1024,SSD,Integrated,15.6,8,Excellent,42,131000
+Acer,Intel Core i5,5,4,256,SSD,Dedicated,17.3,8,Fair,68,92000
+HP,Intel Celeron,7,8,256,HDD,Integrated,14.0,4,Good,85,76000
+HP,AMD Ryzen 5,2,4,512,SSD,Dedicated,14.0,6,Excellent,82,190000
+Lenovo,Intel Core i3,6,8,256,HDD,Integrated,14.0,5,Fair,79,81000
+Lenovo,AMD Ryzen 5,5,8,512,SSD,Integrated,14.0,2,Good,62,240000
+Dell,Intel Core i7,11,8,256,SSD,Integrated,17.3,2,Excellent,50,354000
+Dell,Intel Core i7,9,8,512,SSD,Integrated,14.0,2,Excellent,53,360000
+HP,Intel Core i3,11,16,128,SSD,Integrated,15.6,2,Good,96,204000
+HP,Intel Core i3,4,8,256,SSD,Integrated,14.0,7,Fair,97,60000
+Apple,Intel Core i5,4,8,512,SSD,Integrated,14.0,8,Excellent,86,160000
+Lenovo,Intel Core i7,9,32,256,SSD,Integrated,15.6,4,Good,93,292000
+Lenovo,Intel Core i3,8,8,256,SSD,Integrated,14.0,5,Good,68,100000
+Dell,AMD Ryzen 5,3,8,512,SSD,Integrated,14.0,6,Good,93,137000
+Asus,Intel Core i7,6,4,256,SSD,Integrated,15.6,7,Fair,83,99000
+Toshiba,Intel Core i7,4,4,256,SSD,Integrated,17.3,8,Good,90,97000
+Asus,Intel Core i5,6,8,256,SSD,Integrated,15.6,6,Good,97,123000
+Dell,AMD Ryzen 5,4,4,256,SSD,Dedicated,14.0,5,Good,77,201000
+Lenovo,Intel Core i5,9,16,1024,SSD,Integrated,17.3,3,Excellent,65,357000
+Dell,Intel Core i7,10,8,256,SSD,Integrated,15.6,1,Good,71,334000
+Toshiba,Intel Core i3,5,8,256,HDD,Integrated,14.0,7,Good,86,61000
+HP,Intel Core i5,10,16,1024,SSD,Integrated,15.6,1,Fair,49,373000
+Lenovo,Intel Core i5,11,8,128,SSD,Integrated,17.3,2,Good,45,220000
+Acer,Intel Core i3,8,4,128,SSD,Integrated,14.0,3,Excellent,95,115000
+HP,Intel Core i7,9,16,512,HDD,Integrated,14.0,3,Good,100,295000
+HP,Intel Core i3,8,16,128,HDD,Integrated,13.3,4,Excellent,100,167000
+Lenovo,Intel Core i7,4,8,512,SSD,Integrated,15.6,7,Excellent,99,166000
+Dell,Intel Celeron,6,8,1024,SSD,Integrated,14.0,7,Good,78,105000
+HP,Intel Core i3,8,16,256,SSD,Dedicated,14.0,4,Good,75,217000
+Lenovo,Intel Core i5,5,8,1024,SSD,Integrated,14.0,7,Fair,43,108000
+Dell,AMD Ryzen 7,6,16,128,SSD,Integrated,14.0,2,Excellent,76,324000
+Lenovo,Intel Core i5,4,4,256,SSD,Integrated,14.0,7,Good,77,79000
+Dell,Intel Core i3,9,16,256,SSD,Dedicated,15.6,3,Good,89,293000
+Dell,Intel Celeron,11,16,512,SSD,Integrated,14.0,1,Good,60,250000
+Dell,Intel Core i5,10,4,256,SSD,Integrated,14.0,2,Good,96,196000
+HP,Intel Core i3,11,4,256,SSD,Integrated,17.3,1,Excellent,87,211000
+HP,Intel Core i5,6,8,128,SSD,Dedicated,14.0,6,Good,78,191000
+Asus,Intel Core i3,4,8,256,HDD,Integrated,13.3,8,Fair,41,45000
+Acer,Intel Celeron,9,8,512,SSD,Integrated,15.6,4,Good,78,95000
+Lenovo,Intel Core i5,10,8,1024,SSD,Integrated,17.3,1,Good,90,441000
+Dell,Intel Core i7,6,8,512,HDD,Integrated,15.6,5,Excellent,94,217000
+HP,Intel Core i5,6,16,512,HDD,Integrated,15.6,7,Excellent,69,114000
+Lenovo,Intel Core i5,6,16,512,SSD,Integrated,15.6,7,Excellent,41,159000
+Apple,Intel Core i5,4,8,1024,SSD,Integrated,15.6,8,Fair,85,159000
+Apple,Apple M1,1,8,128,SSD,Integrated,15.6,4,Excellent,53,488000
+Apple,Intel Core i5,4,4,128,SSD,Integrated,15.6,7,Good,98,133000
+Acer,Intel Core i5,6,16,256,SSD,Integrated,15.6,5,Fair,65,120000
+Apple,Intel Core i5,8,8,256,SSD,Integrated,14.0,4,Good,54,223000
+Dell,Intel Core i7,6,16,256,SSD,Integrated,14.0,6,Excellent,62,187000
+Lenovo,Intel Core i7,12,4,1024,SSD,Integrated,14.0,1,Good,95,506000
+Asus,Intel Core i3,10,8,1024,SSD,Integrated,15.6,1,Excellent,93,328000
+HP,Intel Core i3,6,8,256,SSD,Integrated,15.6,7,Fair,55,66000
+Asus,Intel Core i5,11,32,1024,SSD,Dedicated,17.3,1,Good,93,662000
+Asus,Intel Core i5,7,16,256,SSD,Integrated,15.6,6,Excellent,68,142000
+Dell,Intel Core i5,4,4,512,SSD,Integrated,14.0,8,Good,88,80000
+Dell,AMD Ryzen 5,5,16,1024,HDD,Integrated,14.0,1,Good,72,366000
+Lenovo,Intel Core i7,9,4,256,SSD,Integrated,15.6,4,Good,90,243000
+Dell,Intel Core i5,10,16,1024,SSD,Integrated,15.6,2,Fair,86,337000
+Lenovo,Intel Core i5,4,16,512,SSD,Integrated,13.3,8,Good,45,114000
+Apple,Intel Core i7,8,8,256,SSD,Integrated,14.0,5,Good,52,250000
+Asus,AMD Ryzen 5,3,16,512,SSD,Integrated,15.6,8,Excellent,59,124000
+Acer,Intel Core i5,4,4,512,SSD,Dedicated,14.0,8,Good,44,113000
+Lenovo,Intel Core i7,5,16,256,HDD,Integrated,14.0,8,Fair,76,115000
+Asus,AMD Ryzen 5,3,16,256,SSD,Dedicated,14.0,5,Fair,99,180000
+Asus,Intel Celeron,11,16,256,SSD,Integrated,15.6,2,Excellent,69,187000
+Lenovo,AMD Ryzen 5,2,16,256,SSD,Integrated,14.0,6,Excellent,56,136000
+HP,Intel Core i7,4,8,256,HDD,Integrated,14.0,7,Good,68,118000
+HP,Intel Core i5,4,8,256,SSD,Integrated,14.0,8,Good,65,75000
+Asus,Intel Core i3,10,8,256,SSD,Integrated,14.0,2,Good,87,175000
+Asus,AMD Ryzen 5,3,4,512,SSD,Integrated,17.3,6,Good,85,117000
+HP,AMD Ryzen 7,3,16,128,SSD,Dedicated,15.6,6,Fair,53,171000
+Acer,Intel Core i5,4,4,256,SSD,Dedicated,17.3,8,Fair,72,90000
+Lenovo,Intel Core i5,5,32,256,SSD,Dedicated,13.3,6,Good,96,260000
+Dell,Intel Celeron,6,8,512,SSD,Integrated,13.3,7,Fair,97,53000
+Lenovo,Intel Core i5,9,4,256,SSD,Integrated,13.3,4,Fair,70,133000
+HP,Intel Core i5,10,8,256,SSD,Integrated,17.3,1,Fair,66,237000

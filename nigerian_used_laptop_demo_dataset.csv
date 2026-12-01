@@ -1,0 +1,501 @@
+listing_id,brand,processor,ram_gb,storage_gb,storage_type,gpu,screen_size_inches,age_years,condition,battery_health_percent,price_ngn,data_type
+NG-LAP-0001,Apple,Intel Core i7,32,512,SSD,AMD Radeon,15.6,6,Good,55,398000,synthetic_demo
+NG-LAP-0002,MSI,AMD Ryzen 5,32,512,SSD,Integrated,13.3,7,Excellent,60,177000,synthetic_demo
+NG-LAP-0003,Dell,Apple M2,32,1024,SSD,Integrated,13.3,4,Very Good,91,342000,synthetic_demo
+NG-LAP-0004,Dell,Intel Core i7,16,256,SSD,Integrated,14.0,1,Very Good,86,307000,synthetic_demo
+NG-LAP-0005,Apple,AMD Ryzen 7,8,256,SSD,Integrated,14.0,7,Very Good,67,202000,synthetic_demo
+NG-LAP-0006,Apple,Intel Core i7,16,256,SSD,NVIDIA GTX 1650,15.6,0,Very Good,78,687000,synthetic_demo
+NG-LAP-0007,Acer,AMD Ryzen 3,8,128,SSD,Integrated,15.6,8,Good,48,65000,synthetic_demo
+NG-LAP-0008,Dell,AMD Ryzen 5,16,1024,SSD,Integrated,16.0,7,Good,57,112000,synthetic_demo
+NG-LAP-0009,ASUS,Intel Core i7,8,512,SSD,NVIDIA GTX 1650,15.6,1,Good,78,257000,synthetic_demo
+NG-LAP-0010,HP,Intel Core i3,64,1024,SSD,Integrated,17.3,3,Very Good,80,200000,synthetic_demo
+NG-LAP-0011,Dell,Intel Core i3,32,512,SSD,Integrated,15.6,4,Excellent,70,151000,synthetic_demo
+NG-LAP-0012,Lenovo,AMD Ryzen 5,16,512,SSD,Integrated,13.3,1,Very Good,87,228000,synthetic_demo
+NG-LAP-0013,HP,AMD Ryzen 3,8,1024,SSD,Integrated,15.6,2,Excellent,65,158000,synthetic_demo
+NG-LAP-0014,HP,Intel Core i9,16,1024,SSD,Integrated,14.0,0,Good,77,384000,synthetic_demo
+NG-LAP-0015,HP,AMD Ryzen 7,32,256,SSD,Integrated,15.6,1,Very Good,96,318000,synthetic_demo
+NG-LAP-0016,HP,Apple M1,8,128,SSD,Integrated,16.0,2,Very Good,66,251000,synthetic_demo
+NG-LAP-0017,Dell,Intel Core i9,8,1024,SSD,Integrated,15.6,8,Excellent,73,210000,synthetic_demo
+NG-LAP-0018,MSI,Intel Core i9,8,1024,SSD,Integrated,13.3,8,Very Good,59,201000,synthetic_demo
+NG-LAP-0019,Dell,Intel Core i3,32,256,SSD,NVIDIA GTX 1650,16.0,0,Good,88,223000,synthetic_demo
+NG-LAP-0020,Lenovo,Intel Core i5,4,256,SSD,NVIDIA GTX 1650,13.3,1,Very Good,70,204000,synthetic_demo
+NG-LAP-0021,HP,AMD Ryzen 7,16,1024,SSD,Integrated,16.0,0,Good,92,319000,synthetic_demo
+NG-LAP-0022,Toshiba,Intel Core i5,32,128,SSD,NVIDIA GTX 1650,13.3,3,Good,75,218000,synthetic_demo
+NG-LAP-0023,Acer,Apple M2,32,512,HDD,Integrated,13.3,2,Very Good,54,347000,synthetic_demo
+NG-LAP-0024,Acer,Apple M1,16,512,SSD,Integrated,15.6,7,Excellent,46,191000,synthetic_demo
+NG-LAP-0025,Dell,AMD Ryzen 5,32,256,SSD,NVIDIA GTX 1650,14.0,1,Good,76,292000,synthetic_demo
+NG-LAP-0026,HP,Intel Core i5,8,256,SSD,Integrated,14.0,7,Fair,65,84000,synthetic_demo
+NG-LAP-0027,Lenovo,Intel Core i5,16,1024,HDD,Integrated,14.0,8,Good,73,109000,synthetic_demo
+NG-LAP-0028,HP,Intel Core i7,16,256,HDD,Integrated,16.0,2,Fair,85,191000,synthetic_demo
+NG-LAP-0029,Toshiba,AMD Ryzen 7,16,512,HDD,Integrated,15.6,2,Excellent,50,219000,synthetic_demo
+NG-LAP-0030,Acer,Intel Core i5,8,512,SSD,Integrated,15.6,4,Good,66,121000,synthetic_demo
+NG-LAP-0031,ASUS,Intel Core i5,32,1024,SSD,Integrated,15.6,8,Very Good,66,143000,synthetic_demo
+NG-LAP-0032,Acer,Intel Core i5,16,256,SSD,NVIDIA RTX 4060,14.0,7,Very Good,68,235000,synthetic_demo
+NG-LAP-0033,HP,Apple M2,8,2048,HDD,NVIDIA GTX 1650,16.0,8,Excellent,58,236000,synthetic_demo
+NG-LAP-0034,HP,AMD Ryzen 5,8,512,SSD,Integrated,15.6,7,Very Good,65,122000,synthetic_demo
+NG-LAP-0035,Acer,Apple M2,8,256,SSD,NVIDIA GTX 1650,15.6,8,Very Good,68,175000,synthetic_demo
+NG-LAP-0036,Apple,Intel Core i5,8,256,SSD,Integrated,16.0,6,Good,62,211000,synthetic_demo
+NG-LAP-0037,Acer,Apple M2,16,512,SSD,AMD Radeon,15.6,7,Fair,84,147000,synthetic_demo
+NG-LAP-0038,HP,AMD Ryzen 3,16,128,SSD,NVIDIA RTX 3050,14.0,8,Good,50,94000,synthetic_demo
+NG-LAP-0039,MSI,AMD Ryzen 7,8,2048,HDD,Integrated,16.0,0,Excellent,75,501000,synthetic_demo
+NG-LAP-0040,HP,Apple M1,4,256,SSD,NVIDIA RTX 3050,14.0,0,Excellent,87,421000,synthetic_demo
+NG-LAP-0041,HP,Intel Core i3,16,1024,SSD,NVIDIA RTX 4060,13.3,6,Excellent,65,243000,synthetic_demo
+NG-LAP-0042,Apple,Intel Core i3,8,256,SSD,NVIDIA RTX 3050,15.6,7,Excellent,55,184000,synthetic_demo
+NG-LAP-0043,HP,Intel Core i5,16,2048,SSD,Integrated,15.6,0,Excellent,63,374000,synthetic_demo
+NG-LAP-0044,HP,Intel Core i5,64,512,HDD,NVIDIA GTX 1650,15.6,0,Good,95,388000,synthetic_demo
+NG-LAP-0045,Acer,AMD Ryzen 5,16,1024,SSD,Integrated,15.6,8,Fair,58,77000,synthetic_demo
+NG-LAP-0046,Dell,Intel Core i7,16,512,SSD,Integrated,14.0,4,Very Good,58,212000,synthetic_demo
+NG-LAP-0047,Lenovo,Intel Core i7,8,512,SSD,NVIDIA RTX 3050,15.6,5,Good,63,252000,synthetic_demo
+NG-LAP-0048,Lenovo,AMD Ryzen 5,8,512,HDD,NVIDIA RTX 4060,16.0,5,Very Good,65,232000,synthetic_demo
+NG-LAP-0049,Dell,AMD Ryzen 7,16,256,SSD,NVIDIA RTX 4060,13.3,0,Good,78,575000,synthetic_demo
+NG-LAP-0050,ASUS,Intel Core i3,32,1024,SSD,Integrated,15.6,2,Fair,46,142000,synthetic_demo
+NG-LAP-0051,Toshiba,AMD Ryzen 7,8,512,SSD,Integrated,15.6,3,Good,76,162000,synthetic_demo
+NG-LAP-0052,HP,AMD Ryzen 7,64,512,HDD,AMD Radeon,14.0,0,Good,77,547000,synthetic_demo
+NG-LAP-0053,ASUS,Intel Core i7,16,256,SSD,NVIDIA RTX 4060,13.3,5,Good,61,367000,synthetic_demo
+NG-LAP-0054,Lenovo,Intel Core i3,8,1024,SSD,NVIDIA GTX 1650,15.6,2,Very Good,78,168000,synthetic_demo
+NG-LAP-0055,Lenovo,Intel Core i5,32,512,HDD,NVIDIA RTX 4060,15.6,3,Very Good,62,360000,synthetic_demo
+NG-LAP-0056,Lenovo,AMD Ryzen 3,8,512,SSD + HDD,NVIDIA GTX 1650,14.0,8,Good,65,75000,synthetic_demo
+NG-LAP-0057,MSI,Intel Core i7,8,512,SSD,Integrated,15.6,4,Excellent,83,294000,synthetic_demo
+NG-LAP-0058,Apple,Apple M1,16,2048,HDD,NVIDIA RTX 4060,13.3,5,Very Good,55,786000,synthetic_demo
+NG-LAP-0059,ASUS,Apple M2,64,256,HDD,NVIDIA RTX 3050,15.6,0,Fair,77,630000,synthetic_demo
+NG-LAP-0060,Toshiba,Intel Core i7,64,512,HDD,Integrated,15.6,1,Very Good,84,385000,synthetic_demo
+NG-LAP-0061,HP,Intel Core i7,4,256,SSD,NVIDIA RTX 3050,15.6,0,Very Good,89,400000,synthetic_demo
+NG-LAP-0062,Dell,AMD Ryzen 5,32,128,SSD,NVIDIA GTX 1650,11.6,7,Good,56,160000,synthetic_demo
+NG-LAP-0063,Dell,AMD Ryzen 7,8,1024,SSD,NVIDIA GTX 1650,15.6,1,Excellent,67,412000,synthetic_demo
+NG-LAP-0064,Dell,AMD Ryzen 5,32,2048,SSD,Integrated,14.0,2,Very Good,58,309000,synthetic_demo
+NG-LAP-0065,MSI,Intel Core i9,8,512,SSD,Integrated,11.6,2,Very Good,88,381000,synthetic_demo
+NG-LAP-0066,Toshiba,AMD Ryzen 5,16,256,SSD + HDD,Integrated,15.6,4,Excellent,64,98000,synthetic_demo
+NG-LAP-0067,Acer,AMD Ryzen 5,8,256,SSD,Integrated,16.0,0,Very Good,85,190000,synthetic_demo
+NG-LAP-0068,Lenovo,Intel Core i7,64,512,HDD,NVIDIA RTX 4060,16.0,2,Good,83,771000,synthetic_demo
+NG-LAP-0069,ASUS,Apple M2,16,512,SSD,AMD Radeon,13.3,2,Good,66,327000,synthetic_demo
+NG-LAP-0070,Lenovo,Intel Core i5,4,256,SSD,Integrated,15.6,0,Good,87,183000,synthetic_demo
+NG-LAP-0071,Lenovo,Intel Core i3,8,1024,SSD,Integrated,15.6,0,Good,78,149000,synthetic_demo
+NG-LAP-0072,Dell,Intel Core i5,8,512,SSD,Integrated,15.6,2,Excellent,64,185000,synthetic_demo
+NG-LAP-0073,ASUS,Intel Core i5,4,256,SSD + HDD,Integrated,14.0,7,Fair,38,86000,synthetic_demo
+NG-LAP-0074,Acer,AMD Ryzen 5,32,128,HDD,NVIDIA GTX 1650,14.0,0,Very Good,73,293000,synthetic_demo
+NG-LAP-0075,MSI,Intel Core i7,16,2048,SSD,NVIDIA RTX 3050,15.6,4,Very Good,82,522000,synthetic_demo
+NG-LAP-0076,Dell,Intel Core i3,4,512,SSD,Integrated,15.6,7,Very Good,78,92000,synthetic_demo
+NG-LAP-0077,MSI,AMD Ryzen 5,8,256,SSD,Integrated,15.6,1,Fair,78,204000,synthetic_demo
+NG-LAP-0078,Acer,Intel Core i3,32,1024,SSD,NVIDIA GTX 1650,14.0,8,Fair,45,87000,synthetic_demo
+NG-LAP-0079,ASUS,AMD Ryzen 7,4,512,SSD,NVIDIA RTX 4060,14.0,5,Very Good,70,345000,synthetic_demo
+NG-LAP-0080,ASUS,AMD Ryzen 3,16,2048,SSD,Integrated,11.6,5,Very Good,69,136000,synthetic_demo
+NG-LAP-0081,HP,Apple M1,8,512,SSD,AMD Radeon,14.0,6,Excellent,67,177000,synthetic_demo
+NG-LAP-0082,Lenovo,AMD Ryzen 5,32,512,SSD,NVIDIA RTX 3050,15.6,1,Very Good,94,331000,synthetic_demo
+NG-LAP-0083,MSI,Apple M1,16,256,SSD,NVIDIA RTX 3050,11.6,1,Good,96,451000,synthetic_demo
+NG-LAP-0084,Lenovo,Intel Core i5,16,512,SSD,NVIDIA GTX 1650,16.0,8,Good,67,118000,synthetic_demo
+NG-LAP-0085,Lenovo,Intel Core i5,8,512,SSD,AMD Radeon,14.0,1,Very Good,79,224000,synthetic_demo
+NG-LAP-0086,Dell,Intel Core i5,16,512,SSD,Integrated,15.6,0,Excellent,82,228000,synthetic_demo
+NG-LAP-0087,HP,Intel Core i5,8,1024,HDD,NVIDIA RTX 4060,17.3,5,Excellent,56,310000,synthetic_demo
+NG-LAP-0088,Dell,AMD Ryzen 3,8,1024,SSD,Integrated,14.0,8,Good,54,77000,synthetic_demo
+NG-LAP-0089,Acer,AMD Ryzen 5,8,512,SSD,NVIDIA RTX 3050,15.6,0,Excellent,100,308000,synthetic_demo
+NG-LAP-0090,HP,Intel Core i5,32,256,SSD,Integrated,14.0,1,Very Good,90,285000,synthetic_demo
+NG-LAP-0091,Lenovo,Intel Core i5,8,256,SSD + HDD,NVIDIA RTX 4060,15.6,2,Very Good,74,356000,synthetic_demo
+NG-LAP-0092,Lenovo,Intel Core i5,8,2048,SSD,AMD Radeon,14.0,4,Very Good,58,223000,synthetic_demo
+NG-LAP-0093,HP,Intel Core i3,32,512,SSD,Integrated,15.6,4,Good,40,129000,synthetic_demo
+NG-LAP-0094,ASUS,Intel Core i7,8,1024,SSD,Integrated,15.6,4,Very Good,92,229000,synthetic_demo
+NG-LAP-0095,Apple,Intel Core i5,32,512,SSD,Integrated,17.3,2,Fair,85,311000,synthetic_demo
+NG-LAP-0096,HP,AMD Ryzen 5,8,1024,SSD,NVIDIA RTX 3050,15.6,2,Very Good,61,295000,synthetic_demo
+NG-LAP-0097,Toshiba,Intel Core i5,8,512,HDD,Integrated,15.6,2,Very Good,82,147000,synthetic_demo
+NG-LAP-0098,ASUS,Intel Core i5,32,512,HDD,Integrated,15.6,8,Very Good,59,137000,synthetic_demo
+NG-LAP-0099,Lenovo,AMD Ryzen 5,8,512,SSD,Integrated,13.3,2,Very Good,83,189000,synthetic_demo
+NG-LAP-0100,Dell,Intel Core i5,16,1024,SSD,NVIDIA GTX 1650,13.3,6,Good,60,174000,synthetic_demo
+NG-LAP-0101,ASUS,Apple M1,8,512,SSD,AMD Radeon,15.6,6,Very Good,74,225000,synthetic_demo
+NG-LAP-0102,Lenovo,AMD Ryzen 5,4,512,HDD,NVIDIA GTX 1650,15.6,2,Excellent,82,206000,synthetic_demo
+NG-LAP-0103,Acer,Intel Core i9,16,512,SSD,NVIDIA RTX 4060,16.0,2,Excellent,63,633000,synthetic_demo
+NG-LAP-0104,Apple,Intel Core i9,16,256,SSD,Integrated,14.0,7,Very Good,59,399000,synthetic_demo
+NG-LAP-0105,Apple,Apple M1,8,128,SSD,NVIDIA RTX 3050,16.0,2,Very Good,64,585000,synthetic_demo
+NG-LAP-0106,Toshiba,Intel Core i5,8,512,SSD,AMD Radeon,17.3,1,Fair,77,148000,synthetic_demo
+NG-LAP-0107,Dell,Apple M1,16,256,HDD,Integrated,15.6,4,Very Good,77,222000,synthetic_demo
+NG-LAP-0108,Toshiba,Apple M2,16,256,HDD,AMD Radeon,15.6,4,Good,76,224000,synthetic_demo
+NG-LAP-0109,ASUS,Intel Core i7,16,1024,HDD,Integrated,15.6,2,Very Good,64,301000,synthetic_demo
+NG-LAP-0110,HP,Apple M1,8,256,SSD,Integrated,13.3,6,Fair,56,110000,synthetic_demo
+NG-LAP-0111,HP,AMD Ryzen 5,32,256,SSD,NVIDIA RTX 4060,16.0,4,Excellent,83,352000,synthetic_demo
+NG-LAP-0112,ASUS,Intel Core i5,16,512,HDD,Integrated,15.6,4,Good,64,156000,synthetic_demo
+NG-LAP-0113,HP,Intel Core i3,8,256,HDD,Integrated,17.3,7,Very Good,67,78000,synthetic_demo
+NG-LAP-0114,MSI,Apple M2,32,256,SSD,NVIDIA GTX 1650,14.0,1,Very Good,69,567000,synthetic_demo
+NG-LAP-0115,Apple,AMD Ryzen 5,4,128,SSD,Integrated,14.0,2,Very Good,59,263000,synthetic_demo
+NG-LAP-0116,Lenovo,Intel Core i5,16,256,SSD,NVIDIA GTX 1650,13.3,3,Fair,59,153000,synthetic_demo
+NG-LAP-0117,ASUS,Intel Core i5,32,512,SSD,AMD Radeon,13.3,3,Very Good,60,239000,synthetic_demo
+NG-LAP-0118,Dell,Intel Core i3,8,512,SSD,Integrated,16.0,1,Good,71,129000,synthetic_demo
+NG-LAP-0119,Dell,Intel Core i5,16,256,SSD + HDD,NVIDIA RTX 4060,13.3,6,Fair,41,162000,synthetic_demo
+NG-LAP-0120,Microsoft,AMD Ryzen 5,32,512,SSD + HDD,Integrated,15.6,0,Good,76,352000,synthetic_demo
+NG-LAP-0121,Apple,Intel Core i5,64,512,SSD,AMD Radeon,15.6,7,Very Good,61,391000,synthetic_demo
+NG-LAP-0122,HP,Intel Core i3,32,512,SSD,Integrated,15.6,3,Very Good,68,129000,synthetic_demo
+NG-LAP-0123,Lenovo,Intel Core i5,16,512,SSD,NVIDIA GTX 1650,15.6,3,Good,72,234000,synthetic_demo
+NG-LAP-0124,HP,AMD Ryzen 5,8,256,SSD,NVIDIA RTX 3050,14.0,2,Excellent,82,282000,synthetic_demo
+NG-LAP-0125,ASUS,Intel Core i3,32,512,SSD + HDD,Integrated,11.6,5,Very Good,70,134000,synthetic_demo
+NG-LAP-0126,ASUS,AMD Ryzen 7,16,512,SSD,NVIDIA RTX 3050,15.6,0,Excellent,100,572000,synthetic_demo
+NG-LAP-0127,Dell,Intel Core i5,16,512,SSD,AMD Radeon,17.3,7,Good,51,128000,synthetic_demo
+NG-LAP-0128,Dell,Intel Core i3,32,512,SSD,AMD Radeon,15.6,7,Good,35,106000,synthetic_demo
+NG-LAP-0129,HP,AMD Ryzen 7,32,256,SSD,NVIDIA RTX 4060,11.6,8,Good,69,233000,synthetic_demo
+NG-LAP-0130,ASUS,Intel Core i7,16,128,SSD,Integrated,14.0,4,Good,77,152000,synthetic_demo
+NG-LAP-0131,HP,Apple M2,8,1024,SSD + HDD,Integrated,15.6,8,Very Good,50,183000,synthetic_demo
+NG-LAP-0132,HP,AMD Ryzen 3,64,2048,SSD,NVIDIA RTX 3050,15.6,7,Excellent,58,265000,synthetic_demo
+NG-LAP-0133,Apple,Intel Core i3,4,1024,SSD,Integrated,16.0,7,Good,57,146000,synthetic_demo
+NG-LAP-0134,Toshiba,Intel Core i5,8,256,SSD + HDD,Integrated,16.0,5,Very Good,51,114000,synthetic_demo
+NG-LAP-0135,Microsoft,Apple M2,8,1024,SSD,Integrated,16.0,1,Very Good,50,478000,synthetic_demo
+NG-LAP-0136,Lenovo,Intel Core i7,8,256,SSD,NVIDIA RTX 3050,15.6,8,Excellent,72,183000,synthetic_demo
+NG-LAP-0137,HP,Intel Core i5,64,256,SSD,AMD Radeon,17.3,0,Fair,79,285000,synthetic_demo
+NG-LAP-0138,HP,AMD Ryzen 3,32,512,SSD,Integrated,16.0,2,Very Good,60,187000,synthetic_demo
+NG-LAP-0139,Dell,Intel Core i3,8,512,SSD + HDD,Integrated,15.6,1,Good,93,144000,synthetic_demo
+NG-LAP-0140,ASUS,Intel Core i7,8,1024,SSD,AMD Radeon,14.0,4,Fair,53,197000,synthetic_demo
+NG-LAP-0141,Lenovo,Intel Core i7,64,512,SSD,Integrated,13.3,6,Good,62,238000,synthetic_demo
+NG-LAP-0142,Toshiba,Intel Core i7,32,512,SSD,NVIDIA RTX 3050,15.6,5,Very Good,81,262000,synthetic_demo
+NG-LAP-0143,Microsoft,AMD Ryzen 5,8,512,SSD,AMD Radeon,15.6,5,Excellent,67,189000,synthetic_demo
+NG-LAP-0144,Lenovo,Intel Core i5,16,256,SSD,NVIDIA GTX 1650,15.6,3,Excellent,71,280000,synthetic_demo
+NG-LAP-0145,Toshiba,Intel Core i5,8,256,SSD,NVIDIA RTX 4060,15.6,1,Good,87,232000,synthetic_demo
+NG-LAP-0146,HP,Intel Core i5,8,256,SSD,NVIDIA RTX 3050,13.3,6,Very Good,67,149000,synthetic_demo
+NG-LAP-0147,Apple,Intel Core i7,32,256,SSD,Integrated,15.6,3,Good,72,499000,synthetic_demo
+NG-LAP-0148,Dell,Intel Core i5,8,256,SSD,Integrated,15.6,3,Excellent,86,174000,synthetic_demo
+NG-LAP-0149,Microsoft,Apple M2,16,1024,SSD + HDD,NVIDIA RTX 3050,15.6,6,Fair,42,358000,synthetic_demo
+NG-LAP-0150,Lenovo,AMD Ryzen 3,16,1024,SSD,Integrated,16.0,0,Excellent,72,242000,synthetic_demo
+NG-LAP-0151,MSI,Intel Core i5,8,256,SSD,AMD Radeon,15.6,8,Good,61,100000,synthetic_demo
+NG-LAP-0152,HP,Apple M2,8,1024,SSD,Integrated,14.0,5,Excellent,65,248000,synthetic_demo
+NG-LAP-0153,HP,AMD Ryzen 5,32,256,SSD,AMD Radeon,14.0,0,Good,82,265000,synthetic_demo
+NG-LAP-0154,Apple,Intel Core i7,32,256,SSD,Integrated,17.3,3,Fair,84,339000,synthetic_demo
+NG-LAP-0155,Apple,Intel Core i3,8,1024,SSD,Integrated,14.0,5,Very Good,52,193000,synthetic_demo
+NG-LAP-0156,ASUS,Apple M2,8,512,SSD + HDD,Integrated,15.6,3,Very Good,84,330000,synthetic_demo
+NG-LAP-0157,Dell,Intel Core i5,16,256,HDD,NVIDIA RTX 4060,16.0,5,Good,66,249000,synthetic_demo
+NG-LAP-0158,MSI,Intel Core i7,8,1024,SSD,Integrated,14.0,2,Very Good,83,366000,synthetic_demo
+NG-LAP-0159,MSI,AMD Ryzen 7,32,256,SSD,NVIDIA RTX 4060,15.6,0,Very Good,81,852000,synthetic_demo
+NG-LAP-0160,MSI,AMD Ryzen 5,16,1024,SSD,NVIDIA RTX 3050,16.0,5,Very Good,62,299000,synthetic_demo
+NG-LAP-0161,Dell,Intel Core i9,16,512,SSD,NVIDIA RTX 3050,16.0,7,Very Good,57,302000,synthetic_demo
+NG-LAP-0162,HP,AMD Ryzen 7,64,1024,SSD + HDD,AMD Radeon,15.6,2,Very Good,93,536000,synthetic_demo
+NG-LAP-0163,HP,Intel Core i7,32,256,HDD,Integrated,17.3,4,Good,67,174000,synthetic_demo
+NG-LAP-0164,Acer,AMD Ryzen 5,32,128,SSD,NVIDIA RTX 3050,15.6,7,Very Good,54,177000,synthetic_demo
+NG-LAP-0165,Microsoft,Intel Core i3,8,1024,SSD,NVIDIA RTX 3050,14.0,4,Very Good,71,208000,synthetic_demo
+NG-LAP-0166,Lenovo,AMD Ryzen 7,8,256,SSD,AMD Radeon,15.6,7,Very Good,37,157000,synthetic_demo
+NG-LAP-0167,Lenovo,Intel Core i7,16,256,SSD + HDD,NVIDIA RTX 3050,15.6,8,Good,47,175000,synthetic_demo
+NG-LAP-0168,MSI,Intel Core i5,8,256,SSD,Integrated,13.3,5,Excellent,78,175000,synthetic_demo
+NG-LAP-0169,Apple,AMD Ryzen 3,16,512,SSD + HDD,NVIDIA GTX 1650,15.6,8,Good,67,126000,synthetic_demo
+NG-LAP-0170,HP,AMD Ryzen 7,8,256,SSD,NVIDIA RTX 4060,15.6,6,Very Good,56,261000,synthetic_demo
+NG-LAP-0171,Apple,Intel Core i5,8,512,SSD + HDD,Integrated,15.6,2,Very Good,93,408000,synthetic_demo
+NG-LAP-0172,Acer,Intel Core i5,16,512,SSD,Integrated,15.6,2,Good,63,177000,synthetic_demo
+NG-LAP-0173,Lenovo,AMD Ryzen 5,8,1024,SSD,NVIDIA RTX 3050,15.6,4,Very Good,72,202000,synthetic_demo
+NG-LAP-0174,Lenovo,AMD Ryzen 5,16,128,SSD,Integrated,16.0,4,Very Good,82,166000,synthetic_demo
+NG-LAP-0175,Lenovo,Intel Core i5,8,256,SSD,Integrated,15.6,4,Fair,66,105000,synthetic_demo
+NG-LAP-0176,MSI,Intel Core i5,16,512,SSD,Integrated,15.6,6,Good,68,146000,synthetic_demo
+NG-LAP-0177,ASUS,AMD Ryzen 7,64,256,SSD,Integrated,14.0,5,Excellent,76,323000,synthetic_demo
+NG-LAP-0178,Acer,AMD Ryzen 7,32,256,SSD,NVIDIA RTX 4060,15.6,5,Good,82,290000,synthetic_demo
+NG-LAP-0179,MSI,AMD Ryzen 7,8,512,SSD,Integrated,15.6,5,Good,81,170000,synthetic_demo
+NG-LAP-0180,Dell,Intel Core i3,8,1024,SSD,Integrated,15.6,5,Very Good,63,122000,synthetic_demo
+NG-LAP-0181,HP,AMD Ryzen 5,8,128,SSD,NVIDIA GTX 1650,11.6,0,Good,68,235000,synthetic_demo
+NG-LAP-0182,Lenovo,Intel Core i3,32,1024,SSD,Integrated,16.0,7,Very Good,63,125000,synthetic_demo
+NG-LAP-0183,ASUS,AMD Ryzen 5,16,2048,SSD,Integrated,15.6,6,Good,71,177000,synthetic_demo
+NG-LAP-0184,ASUS,Intel Core i3,8,512,SSD,NVIDIA RTX 3050,16.0,3,Very Good,83,178000,synthetic_demo
+NG-LAP-0185,Acer,Intel Core i5,4,256,SSD,Integrated,14.0,1,Excellent,89,196000,synthetic_demo
+NG-LAP-0186,HP,Apple M1,32,128,HDD,AMD Radeon,16.0,7,Excellent,66,225000,synthetic_demo
+NG-LAP-0187,Microsoft,AMD Ryzen 5,16,512,SSD,Integrated,15.6,6,Very Good,44,192000,synthetic_demo
+NG-LAP-0188,Lenovo,Intel Core i5,64,1024,SSD,Integrated,14.0,0,Good,73,415000,synthetic_demo
+NG-LAP-0189,Dell,AMD Ryzen 7,8,1024,SSD,NVIDIA GTX 1650,16.0,1,Very Good,57,349000,synthetic_demo
+NG-LAP-0190,HP,AMD Ryzen 5,8,128,SSD,NVIDIA RTX 3050,14.0,2,Good,69,216000,synthetic_demo
+NG-LAP-0191,Microsoft,Intel Core i7,32,512,SSD,NVIDIA RTX 4060,15.6,2,Good,68,724000,synthetic_demo
+NG-LAP-0192,Dell,Intel Core i5,16,512,SSD,Integrated,13.3,1,Very Good,65,254000,synthetic_demo
+NG-LAP-0193,HP,Intel Core i3,8,512,SSD,NVIDIA RTX 3050,15.6,7,Very Good,58,120000,synthetic_demo
+NG-LAP-0194,Dell,Intel Core i7,8,1024,SSD + HDD,Integrated,15.6,4,Very Good,73,230000,synthetic_demo
+NG-LAP-0195,Acer,Apple M1,64,128,SSD,Integrated,14.0,7,Excellent,60,195000,synthetic_demo
+NG-LAP-0196,Microsoft,Intel Core i5,16,2048,SSD,Integrated,13.3,3,Excellent,74,336000,synthetic_demo
+NG-LAP-0197,HP,Intel Core i7,32,512,SSD + HDD,Integrated,15.6,6,Good,69,131000,synthetic_demo
+NG-LAP-0198,Lenovo,AMD Ryzen 3,64,256,SSD,Integrated,15.6,7,Good,56,119000,synthetic_demo
+NG-LAP-0199,ASUS,Intel Core i5,8,512,SSD,Integrated,15.6,0,Very Good,86,249000,synthetic_demo
+NG-LAP-0200,Dell,Intel Core i3,16,256,SSD,NVIDIA RTX 3050,14.0,7,Very Good,56,105000,synthetic_demo
+NG-LAP-0201,ASUS,AMD Ryzen 5,64,512,SSD,Integrated,15.6,7,Very Good,60,196000,synthetic_demo
+NG-LAP-0202,Dell,Intel Core i3,8,256,SSD,Integrated,14.0,1,Good,78,135000,synthetic_demo
+NG-LAP-0203,Dell,Intel Core i5,8,128,SSD,NVIDIA RTX 3050,17.3,3,Very Good,68,221000,synthetic_demo
+NG-LAP-0204,Apple,AMD Ryzen 7,32,1024,SSD,NVIDIA RTX 3050,16.0,8,Good,49,325000,synthetic_demo
+NG-LAP-0205,Toshiba,AMD Ryzen 7,8,512,SSD,NVIDIA RTX 3050,16.0,7,Excellent,53,180000,synthetic_demo
+NG-LAP-0206,Lenovo,Intel Core i3,16,256,SSD,Integrated,16.0,5,Good,69,101000,synthetic_demo
+NG-LAP-0207,Dell,Intel Core i9,8,256,SSD,Integrated,15.6,5,Good,77,205000,synthetic_demo
+NG-LAP-0208,Toshiba,AMD Ryzen 7,64,1024,SSD,Integrated,14.0,5,Excellent,79,265000,synthetic_demo
+NG-LAP-0209,MSI,Intel Core i3,16,1024,SSD,NVIDIA GTX 1650,16.0,0,Very Good,81,330000,synthetic_demo
+NG-LAP-0210,HP,Apple M2,32,256,SSD,NVIDIA GTX 1650,15.6,0,Good,76,440000,synthetic_demo
+NG-LAP-0211,Toshiba,Intel Core i7,32,512,SSD + HDD,Integrated,13.3,5,Excellent,60,179000,synthetic_demo
+NG-LAP-0212,Lenovo,Intel Core i7,8,1024,SSD,NVIDIA RTX 3050,13.3,8,Fair,54,183000,synthetic_demo
+NG-LAP-0213,ASUS,Intel Core i3,32,1024,HDD,Integrated,15.6,8,Very Good,65,99000,synthetic_demo
+NG-LAP-0214,Dell,Intel Core i5,8,256,SSD,NVIDIA GTX 1650,15.6,3,Good,67,176000,synthetic_demo
+NG-LAP-0215,Dell,AMD Ryzen 3,64,512,SSD + HDD,NVIDIA RTX 3050,13.3,6,Very Good,73,240000,synthetic_demo
+NG-LAP-0216,HP,AMD Ryzen 3,8,1024,SSD,NVIDIA RTX 3050,16.0,3,Very Good,65,187000,synthetic_demo
+NG-LAP-0217,Microsoft,Apple M1,4,512,SSD,NVIDIA RTX 4060,15.6,4,Good,57,500000,synthetic_demo
+NG-LAP-0218,Dell,Intel Core i3,32,1024,SSD,Integrated,17.3,3,Very Good,59,197000,synthetic_demo
+NG-LAP-0219,Dell,Intel Core i3,16,128,SSD,NVIDIA RTX 3050,17.3,2,Very Good,52,234000,synthetic_demo
+NG-LAP-0220,Dell,AMD Ryzen 3,8,512,SSD + HDD,AMD Radeon,13.3,6,Good,62,95000,synthetic_demo
+NG-LAP-0221,Dell,Intel Core i5,16,512,SSD + HDD,Integrated,13.3,0,Fair,83,133000,synthetic_demo
+NG-LAP-0222,Dell,Intel Core i5,16,512,SSD,Integrated,16.0,3,Good,77,174000,synthetic_demo
+NG-LAP-0223,Microsoft,Intel Core i7,16,128,SSD,Integrated,15.6,8,Very Good,67,220000,synthetic_demo
+NG-LAP-0224,Apple,Intel Core i3,4,128,HDD,Integrated,15.6,2,Good,71,230000,synthetic_demo
+NG-LAP-0225,Lenovo,Apple M2,8,1024,SSD,Integrated,16.0,1,Very Good,76,388000,synthetic_demo
+NG-LAP-0226,Dell,AMD Ryzen 3,16,512,SSD,Integrated,15.6,5,Good,44,110000,synthetic_demo
+NG-LAP-0227,HP,AMD Ryzen 5,32,256,SSD,Integrated,13.3,2,Excellent,84,257000,synthetic_demo
+NG-LAP-0228,HP,AMD Ryzen 5,16,512,SSD,NVIDIA GTX 1650,17.3,6,Good,57,158000,synthetic_demo
+NG-LAP-0229,Acer,AMD Ryzen 5,16,1024,SSD + HDD,NVIDIA RTX 3050,14.0,4,Good,82,234000,synthetic_demo
+NG-LAP-0230,ASUS,Apple M2,8,512,SSD,Integrated,14.0,5,Very Good,58,256000,synthetic_demo
+NG-LAP-0231,HP,Intel Core i5,16,256,SSD + HDD,NVIDIA RTX 3050,13.3,0,Very Good,81,335000,synthetic_demo
+NG-LAP-0232,ASUS,AMD Ryzen 3,8,512,SSD + HDD,NVIDIA GTX 1650,15.6,6,Good,63,80000,synthetic_demo
+NG-LAP-0233,HP,Intel Core i5,16,512,SSD,Integrated,15.6,7,Very Good,56,131000,synthetic_demo
+NG-LAP-0234,ASUS,AMD Ryzen 7,16,512,SSD,Integrated,14.0,5,Very Good,43,189000,synthetic_demo
+NG-LAP-0235,HP,AMD Ryzen 5,8,1024,HDD,NVIDIA GTX 1650,15.6,2,Good,52,170000,synthetic_demo
+NG-LAP-0236,Lenovo,Intel Core i7,4,256,SSD,Integrated,17.3,3,Very Good,91,170000,synthetic_demo
+NG-LAP-0237,Dell,AMD Ryzen 7,8,1024,HDD,Integrated,15.6,8,Good,67,124000,synthetic_demo
+NG-LAP-0238,MSI,AMD Ryzen 3,16,256,HDD,Integrated,13.3,8,Very Good,65,97000,synthetic_demo
+NG-LAP-0239,Dell,Intel Core i3,32,1024,SSD,NVIDIA GTX 1650,15.6,6,Fair,44,102000,synthetic_demo
+NG-LAP-0240,Apple,Intel Core i5,8,512,SSD,Integrated,15.6,3,Good,73,252000,synthetic_demo
+NG-LAP-0241,HP,Apple M1,32,1024,SSD,NVIDIA GTX 1650,15.6,4,Fair,88,226000,synthetic_demo
+NG-LAP-0242,Apple,Intel Core i7,4,512,SSD,Integrated,15.6,6,Good,66,238000,synthetic_demo
+NG-LAP-0243,Toshiba,Intel Core i5,8,256,SSD,Integrated,15.6,6,Good,76,88000,synthetic_demo
+NG-LAP-0244,Dell,Intel Core i7,4,512,SSD,NVIDIA RTX 3050,15.6,8,Very Good,54,174000,synthetic_demo
+NG-LAP-0245,HP,AMD Ryzen 5,64,128,SSD,NVIDIA RTX 3050,16.0,3,Very Good,70,417000,synthetic_demo
+NG-LAP-0246,HP,Apple M1,4,1024,SSD,Integrated,11.6,4,Good,80,174000,synthetic_demo
+NG-LAP-0247,Lenovo,Intel Core i7,16,1024,SSD,Integrated,14.0,6,Fair,70,149000,synthetic_demo
+NG-LAP-0248,Toshiba,Intel Core i7,16,512,HDD,Integrated,14.0,8,Very Good,40,120000,synthetic_demo
+NG-LAP-0249,Dell,Apple M1,32,512,HDD,Integrated,15.6,2,Excellent,90,367000,synthetic_demo
+NG-LAP-0250,MSI,Apple M2,8,1024,SSD,Integrated,15.6,1,Good,83,495000,synthetic_demo
+NG-LAP-0251,HP,Intel Core i9,32,512,SSD,Integrated,15.6,5,Excellent,57,345000,synthetic_demo
+NG-LAP-0252,ASUS,AMD Ryzen 3,32,256,SSD + HDD,NVIDIA RTX 3050,16.0,1,Very Good,70,334000,synthetic_demo
+NG-LAP-0253,Lenovo,AMD Ryzen 7,16,512,SSD + HDD,Integrated,15.6,4,Good,84,183000,synthetic_demo
+NG-LAP-0254,Lenovo,Intel Core i5,16,1024,SSD + HDD,Integrated,15.6,0,Good,90,230000,synthetic_demo
+NG-LAP-0255,Lenovo,Intel Core i7,16,512,SSD,NVIDIA RTX 3050,15.6,0,Very Good,97,488000,synthetic_demo
+NG-LAP-0256,Acer,Intel Core i5,16,256,SSD,Integrated,15.6,3,Excellent,72,171000,synthetic_demo
+NG-LAP-0257,Toshiba,Apple M1,8,1024,SSD,Integrated,16.0,7,Very Good,60,118000,synthetic_demo
+NG-LAP-0258,ASUS,Intel Core i7,32,256,SSD,NVIDIA GTX 1650,17.3,6,Good,45,250000,synthetic_demo
+NG-LAP-0259,Dell,Intel Core i9,64,128,SSD,Integrated,16.0,2,Good,72,381000,synthetic_demo
+NG-LAP-0260,Apple,Intel Core i5,8,1024,SSD,Integrated,15.6,3,Good,68,303000,synthetic_demo
+NG-LAP-0261,HP,AMD Ryzen 3,16,512,SSD,NVIDIA RTX 4060,14.0,1,Good,72,225000,synthetic_demo
+NG-LAP-0262,HP,Intel Core i9,4,256,HDD,NVIDIA RTX 4060,13.3,6,Excellent,60,438000,synthetic_demo
+NG-LAP-0263,ASUS,AMD Ryzen 5,16,512,SSD + HDD,Integrated,15.6,0,Excellent,84,274000,synthetic_demo
+NG-LAP-0264,Microsoft,Apple M2,8,1024,SSD + HDD,Integrated,15.6,0,Good,80,487000,synthetic_demo
+NG-LAP-0265,Dell,Intel Core i5,8,256,SSD,Integrated,14.0,6,Very Good,60,111000,synthetic_demo
+NG-LAP-0266,Lenovo,AMD Ryzen 7,4,1024,SSD + HDD,NVIDIA RTX 4060,15.6,6,Very Good,59,280000,synthetic_demo
+NG-LAP-0267,Apple,Apple M2,16,128,SSD,Integrated,14.0,5,Very Good,77,383000,synthetic_demo
+NG-LAP-0268,HP,Apple M1,16,128,SSD,Integrated,14.0,2,Very Good,64,266000,synthetic_demo
+NG-LAP-0269,Dell,AMD Ryzen 5,4,2048,SSD + HDD,NVIDIA RTX 3050,15.6,2,Excellent,57,418000,synthetic_demo
+NG-LAP-0270,Lenovo,Intel Core i7,32,512,SSD,NVIDIA GTX 1650,14.0,1,Good,84,355000,synthetic_demo
+NG-LAP-0271,Lenovo,Intel Core i7,8,256,SSD,Integrated,13.3,0,Good,81,239000,synthetic_demo
+NG-LAP-0272,Apple,Intel Core i5,16,1024,SSD,Integrated,15.6,6,Good,69,224000,synthetic_demo
+NG-LAP-0273,Dell,Intel Core i3,8,256,SSD,Integrated,16.0,2,Very Good,56,141000,synthetic_demo
+NG-LAP-0274,Dell,Intel Core i3,8,256,SSD,Integrated,11.6,0,Good,67,161000,synthetic_demo
+NG-LAP-0275,Dell,AMD Ryzen 3,8,128,SSD + HDD,Integrated,13.3,1,Excellent,98,127000,synthetic_demo
+NG-LAP-0276,Toshiba,Intel Core i3,64,256,SSD,Integrated,15.6,1,Excellent,81,235000,synthetic_demo
+NG-LAP-0277,Dell,AMD Ryzen 5,64,128,SSD + HDD,Integrated,15.6,7,Very Good,68,185000,synthetic_demo
+NG-LAP-0278,HP,Intel Core i5,32,128,SSD,AMD Radeon,11.6,1,Good,75,225000,synthetic_demo
+NG-LAP-0279,Acer,AMD Ryzen 5,16,512,SSD,NVIDIA GTX 1650,14.0,8,Excellent,63,102000,synthetic_demo
+NG-LAP-0280,Dell,Intel Core i3,8,128,SSD + HDD,Integrated,16.0,5,Good,70,89000,synthetic_demo
+NG-LAP-0281,Dell,AMD Ryzen 7,32,1024,SSD,NVIDIA RTX 3050,14.0,4,Very Good,61,416000,synthetic_demo
+NG-LAP-0282,HP,Intel Core i5,32,1024,SSD + HDD,Integrated,15.6,8,Good,49,130000,synthetic_demo
+NG-LAP-0283,Dell,AMD Ryzen 3,8,512,SSD,Integrated,16.0,8,Excellent,63,74000,synthetic_demo
+NG-LAP-0284,ASUS,Apple M1,16,256,SSD,NVIDIA GTX 1650,13.3,4,Good,79,224000,synthetic_demo
+NG-LAP-0285,HP,AMD Ryzen 5,16,1024,SSD,Integrated,15.6,0,Very Good,74,285000,synthetic_demo
+NG-LAP-0286,HP,AMD Ryzen 7,16,256,HDD,Integrated,15.6,4,Very Good,86,221000,synthetic_demo
+NG-LAP-0287,ASUS,Intel Core i5,32,1024,SSD,Integrated,15.6,6,Fair,71,129000,synthetic_demo
+NG-LAP-0288,ASUS,Intel Core i7,16,256,SSD,Integrated,16.0,8,Very Good,57,148000,synthetic_demo
+NG-LAP-0289,HP,Intel Core i5,8,2048,SSD,NVIDIA GTX 1650,11.6,2,Very Good,75,272000,synthetic_demo
+NG-LAP-0290,Apple,Intel Core i7,16,2048,SSD,NVIDIA GTX 1650,16.0,1,Good,78,831000,synthetic_demo
+NG-LAP-0291,ASUS,AMD Ryzen 7,16,512,SSD,Integrated,14.0,4,Very Good,76,258000,synthetic_demo
+NG-LAP-0292,MSI,Intel Core i7,16,512,SSD,NVIDIA RTX 3050,15.6,2,Fair,88,371000,synthetic_demo
+NG-LAP-0293,ASUS,Apple M1,32,512,SSD,NVIDIA GTX 1650,14.0,2,Fair,72,290000,synthetic_demo
+NG-LAP-0294,Apple,Intel Core i5,8,512,SSD,NVIDIA RTX 4060,16.0,1,Excellent,58,663000,synthetic_demo
+NG-LAP-0295,Lenovo,Intel Core i3,8,512,SSD,Integrated,17.3,1,Excellent,81,165000,synthetic_demo
+NG-LAP-0296,ASUS,Intel Core i5,16,256,SSD + HDD,Integrated,14.0,1,Very Good,78,260000,synthetic_demo
+NG-LAP-0297,Acer,Intel Core i5,16,256,SSD,Integrated,15.6,7,Good,70,84000,synthetic_demo
+NG-LAP-0298,Acer,Intel Core i3,16,1024,SSD,NVIDIA RTX 4060,13.3,2,Fair,87,213000,synthetic_demo
+NG-LAP-0299,Microsoft,Intel Core i3,16,512,SSD,Integrated,17.3,0,Excellent,84,226000,synthetic_demo
+NG-LAP-0300,ASUS,AMD Ryzen 7,8,128,SSD,Integrated,13.3,0,Good,70,261000,synthetic_demo
+NG-LAP-0301,HP,Apple M1,8,2048,SSD + HDD,Integrated,15.6,0,Very Good,91,359000,synthetic_demo
+NG-LAP-0302,HP,AMD Ryzen 5,64,512,SSD,AMD Radeon,15.6,5,Fair,74,197000,synthetic_demo
+NG-LAP-0303,HP,Intel Core i9,32,256,SSD,Integrated,13.3,8,Very Good,65,209000,synthetic_demo
+NG-LAP-0304,Dell,Intel Core i5,4,512,SSD,NVIDIA GTX 1650,15.6,0,Very Good,87,286000,synthetic_demo
+NG-LAP-0305,MSI,AMD Ryzen 7,32,1024,SSD,NVIDIA RTX 4060,15.6,0,Fair,76,616000,synthetic_demo
+NG-LAP-0306,Dell,AMD Ryzen 5,16,512,SSD,NVIDIA RTX 3050,15.6,0,Fair,84,256000,synthetic_demo
+NG-LAP-0307,Dell,AMD Ryzen 7,16,512,SSD,NVIDIA RTX 3050,15.6,4,Very Good,63,289000,synthetic_demo
+NG-LAP-0308,HP,Intel Core i9,8,256,SSD,AMD Radeon,14.0,1,Good,72,350000,synthetic_demo
+NG-LAP-0309,Acer,Apple M1,8,256,SSD,Integrated,16.0,5,Very Good,49,171000,synthetic_demo
+NG-LAP-0310,Dell,Intel Core i9,4,1024,SSD,Integrated,15.6,7,Fair,47,134000,synthetic_demo
+NG-LAP-0311,HP,Intel Core i7,8,256,SSD,NVIDIA RTX 3050,17.3,2,Excellent,62,349000,synthetic_demo
+NG-LAP-0312,ASUS,AMD Ryzen 5,32,512,SSD,Integrated,13.3,1,Very Good,83,281000,synthetic_demo
+NG-LAP-0313,HP,Intel Core i5,16,512,SSD,Integrated,15.6,4,Very Good,82,200000,synthetic_demo
+NG-LAP-0314,Lenovo,Apple M2,16,512,SSD,Integrated,17.3,3,Good,72,283000,synthetic_demo
+NG-LAP-0315,HP,Intel Core i3,16,128,SSD + HDD,AMD Radeon,15.6,7,Good,70,74000,synthetic_demo
+NG-LAP-0316,HP,Intel Core i3,8,128,SSD,NVIDIA RTX 3050,16.0,5,Very Good,75,137000,synthetic_demo
+NG-LAP-0317,Microsoft,Intel Core i9,8,1024,SSD,Integrated,14.0,4,Good,66,336000,synthetic_demo
+NG-LAP-0318,Dell,AMD Ryzen 3,8,1024,SSD,Integrated,15.6,3,Very Good,64,149000,synthetic_demo
+NG-LAP-0319,Apple,Intel Core i7,4,256,SSD,Integrated,15.6,2,Very Good,93,423000,synthetic_demo
+NG-LAP-0320,ASUS,Intel Core i5,8,512,SSD,Integrated,15.6,3,Very Good,70,185000,synthetic_demo
+NG-LAP-0321,Lenovo,Apple M1,4,1024,SSD,Integrated,15.6,5,Excellent,87,225000,synthetic_demo
+NG-LAP-0322,Dell,Apple M1,32,512,SSD,NVIDIA GTX 1650,15.6,0,Excellent,88,525000,synthetic_demo
+NG-LAP-0323,HP,AMD Ryzen 5,64,128,HDD,NVIDIA RTX 4060,13.3,6,Very Good,65,364000,synthetic_demo
+NG-LAP-0324,Apple,AMD Ryzen 3,32,1024,HDD,Integrated,14.0,0,Very Good,63,386000,synthetic_demo
+NG-LAP-0325,HP,Intel Core i9,4,256,SSD,NVIDIA GTX 1650,16.0,6,Excellent,71,211000,synthetic_demo
+NG-LAP-0326,ASUS,Intel Core i7,8,512,SSD,NVIDIA RTX 4060,16.0,0,Excellent,73,631000,synthetic_demo
+NG-LAP-0327,Toshiba,Intel Core i5,4,512,SSD,Integrated,11.6,5,Good,57,98000,synthetic_demo
+NG-LAP-0328,Dell,Apple M1,8,512,HDD,Integrated,16.0,5,Very Good,61,189000,synthetic_demo
+NG-LAP-0329,HP,Apple M2,16,1024,SSD + HDD,Integrated,16.0,2,Very Good,75,375000,synthetic_demo
+NG-LAP-0330,ASUS,AMD Ryzen 7,16,256,SSD,AMD Radeon,15.6,4,Good,75,228000,synthetic_demo
+NG-LAP-0331,Acer,Intel Core i7,32,1024,SSD + HDD,Integrated,15.6,3,Excellent,60,318000,synthetic_demo
+NG-LAP-0332,ASUS,AMD Ryzen 5,16,256,SSD,NVIDIA GTX 1650,11.6,6,Excellent,43,174000,synthetic_demo
+NG-LAP-0333,Apple,AMD Ryzen 5,16,512,HDD,Integrated,15.6,3,Very Good,83,284000,synthetic_demo
+NG-LAP-0334,Lenovo,AMD Ryzen 7,16,256,SSD + HDD,NVIDIA RTX 3050,17.3,0,Excellent,78,481000,synthetic_demo
+NG-LAP-0335,Acer,Intel Core i5,16,1024,SSD,NVIDIA RTX 4060,13.3,5,Very Good,63,312000,synthetic_demo
+NG-LAP-0336,HP,AMD Ryzen 7,16,128,SSD,Integrated,14.0,3,Very Good,80,244000,synthetic_demo
+NG-LAP-0337,Acer,Intel Core i5,8,1024,SSD,NVIDIA RTX 4060,14.0,1,Very Good,83,474000,synthetic_demo
+NG-LAP-0338,HP,AMD Ryzen 7,32,512,SSD,Integrated,14.0,2,Very Good,62,315000,synthetic_demo
+NG-LAP-0339,Acer,Intel Core i9,16,512,SSD + HDD,Integrated,17.3,2,Excellent,86,365000,synthetic_demo
+NG-LAP-0340,Dell,AMD Ryzen 7,8,256,SSD,Integrated,15.6,7,Excellent,60,163000,synthetic_demo
+NG-LAP-0341,HP,AMD Ryzen 7,16,512,HDD,NVIDIA RTX 4060,16.0,8,Very Good,56,268000,synthetic_demo
+NG-LAP-0342,Apple,Intel Core i5,32,256,SSD,AMD Radeon,16.0,3,Excellent,76,436000,synthetic_demo
+NG-LAP-0343,Dell,Intel Core i5,16,256,SSD + HDD,Integrated,14.0,2,Good,91,185000,synthetic_demo
+NG-LAP-0344,Dell,AMD Ryzen 5,32,512,SSD,Integrated,14.0,2,Good,62,230000,synthetic_demo
+NG-LAP-0345,Dell,Intel Core i7,32,512,SSD,NVIDIA RTX 4060,15.6,8,Good,74,315000,synthetic_demo
+NG-LAP-0346,Acer,Intel Core i7,16,128,HDD,Integrated,16.0,5,Very Good,64,170000,synthetic_demo
+NG-LAP-0347,Apple,Intel Core i5,4,1024,SSD,Integrated,14.0,3,Good,61,289000,synthetic_demo
+NG-LAP-0348,Dell,Intel Core i5,8,256,SSD,NVIDIA RTX 4060,13.3,7,Good,64,187000,synthetic_demo
+NG-LAP-0349,ASUS,Intel Core i5,8,256,SSD,Integrated,15.6,7,Very Good,63,103000,synthetic_demo
+NG-LAP-0350,Apple,Apple M1,8,512,SSD,Integrated,15.6,3,Good,67,290000,synthetic_demo
+NG-LAP-0351,HP,Intel Core i3,8,2048,SSD,Integrated,13.3,2,Fair,83,128000,synthetic_demo
+NG-LAP-0352,Lenovo,Intel Core i5,4,128,SSD,NVIDIA RTX 4060,14.0,5,Very Good,78,216000,synthetic_demo
+NG-LAP-0353,HP,Intel Core i5,16,512,HDD,NVIDIA RTX 4060,15.6,8,Very Good,48,229000,synthetic_demo
+NG-LAP-0354,ASUS,AMD Ryzen 7,32,512,SSD,Integrated,16.0,8,Good,71,154000,synthetic_demo
+NG-LAP-0355,Toshiba,Intel Core i5,16,1024,SSD + HDD,NVIDIA RTX 4060,15.6,5,Good,80,222000,synthetic_demo
+NG-LAP-0356,ASUS,AMD Ryzen 7,16,256,SSD,NVIDIA RTX 4060,15.6,5,Fair,57,265000,synthetic_demo
+NG-LAP-0357,MSI,Intel Core i5,8,256,SSD,Integrated,15.6,5,Good,68,149000,synthetic_demo
+NG-LAP-0358,MSI,Intel Core i5,64,512,SSD,Integrated,13.3,4,Very Good,70,287000,synthetic_demo
+NG-LAP-0359,ASUS,AMD Ryzen 5,32,2048,SSD,NVIDIA RTX 3050,16.0,3,Very Good,80,405000,synthetic_demo
+NG-LAP-0360,Toshiba,Intel Core i3,32,1024,SSD,Integrated,16.0,4,Excellent,69,124000,synthetic_demo
+NG-LAP-0361,ASUS,Intel Core i5,8,128,SSD,Integrated,15.6,4,Very Good,76,148000,synthetic_demo
+NG-LAP-0362,HP,Intel Core i5,8,256,SSD,Integrated,15.6,5,Very Good,73,141000,synthetic_demo
+NG-LAP-0363,Acer,Intel Core i5,16,128,SSD,Integrated,15.6,0,Very Good,100,205000,synthetic_demo
+NG-LAP-0364,Acer,AMD Ryzen 3,4,1024,SSD,Integrated,15.6,2,Excellent,58,143000,synthetic_demo
+NG-LAP-0365,Acer,Intel Core i7,16,256,SSD,NVIDIA GTX 1650,13.3,6,Good,71,158000,synthetic_demo
+NG-LAP-0366,ASUS,AMD Ryzen 5,32,512,HDD,NVIDIA RTX 3050,14.0,7,Good,68,190000,synthetic_demo
+NG-LAP-0367,Dell,Intel Core i7,16,256,HDD,Integrated,15.6,3,Good,77,219000,synthetic_demo
+NG-LAP-0368,Dell,Apple M2,8,512,SSD,NVIDIA GTX 1650,15.6,0,Good,72,477000,synthetic_demo
+NG-LAP-0369,HP,Apple M2,8,128,SSD + HDD,Integrated,15.6,3,Excellent,80,231000,synthetic_demo
+NG-LAP-0370,Toshiba,Intel Core i3,64,1024,SSD + HDD,Integrated,14.0,6,Very Good,61,136000,synthetic_demo
+NG-LAP-0371,MSI,AMD Ryzen 5,8,512,SSD,Integrated,14.0,6,Very Good,61,163000,synthetic_demo
+NG-LAP-0372,Apple,Apple M1,16,1024,SSD,Integrated,16.0,7,Good,58,267000,synthetic_demo
+NG-LAP-0373,Lenovo,AMD Ryzen 3,16,512,SSD,NVIDIA RTX 4060,15.6,2,Good,90,249000,synthetic_demo
+NG-LAP-0374,Apple,Intel Core i5,32,512,SSD,Integrated,13.3,8,Very Good,58,173000,synthetic_demo
+NG-LAP-0375,ASUS,Intel Core i9,8,128,SSD,Integrated,15.6,7,Excellent,42,178000,synthetic_demo
+NG-LAP-0376,MSI,Intel Core i5,8,2048,SSD + HDD,NVIDIA RTX 3050,13.3,1,Very Good,68,496000,synthetic_demo
+NG-LAP-0377,HP,Intel Core i7,8,256,SSD,Integrated,15.6,3,Very Good,68,183000,synthetic_demo
+NG-LAP-0378,HP,Apple M2,8,512,SSD,Integrated,14.0,0,Fair,82,245000,synthetic_demo
+NG-LAP-0379,ASUS,Intel Core i3,16,512,SSD,Integrated,13.3,3,Good,59,151000,synthetic_demo
+NG-LAP-0380,Toshiba,Intel Core i7,8,512,SSD,Integrated,13.3,1,Good,63,172000,synthetic_demo
+NG-LAP-0381,ASUS,Intel Core i7,32,256,SSD,Integrated,15.6,7,Good,54,167000,synthetic_demo
+NG-LAP-0382,HP,Apple M1,4,512,SSD,Integrated,15.6,1,Fair,64,164000,synthetic_demo
+NG-LAP-0383,HP,Intel Core i5,32,1024,SSD + HDD,NVIDIA GTX 1650,15.6,5,Excellent,67,282000,synthetic_demo
+NG-LAP-0384,ASUS,AMD Ryzen 3,8,512,SSD,NVIDIA RTX 4060,15.6,4,Excellent,50,231000,synthetic_demo
+NG-LAP-0385,HP,Apple M1,16,256,SSD,Integrated,15.6,0,Excellent,91,319000,synthetic_demo
+NG-LAP-0386,Lenovo,AMD Ryzen 7,32,256,SSD + HDD,Integrated,16.0,6,Excellent,53,191000,synthetic_demo
+NG-LAP-0387,Acer,Intel Core i3,16,256,SSD,NVIDIA RTX 4060,14.0,6,Very Good,71,176000,synthetic_demo
+NG-LAP-0388,HP,Intel Core i7,16,512,SSD,Integrated,15.6,3,Good,84,189000,synthetic_demo
+NG-LAP-0389,Acer,Apple M1,16,512,SSD,Integrated,13.3,6,Excellent,51,179000,synthetic_demo
+NG-LAP-0390,Dell,AMD Ryzen 5,16,512,SSD + HDD,Integrated,15.6,6,Very Good,75,139000,synthetic_demo
+NG-LAP-0391,HP,AMD Ryzen 5,16,1024,SSD,Integrated,16.0,8,Very Good,59,117000,synthetic_demo
+NG-LAP-0392,Acer,Apple M1,8,512,SSD + HDD,NVIDIA RTX 3050,16.0,6,Good,51,182000,synthetic_demo
+NG-LAP-0393,Lenovo,Intel Core i7,16,1024,HDD,NVIDIA GTX 1650,15.6,1,Very Good,77,394000,synthetic_demo
+NG-LAP-0394,Microsoft,AMD Ryzen 5,16,512,SSD,Integrated,15.6,4,Very Good,69,221000,synthetic_demo
+NG-LAP-0395,ASUS,Intel Core i7,8,256,SSD,Integrated,15.6,6,Fair,66,131000,synthetic_demo
+NG-LAP-0396,Lenovo,Intel Core i5,16,256,HDD,Integrated,15.6,5,Good,64,124000,synthetic_demo
+NG-LAP-0397,Lenovo,Intel Core i7,64,1024,SSD + HDD,Integrated,16.0,1,Very Good,87,490000,synthetic_demo
+NG-LAP-0398,MSI,AMD Ryzen 5,8,512,SSD,NVIDIA RTX 4060,16.0,5,Fair,67,208000,synthetic_demo
+NG-LAP-0399,Lenovo,Intel Core i3,16,512,HDD,Integrated,15.6,8,Excellent,50,103000,synthetic_demo
+NG-LAP-0400,Dell,AMD Ryzen 7,8,512,HDD,NVIDIA RTX 3050,14.0,1,Fair,72,304000,synthetic_demo
+NG-LAP-0401,ASUS,Intel Core i7,16,256,SSD,Integrated,15.6,3,Excellent,76,280000,synthetic_demo
+NG-LAP-0402,HP,Intel Core i5,8,256,HDD,NVIDIA GTX 1650,14.0,0,Very Good,81,238000,synthetic_demo
+NG-LAP-0403,HP,AMD Ryzen 5,16,128,SSD,Integrated,16.0,4,Very Good,66,167000,synthetic_demo
+NG-LAP-0404,Lenovo,Intel Core i9,16,256,HDD,Integrated,14.0,4,Very Good,61,252000,synthetic_demo
+NG-LAP-0405,HP,AMD Ryzen 3,32,128,SSD,Integrated,17.3,8,Excellent,55,91000,synthetic_demo
+NG-LAP-0406,Apple,AMD Ryzen 5,16,512,HDD,NVIDIA RTX 3050,15.6,2,Excellent,67,505000,synthetic_demo
+NG-LAP-0407,Microsoft,Intel Core i5,4,512,HDD,Integrated,15.6,8,Good,81,111000,synthetic_demo
+NG-LAP-0408,MSI,Intel Core i5,32,256,SSD + HDD,NVIDIA GTX 1650,13.3,0,Fair,71,349000,synthetic_demo
+NG-LAP-0409,Apple,Intel Core i7,16,512,SSD,NVIDIA GTX 1650,15.6,2,Excellent,89,602000,synthetic_demo
+NG-LAP-0410,HP,AMD Ryzen 3,8,1024,SSD,Integrated,16.0,6,Good,62,94000,synthetic_demo
+NG-LAP-0411,MSI,AMD Ryzen 7,32,512,HDD,Integrated,15.6,6,Good,68,223000,synthetic_demo
+NG-LAP-0412,ASUS,AMD Ryzen 7,32,256,SSD + HDD,Integrated,15.6,0,Excellent,87,414000,synthetic_demo
+NG-LAP-0413,HP,Intel Core i9,32,256,SSD,Integrated,14.0,4,Excellent,72,332000,synthetic_demo
+NG-LAP-0414,Lenovo,AMD Ryzen 7,8,128,SSD,Integrated,16.0,6,Very Good,56,159000,synthetic_demo
+NG-LAP-0415,Lenovo,AMD Ryzen 5,8,512,SSD,AMD Radeon,15.6,5,Very Good,60,145000,synthetic_demo
+NG-LAP-0416,Lenovo,Intel Core i5,8,512,SSD,NVIDIA GTX 1650,14.0,1,Very Good,82,246000,synthetic_demo
+NG-LAP-0417,HP,AMD Ryzen 3,8,256,SSD,NVIDIA RTX 4060,16.0,4,Good,86,156000,synthetic_demo
+NG-LAP-0418,Dell,AMD Ryzen 7,16,512,SSD,Integrated,14.0,2,Very Good,80,260000,synthetic_demo
+NG-LAP-0419,Apple,AMD Ryzen 5,4,256,SSD,NVIDIA GTX 1650,16.0,4,Excellent,72,375000,synthetic_demo
+NG-LAP-0420,HP,AMD Ryzen 5,8,256,HDD,Integrated,11.6,3,Fair,72,119000,synthetic_demo
+NG-LAP-0421,HP,AMD Ryzen 5,8,512,SSD,Integrated,14.0,1,Fair,89,152000,synthetic_demo
+NG-LAP-0422,Apple,Intel Core i7,16,512,HDD,Integrated,14.0,2,Good,77,396000,synthetic_demo
+NG-LAP-0423,MSI,Apple M1,8,512,SSD,Integrated,15.6,6,Excellent,41,226000,synthetic_demo
+NG-LAP-0424,ASUS,AMD Ryzen 3,8,256,SSD,Integrated,16.0,0,Good,78,139000,synthetic_demo
+NG-LAP-0425,Toshiba,Intel Core i5,8,256,SSD,AMD Radeon,14.0,0,Good,80,194000,synthetic_demo
+NG-LAP-0426,Lenovo,AMD Ryzen 5,16,256,HDD,AMD Radeon,15.6,8,Very Good,53,100000,synthetic_demo
+NG-LAP-0427,Microsoft,Intel Core i5,16,256,SSD,Integrated,15.6,7,Excellent,76,168000,synthetic_demo
+NG-LAP-0428,Dell,Intel Core i7,16,1024,HDD,Integrated,15.6,7,Very Good,48,176000,synthetic_demo
+NG-LAP-0429,Lenovo,Intel Core i7,8,1024,SSD,NVIDIA GTX 1650,15.6,7,Good,75,167000,synthetic_demo
+NG-LAP-0430,Lenovo,Intel Core i5,16,256,SSD,Integrated,15.6,7,Excellent,72,134000,synthetic_demo
+NG-LAP-0431,ASUS,AMD Ryzen 5,8,512,HDD,Integrated,15.6,7,Very Good,44,120000,synthetic_demo
+NG-LAP-0432,Microsoft,Intel Core i5,8,128,SSD,AMD Radeon,15.6,4,Good,73,150000,synthetic_demo
+NG-LAP-0433,Dell,AMD Ryzen 5,8,128,SSD,Integrated,15.6,3,Very Good,70,136000,synthetic_demo
+NG-LAP-0434,HP,AMD Ryzen 5,64,256,SSD,NVIDIA RTX 3050,14.0,2,Very Good,75,447000,synthetic_demo
+NG-LAP-0435,Acer,AMD Ryzen 3,8,1024,SSD,Integrated,16.0,7,Excellent,78,90000,synthetic_demo
+NG-LAP-0436,HP,AMD Ryzen 5,16,1024,SSD + HDD,NVIDIA GTX 1650,15.6,1,Very Good,83,294000,synthetic_demo
+NG-LAP-0437,MSI,Intel Core i5,16,1024,SSD,Integrated,17.3,7,Good,51,148000,synthetic_demo
+NG-LAP-0438,Acer,Apple M1,64,512,SSD,Integrated,16.0,3,Good,80,274000,synthetic_demo
+NG-LAP-0439,Microsoft,Intel Core i5,16,512,SSD,Integrated,14.0,4,Good,70,213000,synthetic_demo
+NG-LAP-0440,MSI,AMD Ryzen 5,32,256,SSD,NVIDIA RTX 4060,15.6,4,Good,68,369000,synthetic_demo
+NG-LAP-0441,Lenovo,Intel Core i5,8,512,SSD,Integrated,15.6,1,Good,64,185000,synthetic_demo
+NG-LAP-0442,Lenovo,Intel Core i3,8,2048,SSD + HDD,Integrated,15.6,1,Good,69,185000,synthetic_demo
+NG-LAP-0443,HP,Intel Core i3,8,1024,SSD + HDD,Integrated,15.6,4,Very Good,73,143000,synthetic_demo
+NG-LAP-0444,HP,AMD Ryzen 3,8,1024,SSD,NVIDIA RTX 4060,14.0,1,Good,71,273000,synthetic_demo
+NG-LAP-0445,Dell,AMD Ryzen 5,8,256,SSD,Integrated,16.0,6,Fair,62,100000,synthetic_demo
+NG-LAP-0446,Toshiba,Intel Core i5,8,512,HDD,NVIDIA RTX 3050,15.6,8,Good,53,111000,synthetic_demo
+NG-LAP-0447,Lenovo,AMD Ryzen 5,8,512,SSD,NVIDIA RTX 3050,17.3,8,Good,53,134000,synthetic_demo
+NG-LAP-0448,HP,Intel Core i7,8,512,HDD,Integrated,15.6,3,Excellent,76,259000,synthetic_demo
+NG-LAP-0449,Dell,AMD Ryzen 5,16,256,SSD,Integrated,14.0,8,Fair,46,72000,synthetic_demo
+NG-LAP-0450,Dell,AMD Ryzen 5,8,256,SSD + HDD,Integrated,14.0,5,Excellent,94,148000,synthetic_demo
+NG-LAP-0451,HP,Intel Core i5,16,256,SSD,NVIDIA RTX 3050,14.0,4,Fair,59,136000,synthetic_demo
+NG-LAP-0452,Microsoft,Intel Core i3,8,512,SSD,Integrated,16.0,0,Very Good,75,263000,synthetic_demo
+NG-LAP-0453,HP,Apple M2,16,512,SSD + HDD,Integrated,15.6,6,Very Good,54,237000,synthetic_demo
+NG-LAP-0454,ASUS,AMD Ryzen 5,8,128,SSD,Integrated,13.3,2,Good,59,152000,synthetic_demo
+NG-LAP-0455,ASUS,Intel Core i5,64,1024,SSD,AMD Radeon,16.0,1,Very Good,77,436000,synthetic_demo
+NG-LAP-0456,Lenovo,Intel Core i3,8,2048,SSD,Integrated,14.0,2,Very Good,92,181000,synthetic_demo
+NG-LAP-0457,Lenovo,Intel Core i5,4,512,HDD,NVIDIA RTX 3050,15.6,6,Good,66,155000,synthetic_demo
+NG-LAP-0458,ASUS,Intel Core i9,32,512,SSD,Integrated,15.6,5,Very Good,62,259000,synthetic_demo
+NG-LAP-0459,Dell,AMD Ryzen 5,16,512,SSD,Integrated,15.6,7,Excellent,72,118000,synthetic_demo
+NG-LAP-0460,ASUS,AMD Ryzen 5,8,1024,SSD,Integrated,13.3,7,Good,60,106000,synthetic_demo
+NG-LAP-0461,Dell,Intel Core i7,8,256,SSD,NVIDIA GTX 1650,14.0,6,Good,41,163000,synthetic_demo
+NG-LAP-0462,HP,Intel Core i3,32,512,SSD,Integrated,14.0,6,Very Good,63,112000,synthetic_demo
+NG-LAP-0463,Apple,AMD Ryzen 5,8,256,SSD,Integrated,15.6,3,Good,90,228000,synthetic_demo
+NG-LAP-0464,Lenovo,AMD Ryzen 3,8,512,SSD,Integrated,14.0,3,Very Good,85,124000,synthetic_demo
+NG-LAP-0465,Microsoft,AMD Ryzen 7,8,512,SSD,AMD Radeon,14.0,8,Good,55,182000,synthetic_demo
+NG-LAP-0466,Lenovo,Intel Core i5,16,1024,HDD,Integrated,14.0,2,Good,76,167000,synthetic_demo
+NG-LAP-0467,Acer,Apple M1,8,512,SSD,Integrated,15.6,0,Excellent,73,312000,synthetic_demo
+NG-LAP-0468,ASUS,AMD Ryzen 5,32,512,SSD,Integrated,14.0,3,Excellent,82,226000,synthetic_demo
+NG-LAP-0469,Dell,Intel Core i9,16,256,HDD,NVIDIA GTX 1650,16.0,2,Very Good,77,321000,synthetic_demo
+NG-LAP-0470,ASUS,AMD Ryzen 5,8,1024,SSD,NVIDIA GTX 1650,17.3,2,Very Good,83,240000,synthetic_demo
+NG-LAP-0471,Apple,AMD Ryzen 5,16,256,HDD,Integrated,17.3,5,Good,59,171000,synthetic_demo
+NG-LAP-0472,Dell,AMD Ryzen 5,8,256,SSD,Integrated,14.0,2,Fair,84,142000,synthetic_demo
+NG-LAP-0473,HP,AMD Ryzen 5,16,128,SSD,NVIDIA RTX 4060,15.6,3,Good,58,255000,synthetic_demo
+NG-LAP-0474,MSI,Apple M1,8,256,SSD,Integrated,15.6,3,Very Good,64,256000,synthetic_demo
+NG-LAP-0475,HP,Intel Core i3,32,1024,SSD,NVIDIA GTX 1650,14.0,8,Very Good,63,130000,synthetic_demo
+NG-LAP-0476,Dell,AMD Ryzen 5,16,256,SSD,Integrated,15.6,1,Very Good,94,212000,synthetic_demo
+NG-LAP-0477,Dell,AMD Ryzen 3,8,1024,SSD,Integrated,15.6,7,Very Good,64,84000,synthetic_demo
+NG-LAP-0478,Apple,Apple M1,16,512,SSD,Integrated,15.6,4,Very Good,64,389000,synthetic_demo
+NG-LAP-0479,Microsoft,Intel Core i3,16,512,SSD,NVIDIA RTX 4060,14.0,5,Very Good,76,270000,synthetic_demo
+NG-LAP-0480,Dell,Intel Core i7,8,2048,SSD,NVIDIA RTX 4060,14.0,7,Excellent,71,415000,synthetic_demo
+NG-LAP-0481,Acer,Intel Core i3,32,256,SSD,Integrated,15.6,4,Good,73,104000,synthetic_demo
+NG-LAP-0482,HP,Apple M1,16,512,SSD,Integrated,15.6,0,Good,93,269000,synthetic_demo
+NG-LAP-0483,Lenovo,Apple M2,8,512,SSD,Integrated,15.6,7,Very Good,67,186000,synthetic_demo
+NG-LAP-0484,MSI,Intel Core i7,16,512,SSD + HDD,Integrated,15.6,1,Very Good,64,399000,synthetic_demo
+NG-LAP-0485,Toshiba,AMD Ryzen 3,16,512,HDD,NVIDIA RTX 4060,15.6,7,Fair,43,114000,synthetic_demo
+NG-LAP-0486,Lenovo,Intel Core i5,8,512,HDD,Integrated,15.6,2,Very Good,70,176000,synthetic_demo
+NG-LAP-0487,MSI,AMD Ryzen 5,16,128,SSD,NVIDIA GTX 1650,15.6,0,Very Good,86,348000,synthetic_demo
+NG-LAP-0488,Lenovo,Intel Core i5,32,2048,SSD,Integrated,14.0,3,Very Good,89,286000,synthetic_demo
+NG-LAP-0489,HP,Intel Core i5,32,512,SSD,Integrated,16.0,2,Excellent,71,187000,synthetic_demo
+NG-LAP-0490,MSI,Intel Core i5,16,256,SSD,Integrated,13.3,2,Fair,86,150000,synthetic_demo
+NG-LAP-0491,Lenovo,Intel Core i5,64,1024,SSD,Integrated,15.6,2,Good,89,324000,synthetic_demo
+NG-LAP-0492,ASUS,AMD Ryzen 5,32,128,SSD,Integrated,14.0,6,Fair,63,106000,synthetic_demo
+NG-LAP-0493,ASUS,Intel Core i7,4,512,SSD,NVIDIA RTX 4060,11.6,6,Excellent,42,361000,synthetic_demo
+NG-LAP-0494,ASUS,Intel Core i3,16,1024,SSD + HDD,Integrated,15.6,4,Very Good,74,144000,synthetic_demo
+NG-LAP-0495,HP,Intel Core i5,16,256,SSD,Integrated,16.0,1,Fair,71,134000,synthetic_demo
+NG-LAP-0496,Toshiba,Apple M1,8,512,SSD,Integrated,14.0,0,Good,100,199000,synthetic_demo
+NG-LAP-0497,HP,Intel Core i3,16,512,SSD,Integrated,14.0,0,Very Good,79,196000,synthetic_demo
+NG-LAP-0498,Lenovo,AMD Ryzen 5,16,256,SSD,Integrated,15.6,2,Good,68,178000,synthetic_demo
+NG-LAP-0499,Dell,Intel Core i7,16,512,SSD,Integrated,16.0,0,Fair,82,225000,synthetic_demo
+NG-LAP-0500,ASUS,Apple M1,16,512,SSD,Integrated,15.6,4,Very Good,74,231000,synthetic_demo
